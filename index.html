@@ -1936,8 +1936,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Cache destroyer token for static data requests.
     // Bump this value when you want browsers/CDNs to fetch fresh files immediately.
-    const DATA_CACHE_BUSTER = '2026-12-13-district-offices-v1';
-    const APP_BUILD_ID = '2026-12-13-district-offices-v1';
+    const DATA_CACHE_BUSTER = '2026-12-13-county-contests-v1';
+    const APP_BUILD_ID = '2026-12-13-county-contests-v1';
 
     function withCacheBuster(path) {
       return window.AtlasData.withCacheBuster(path, DATA_CACHE_BUSTER);
@@ -12427,15 +12427,12 @@ document.addEventListener('DOMContentLoaded', function() {
 	      sel.innerHTML = '<option value="">Select a contest...</option>';
 
 	      const contestYearPairs = {};
-	      const historicalCoverage = new Map();
 	      getVisibleManifestEntries(manifestEntries).forEach(entry => {
 	        const contestType = entry.contest_type;
 	        const year = Number(entry.year);
 
 	        if (!contestYearPairs[contestType]) contestYearPairs[contestType] = new Set();
 	        contestYearPairs[contestType].add(year);
-		if (entry.geography === 'county') historicalCoverage.set(`${contestType}_${year}`, entry.coverage === 'partial' ? ' [Partial counties]' : ' [Counties]');
-		if (entry.vote_coverage === 'two_party_only') historicalCoverage.set(`${contestType}_${year}`, ' [Two-party votes]');
 	      });
 
 	      function groupLabelForContestType(contestType) {
@@ -12529,7 +12526,7 @@ document.addEventListener('DOMContentLoaded', function() {
 	          if (isJudicial || modeledDef) {
                 opt.textContent = `${formatContestDropdownLabel(formatContestName(item.contestType, item.year))} (${item.year})${modeledSuffix}`;
 	          } else {
-		      opt.textContent = `${formatContestDropdownLabel(label)} (${item.year})${modeledSuffix}${historicalCoverage.get(`${item.contestType}_${item.year}`) || ''}`;
+		      opt.textContent = `${formatContestDropdownLabel(label)} (${item.year})${modeledSuffix}`;
 	          }
 	          if (q) {
 	            const hay = `${label} ${item.year} ${item.contestType} ${formatContestName(item.contestType, item.year)}`.toUpperCase();

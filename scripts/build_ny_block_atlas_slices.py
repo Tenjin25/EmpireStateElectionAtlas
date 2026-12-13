@@ -132,7 +132,7 @@ def save_manifest(path, entries):
     """Keep the precinct-sourced 2022 and historical OpenElections entries."""
     old = json.loads(path.read_text(encoding="utf-8"))["files"] if path.exists() else []
     entries = entries + [entry for entry in old
-                         if entry["year"] == 2022 or entry.get("source_type") in ("openelections_county", "nyboe_county", "dra_vtd20", "nyboe_certified_district")]
+                         if entry["year"] == 2022 or entry.get("source_type") in ("openelections_county", "nyboe_county", "dra_vtd20", "nyboe_certified_district", "nyboe_certified_county")]
     entries.sort(key=lambda entry: (entry["year"], entry["contest_type"], entry.get("scope", "")))
     save(path, {"files": entries})
 

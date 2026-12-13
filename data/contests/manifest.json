@@ -431,6 +431,42 @@
     },
     {
       "year": 2026,
+      "contest_type": "attorney_general",
+      "file": "attorney_general_2026.json",
+      "rows": 62,
+      "geography": "county",
+      "coverage": "statewide",
+      "source_type": "nyboe_certified_county",
+      "dem_total": 3774469,
+      "rep_total": 2451589,
+      "major_party_contested": true
+    },
+    {
+      "year": 2026,
+      "contest_type": "comptroller",
+      "file": "comptroller_2026.json",
+      "rows": 62,
+      "geography": "county",
+      "coverage": "statewide",
+      "source_type": "nyboe_certified_county",
+      "dem_total": 4021252,
+      "rep_total": 2167081,
+      "major_party_contested": true
+    },
+    {
+      "year": 2026,
+      "contest_type": "governor",
+      "file": "governor_2026.json",
+      "rows": 62,
+      "geography": "county",
+      "coverage": "statewide",
+      "source_type": "nyboe_certified_county",
+      "dem_total": 3795641,
+      "rep_total": 2499721,
+      "major_party_contested": true
+    },
+    {
+      "year": 2026,
       "contest_type": "state_house",
       "file": "state_house_2026.json",
       "rows": 62,

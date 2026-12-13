@@ -67,7 +67,7 @@ def read_new_districts(filename):
 
 def merged_manifest(path, new_entries):
     old = json.loads(path.read_text(encoding="utf-8"))["files"] if path.exists() else []
-    entries = [entry for entry in old if entry["year"] != 2022] + new_entries
+    entries = [entry for entry in old if entry["year"] != 2022 or entry.get("source_type") == "nyboe_certified_district"] + new_entries
     entries.sort(key=lambda entry: (entry["year"], entry["contest_type"], entry.get("scope", "")))
     save(path, {"files": entries})
 

@@ -13,7 +13,7 @@ contest JSON. It does not read `data/county_contests`.
 | 2020 | `ny_2020_gen_2020_blocks.zip` | President | Source precinct votes allocated to 2020 blocks |
 | 2022 | `ny_2022_gen_prec.zip`; `nyboe_certified/2022_general_county.csv` | Governor, US Senate, Attorney General, Comptroller; US House, State Assembly, State Senate | Statewide races bridged to VTD20; district races use direct certified totals |
 | 2024 | `ny_2024_gen_2020_blocks_csv.zip`; `nyboe_certified/2024_all_elections_county.csv` | President, US Senate, US House, State Assembly, State Senate | Block allocation for VTD views; direct certified district races on their own layers |
-| 2026 | `2026 GE Accessible Results CERTIFIED 12092026.xlsx` | US House, State Assembly, State Senate | Certified district returns and county portions; county-only statewide view |
+| 2026 | `2026 GE Accessible Results CERTIFIED 12092026.xlsx` | Governor, Attorney General, Comptroller; US House, State Assembly, State Senate | Certified statewide county returns and direct district returns |
 
 Historical OpenElections county CSVs add 14 more county-view contests:
 
@@ -31,7 +31,7 @@ The DRA archive supplies 2008 and 2012 presidential votes for all 14,191
 New York VTD20s and all 62 counties. Rebuild these slices with
 `python scripts/build_ny_dra_presidential_slices.py`. The 2012 source reports
 Democratic and Republican votes only; its `Total` is exactly their sum. The
-picker labels it `[Two-party votes]`. The 2008 source includes 97,015 other
+contest manifest records its two-party coverage. The 2008 source includes 97,015 other
 votes. DRA's archive is CC BY-SA 4.0 with a no-sale condition; the packaged
 license identifies the 2008 and 2012 providers.
 
@@ -68,6 +68,7 @@ python scripts/build_ny_dra_presidential_slices.py
 python scripts/build_nyboe_2010_county_slices.py
 python scripts/build_nyboe_2022_2024_district_slices.py
 python scripts/build_ny_2026_legislative_slices.py
+python scripts/build_ny_2026_county_slices.py
 ```
 
 The 2022 bridge applies the 1% overlap rule. One source precinct with zero
@@ -93,3 +94,6 @@ The 2026 workbook provides certified results for all 26 congressional, 150
 Assembly, and 63 Senate districts, with county portions. It does not provide
 statewide precinct returns, so its statewide contest slices have county rows
 and district results, without a VTD allocation.
+The same workbook supplies certified county results for Governor, Attorney
+General, and Comptroller. Those appear in the Counties layer; their fusion
+ballot lines are combined by candidate and county ballot totals are checked.
