@@ -1,0 +1,391 @@
+{
+  "year": 2022,
+  "scope": "congressional",
+  "contest_type": "governor",
+  "meta": {
+    "source": "Redistricting Data Hub NY 2022 general precinct returns",
+    "input_archive": "data/ny_2022_gen_prec.zip",
+    "method": "direct precinct return aggregation; precinct-to-VTD20 area split with 1% overlap rule and largest-remainder vote allocation",
+    "source_precincts": 13963,
+    "mapped_precincts": 13962,
+    "source_counties": 62,
+    "dem_total": 3140426,
+    "rep_total": 2762591,
+    "other_total": 9295,
+    "total_votes": 5912312,
+    "major_party_contested": true,
+    "vote_coverage_pct": 100,
+    "coverage_basis": "all votes in the supplied precinct file; not certified statewide totals",
+    "spatial_status": "2022 precinct returns directly reported; VTD20 assignments estimated by area",
+    "district_lines_year": 2022,
+    "district_assignment": "direct source precinct field"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 139584,
+        "rep_votes": 185489,
+        "other_votes": 240,
+        "total_votes": 325313,
+        "dem_candidate": "Kathy C. Hochul",
+        "rep_candidate": "Lee Zeldin",
+        "margin": 45905,
+        "margin_pct": 14.111,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "2": {
+        "dem_votes": 100077,
+        "rep_votes": 154618,
+        "other_votes": 195,
+        "total_votes": 254890,
+        "dem_candidate": "Kathy C. Hochul",
+        "rep_candidate": "Lee Zeldin",
+        "margin": 54541,
+        "margin_pct": 21.3979,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "3": {
+        "dem_votes": 122100,
+        "rep_votes": 155603,
+        "other_votes": 253,
+        "total_votes": 277956,
+        "dem_candidate": "Kathy C. Hochul",
+        "rep_candidate": "Lee Zeldin",
+        "margin": 33503,
+        "margin_pct": 12.0533,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "4": {
+        "dem_votes": 130254,
+        "rep_votes": 146232,
+        "other_votes": 246,
+        "total_votes": 276732,
+        "dem_candidate": "Kathy C. Hochul",
+        "rep_candidate": "Lee Zeldin",
+        "margin": 15978,
+        "margin_pct": 5.7738,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "5": {
+        "dem_votes": 104458,
+        "rep_votes": 38515,
+        "other_votes": 204,
+        "total_votes": 143177,
+        "dem_candidate": "Kathy C. Hochul",
+        "rep_candidate": "Lee Zeldin",
+        "margin": -65943,
+        "margin_pct": -46.057,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "6": {
+        "dem_votes": 74399,
+        "rep_votes": 61500,
+        "other_votes": 252,
+        "total_votes": 136151,
+        "dem_candidate": "Kathy C. Hochul",
+        "rep_candidate": "Lee Zeldin",
+        "margin": -12899,
+        "margin_pct": -9.474,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "7": {
+        "dem_votes": 115341,
+        "rep_votes": 36448,
+        "other_votes": 271,
+        "total_votes": 152060,
+        "dem_candidate": "Kathy C. Hochul",
+        "rep_candidate": "Lee Zeldin",
+        "margin": -78893,
+        "margin_pct": -51.8828,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "8": {
+        "dem_votes": 99258,
+        "rep_votes": 43456,
+        "other_votes": 217,
+        "total_votes": 142931,
+        "dem_candidate": "Kathy C. Hochul",
+        "rep_candidate": "Lee Zeldin",
+        "margin": -55802,
+        "margin_pct": -39.0412,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "9": {
+        "dem_votes": 112474,
+        "rep_votes": 53103,
+        "other_votes": 269,
+        "total_votes": 165846,
+        "dem_candidate": "Kathy C. Hochul",
+        "rep_candidate": "Lee Zeldin",
+        "margin": -59371,
+        "margin_pct": -35.7989,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "10": {
+        "dem_votes": 161111,
+        "rep_votes": 38102,
+        "other_votes": 434,
+        "total_votes": 199647,
+        "dem_candidate": "Kathy C. Hochul",
+        "rep_candidate": "Lee Zeldin",
+        "margin": -123009,
+        "margin_pct": -61.6132,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "11": {
+        "dem_votes": 68805,
+        "rep_votes": 120484,
+        "other_votes": 266,
+        "total_votes": 189555,
+        "dem_candidate": "Kathy C. Hochul",
+        "rep_candidate": "Lee Zeldin",
+        "margin": 51679,
+        "margin_pct": 27.2633,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "12": {
+        "dem_votes": 198080,
+        "rep_votes": 49092,
+        "other_votes": 545,
+        "total_votes": 247717,
+        "dem_candidate": "Kathy C. Hochul",
+        "rep_candidate": "Lee Zeldin",
+        "margin": -148988,
+        "margin_pct": -60.1444,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "13": {
+        "dem_votes": 121178,
+        "rep_votes": 19201,
+        "other_votes": 287,
+        "total_votes": 140666,
+        "dem_candidate": "Kathy C. Hochul",
+        "rep_candidate": "Lee Zeldin",
+        "margin": -101977,
+        "margin_pct": -72.4958,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "14": {
+        "dem_votes": 85086,
+        "rep_votes": 35933,
+        "other_votes": 180,
+        "total_votes": 121199,
+        "dem_candidate": "Kathy C. Hochul",
+        "rep_candidate": "Lee Zeldin",
+        "margin": -49153,
+        "margin_pct": -40.5556,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "15": {
+        "dem_votes": 79919,
+        "rep_votes": 20296,
+        "other_votes": 122,
+        "total_votes": 100337,
+        "dem_candidate": "Kathy C. Hochul",
+        "rep_candidate": "Lee Zeldin",
+        "margin": -59623,
+        "margin_pct": -59.4227,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "16": {
+        "dem_votes": 139453,
+        "rep_votes": 79695,
+        "other_votes": 184,
+        "total_votes": 219332,
+        "dem_candidate": "Kathy C. Hochul",
+        "rep_candidate": "Lee Zeldin",
+        "margin": -59758,
+        "margin_pct": -27.2455,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "17": {
+        "dem_votes": 139380,
+        "rep_votes": 149051,
+        "other_votes": 313,
+        "total_votes": 288744,
+        "dem_candidate": "Kathy C. Hochul",
+        "rep_candidate": "Lee Zeldin",
+        "margin": 9671,
+        "margin_pct": 3.3493,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "18": {
+        "dem_votes": 131548,
+        "rep_votes": 138760,
+        "other_votes": 411,
+        "total_votes": 270719,
+        "dem_candidate": "Kathy C. Hochul",
+        "rep_candidate": "Lee Zeldin",
+        "margin": 7212,
+        "margin_pct": 2.664,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "19": {
+        "dem_votes": 134992,
+        "rep_votes": 154384,
+        "other_votes": 474,
+        "total_votes": 289850,
+        "dem_candidate": "Kathy C. Hochul",
+        "rep_candidate": "Lee Zeldin",
+        "margin": 19392,
+        "margin_pct": 6.6904,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "20": {
+        "dem_votes": 154879,
+        "rep_votes": 137736,
+        "other_votes": 735,
+        "total_votes": 293350,
+        "dem_candidate": "Kathy C. Hochul",
+        "rep_candidate": "Lee Zeldin",
+        "margin": -17143,
+        "margin_pct": -5.8439,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "21": {
+        "dem_votes": 103118,
+        "rep_votes": 183345,
+        "other_votes": 480,
+        "total_votes": 286943,
+        "dem_candidate": "Kathy C. Hochul",
+        "rep_candidate": "Lee Zeldin",
+        "margin": 80227,
+        "margin_pct": 27.9592,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "22": {
+        "dem_votes": 126989,
+        "rep_votes": 144310,
+        "other_votes": 599,
+        "total_votes": 271898,
+        "dem_candidate": "Kathy C. Hochul",
+        "rep_candidate": "Lee Zeldin",
+        "margin": 17321,
+        "margin_pct": 6.3704,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "23": {
+        "dem_votes": 109765,
+        "rep_votes": 193064,
+        "other_votes": 560,
+        "total_votes": 303389,
+        "dem_candidate": "Kathy C. Hochul",
+        "rep_candidate": "Lee Zeldin",
+        "margin": 83299,
+        "margin_pct": 27.4562,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "24": {
+        "dem_votes": 96533,
+        "rep_votes": 186582,
+        "other_votes": 513,
+        "total_votes": 283628,
+        "dem_candidate": "Kathy C. Hochul",
+        "rep_candidate": "Lee Zeldin",
+        "margin": 90049,
+        "margin_pct": 31.749,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "25": {
+        "dem_votes": 150273,
+        "rep_votes": 131783,
+        "other_votes": 561,
+        "total_votes": 282617,
+        "dem_candidate": "Kathy C. Hochul",
+        "rep_candidate": "Lee Zeldin",
+        "margin": -18490,
+        "margin_pct": -6.5424,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "26": {
+        "dem_votes": 141372,
+        "rep_votes": 105809,
+        "other_votes": 484,
+        "total_votes": 247665,
+        "dem_candidate": "Kathy C. Hochul",
+        "rep_candidate": "Lee Zeldin",
+        "margin": -35563,
+        "margin_pct": -14.3593,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      }
+    }
+  }
+}

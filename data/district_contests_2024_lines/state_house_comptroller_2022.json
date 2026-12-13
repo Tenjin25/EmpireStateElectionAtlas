@@ -1,0 +1,2128 @@
+{
+  "year": 2022,
+  "scope": "state_house",
+  "contest_type": "comptroller",
+  "meta": {
+    "source": "Redistricting Data Hub NY 2022 general precinct returns",
+    "input_archive": "data/ny_2022_gen_prec.zip",
+    "method": "direct precinct return aggregation; precinct-to-VTD20 area split with 1% overlap rule and largest-remainder vote allocation",
+    "source_precincts": 13963,
+    "mapped_precincts": 13962,
+    "source_counties": 62,
+    "dem_total": 3305103,
+    "rep_total": 2463409,
+    "other_total": 2881,
+    "total_votes": 5771393,
+    "major_party_contested": true,
+    "vote_coverage_pct": 100,
+    "coverage_basis": "all votes in the supplied precinct file; not certified statewide totals",
+    "spatial_status": "2022 precinct returns directly reported; VTD20 assignments estimated by area",
+    "district_lines_year": 2024,
+    "district_assignment": "estimated through VTD20 area bridges",
+    "crosswalk": "data/crosswalks/precinct_to_2024_state_house.csv"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 28821,
+        "rep_votes": 22010,
+        "other_votes": 2,
+        "total_votes": 50833,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -6811,
+        "margin_pct": -13.3988,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "2": {
+        "dem_votes": 24479,
+        "rep_votes": 35844,
+        "other_votes": 7,
+        "total_votes": 60330,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 11365,
+        "margin_pct": 18.8381,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "3": {
+        "dem_votes": 17052,
+        "rep_votes": 23560,
+        "other_votes": 8,
+        "total_votes": 40620,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 6508,
+        "margin_pct": 16.0217,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "4": {
+        "dem_votes": 23653,
+        "rep_votes": 23240,
+        "other_votes": 7,
+        "total_votes": 46900,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -413,
+        "margin_pct": -0.8806,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#e1f5fe"
+        }
+      },
+      "5": {
+        "dem_votes": 19108,
+        "rep_votes": 30822,
+        "other_votes": 10,
+        "total_votes": 49940,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 11714,
+        "margin_pct": 23.4561,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "6": {
+        "dem_votes": 12618,
+        "rep_votes": 8223,
+        "other_votes": 3,
+        "total_votes": 20844,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -4395,
+        "margin_pct": -21.0852,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "7": {
+        "dem_votes": 22774,
+        "rep_votes": 32087,
+        "other_votes": 8,
+        "total_votes": 54869,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 9313,
+        "margin_pct": 16.9732,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "8": {
+        "dem_votes": 24559,
+        "rep_votes": 38515,
+        "other_votes": 9,
+        "total_votes": 63083,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 13956,
+        "margin_pct": 22.1232,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "9": {
+        "dem_votes": 20248,
+        "rep_votes": 34314,
+        "other_votes": 11,
+        "total_votes": 54573,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 14066,
+        "margin_pct": 25.7747,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "10": {
+        "dem_votes": 26740,
+        "rep_votes": 22718,
+        "other_votes": 8,
+        "total_votes": 49466,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -4022,
+        "margin_pct": -8.1308,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "11": {
+        "dem_votes": 18960,
+        "rep_votes": 17805,
+        "other_votes": 11,
+        "total_votes": 36776,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -1155,
+        "margin_pct": -3.1406,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "12": {
+        "dem_votes": 25523,
+        "rep_votes": 28316,
+        "other_votes": 10,
+        "total_votes": 53849,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 2793,
+        "margin_pct": 5.1867,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "13": {
+        "dem_votes": 23936,
+        "rep_votes": 18844,
+        "other_votes": 20,
+        "total_votes": 42800,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -5092,
+        "margin_pct": -11.8972,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "14": {
+        "dem_votes": 27084,
+        "rep_votes": 36154,
+        "other_votes": 8,
+        "total_votes": 63246,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 9070,
+        "margin_pct": 14.3408,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "15": {
+        "dem_votes": 24647,
+        "rep_votes": 27773,
+        "other_votes": 14,
+        "total_votes": 52434,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 3126,
+        "margin_pct": 5.9618,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "16": {
+        "dem_votes": 28217,
+        "rep_votes": 24521,
+        "other_votes": 15,
+        "total_votes": 52753,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -3696,
+        "margin_pct": -7.0062,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "17": {
+        "dem_votes": 21688,
+        "rep_votes": 32628,
+        "other_votes": 13,
+        "total_votes": 54329,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 10940,
+        "margin_pct": 20.1366,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "18": {
+        "dem_votes": 21240,
+        "rep_votes": 3445,
+        "other_votes": 6,
+        "total_votes": 24691,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -17795,
+        "margin_pct": -72.0708,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "19": {
+        "dem_votes": 21980,
+        "rep_votes": 29953,
+        "other_votes": 14,
+        "total_votes": 51947,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 7973,
+        "margin_pct": 15.3483,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "20": {
+        "dem_votes": 21335,
+        "rep_votes": 28419,
+        "other_votes": 8,
+        "total_votes": 49762,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 7084,
+        "margin_pct": 14.2358,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "21": {
+        "dem_votes": 28563,
+        "rep_votes": 23759,
+        "other_votes": 11,
+        "total_votes": 52333,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -4804,
+        "margin_pct": -9.1797,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "22": {
+        "dem_votes": 23794,
+        "rep_votes": 15906,
+        "other_votes": 13,
+        "total_votes": 39713,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -7888,
+        "margin_pct": -19.8625,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "23": {
+        "dem_votes": 13670,
+        "rep_votes": 18219,
+        "other_votes": 26,
+        "total_votes": 31915,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 4549,
+        "margin_pct": 14.2535,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "24": {
+        "dem_votes": 14801,
+        "rep_votes": 7265,
+        "other_votes": 21,
+        "total_votes": 22087,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -7536,
+        "margin_pct": -34.1196,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "25": {
+        "dem_votes": 11619,
+        "rep_votes": 9757,
+        "other_votes": 11,
+        "total_votes": 21387,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -1862,
+        "margin_pct": -8.7062,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "26": {
+        "dem_votes": 18990,
+        "rep_votes": 15735,
+        "other_votes": 15,
+        "total_votes": 34740,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -3255,
+        "margin_pct": -9.3696,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "27": {
+        "dem_votes": 13525,
+        "rep_votes": 11677,
+        "other_votes": 15,
+        "total_votes": 25217,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -1848,
+        "margin_pct": -7.3284,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "28": {
+        "dem_votes": 20184,
+        "rep_votes": 14401,
+        "other_votes": 24,
+        "total_votes": 34609,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -5783,
+        "margin_pct": -16.7095,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "29": {
+        "dem_votes": 23072,
+        "rep_votes": 2307,
+        "other_votes": 13,
+        "total_votes": 25392,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -20765,
+        "margin_pct": -81.7777,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "30": {
+        "dem_votes": 10850,
+        "rep_votes": 6807,
+        "other_votes": 12,
+        "total_votes": 17669,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -4043,
+        "margin_pct": -22.8819,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "31": {
+        "dem_votes": 14798,
+        "rep_votes": 2717,
+        "other_votes": 10,
+        "total_votes": 17525,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -12081,
+        "margin_pct": -68.9358,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "32": {
+        "dem_votes": 19134,
+        "rep_votes": 1948,
+        "other_votes": 26,
+        "total_votes": 21108,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -17186,
+        "margin_pct": -81.4194,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "33": {
+        "dem_votes": 23770,
+        "rep_votes": 4767,
+        "other_votes": 21,
+        "total_votes": 28558,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -19003,
+        "margin_pct": -66.5418,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "34": {
+        "dem_votes": 15640,
+        "rep_votes": 7370,
+        "other_votes": 24,
+        "total_votes": 23034,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -8270,
+        "margin_pct": -35.9034,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "35": {
+        "dem_votes": 9438,
+        "rep_votes": 4721,
+        "other_votes": 5,
+        "total_votes": 14164,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -4717,
+        "margin_pct": -33.3027,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "36": {
+        "dem_votes": 23554,
+        "rep_votes": 6222,
+        "other_votes": 29,
+        "total_votes": 29805,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -17332,
+        "margin_pct": -58.1513,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "37": {
+        "dem_votes": 20220,
+        "rep_votes": 8404,
+        "other_votes": 21,
+        "total_votes": 28645,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -11816,
+        "margin_pct": -41.2498,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "38": {
+        "dem_votes": 10928,
+        "rep_votes": 6853,
+        "other_votes": 20,
+        "total_votes": 17801,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -4075,
+        "margin_pct": -22.892,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "39": {
+        "dem_votes": 10738,
+        "rep_votes": 6025,
+        "other_votes": 11,
+        "total_votes": 16774,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -4713,
+        "margin_pct": -28.0971,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "40": {
+        "dem_votes": 7987,
+        "rep_votes": 7626,
+        "other_votes": 12,
+        "total_votes": 15625,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -361,
+        "margin_pct": -2.3104,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "41": {
+        "dem_votes": 14844,
+        "rep_votes": 13638,
+        "other_votes": 18,
+        "total_votes": 28500,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -1206,
+        "margin_pct": -4.2316,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "42": {
+        "dem_votes": 22580,
+        "rep_votes": 3931,
+        "other_votes": 26,
+        "total_votes": 26537,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -18649,
+        "margin_pct": -70.2755,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "43": {
+        "dem_votes": 27788,
+        "rep_votes": 4740,
+        "other_votes": 19,
+        "total_votes": 32547,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -23048,
+        "margin_pct": -70.8145,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "44": {
+        "dem_votes": 37605,
+        "rep_votes": 6231,
+        "other_votes": 47,
+        "total_votes": 43883,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -31374,
+        "margin_pct": -71.4947,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "45": {
+        "dem_votes": 7564,
+        "rep_votes": 15346,
+        "other_votes": 12,
+        "total_votes": 22922,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 7782,
+        "margin_pct": 33.9499,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "46": {
+        "dem_votes": 14264,
+        "rep_votes": 15165,
+        "other_votes": 23,
+        "total_votes": 29452,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 901,
+        "margin_pct": 3.0592,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "47": {
+        "dem_votes": 7428,
+        "rep_votes": 9739,
+        "other_votes": 15,
+        "total_votes": 17182,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 2311,
+        "margin_pct": 13.4501,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "48": {
+        "dem_votes": 7310,
+        "rep_votes": 16855,
+        "other_votes": 125,
+        "total_votes": 24290,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 9545,
+        "margin_pct": 39.296,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "49": {
+        "dem_votes": 6144,
+        "rep_votes": 8054,
+        "other_votes": 14,
+        "total_votes": 14212,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 1910,
+        "margin_pct": 13.4393,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "50": {
+        "dem_votes": 26800,
+        "rep_votes": 7726,
+        "other_votes": 70,
+        "total_votes": 34596,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -19074,
+        "margin_pct": -55.1335,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "51": {
+        "dem_votes": 15316,
+        "rep_votes": 4279,
+        "other_votes": 24,
+        "total_votes": 19619,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -11037,
+        "margin_pct": -56.2567,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "52": {
+        "dem_votes": 48180,
+        "rep_votes": 4565,
+        "other_votes": 47,
+        "total_votes": 52792,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -43615,
+        "margin_pct": -82.6167,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "53": {
+        "dem_votes": 20315,
+        "rep_votes": 3259,
+        "other_votes": 30,
+        "total_votes": 23604,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -17056,
+        "margin_pct": -72.2589,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "54": {
+        "dem_votes": 12098,
+        "rep_votes": 2195,
+        "other_votes": 10,
+        "total_votes": 14303,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -9903,
+        "margin_pct": -69.2372,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "55": {
+        "dem_votes": 16719,
+        "rep_votes": 1037,
+        "other_votes": 15,
+        "total_votes": 17771,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -15682,
+        "margin_pct": -88.2449,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "56": {
+        "dem_votes": 25873,
+        "rep_votes": 1436,
+        "other_votes": 28,
+        "total_votes": 27337,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -24437,
+        "margin_pct": -89.3917,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "57": {
+        "dem_votes": 35803,
+        "rep_votes": 2352,
+        "other_votes": 48,
+        "total_votes": 38203,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -33451,
+        "margin_pct": -87.5612,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "58": {
+        "dem_votes": 21840,
+        "rep_votes": 1259,
+        "other_votes": 10,
+        "total_votes": 23109,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -20581,
+        "margin_pct": -89.0605,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "59": {
+        "dem_votes": 19167,
+        "rep_votes": 9616,
+        "other_votes": 10,
+        "total_votes": 28793,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -9551,
+        "margin_pct": -33.1713,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "60": {
+        "dem_votes": 17392,
+        "rep_votes": 1616,
+        "other_votes": 9,
+        "total_votes": 19017,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -15776,
+        "margin_pct": -82.9574,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "61": {
+        "dem_votes": 19227,
+        "rep_votes": 10514,
+        "other_votes": 27,
+        "total_votes": 29768,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -8713,
+        "margin_pct": -29.2697,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "62": {
+        "dem_votes": 10712,
+        "rep_votes": 37633,
+        "other_votes": 24,
+        "total_votes": 48369,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 26921,
+        "margin_pct": 55.6575,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "63": {
+        "dem_votes": 15471,
+        "rep_votes": 19958,
+        "other_votes": 27,
+        "total_votes": 35456,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 4487,
+        "margin_pct": 12.6551,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "64": {
+        "dem_votes": 13585,
+        "rep_votes": 24827,
+        "other_votes": 19,
+        "total_votes": 38431,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 11242,
+        "margin_pct": 29.2524,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "65": {
+        "dem_votes": 20522,
+        "rep_votes": 6030,
+        "other_votes": 21,
+        "total_votes": 26573,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -14492,
+        "margin_pct": -54.5366,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "66": {
+        "dem_votes": 36725,
+        "rep_votes": 6461,
+        "other_votes": 27,
+        "total_votes": 43213,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -30264,
+        "margin_pct": -70.0345,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "67": {
+        "dem_votes": 39464,
+        "rep_votes": 7384,
+        "other_votes": 36,
+        "total_votes": 46884,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -32080,
+        "margin_pct": -68.4242,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "68": {
+        "dem_votes": 22338,
+        "rep_votes": 4136,
+        "other_votes": 29,
+        "total_votes": 26503,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -18202,
+        "margin_pct": -68.679,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "69": {
+        "dem_votes": 39701,
+        "rep_votes": 4794,
+        "other_votes": 33,
+        "total_votes": 44528,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -34907,
+        "margin_pct": -78.3934,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "70": {
+        "dem_votes": 28063,
+        "rep_votes": 2259,
+        "other_votes": 31,
+        "total_votes": 30353,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -25804,
+        "margin_pct": -85.013,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "71": {
+        "dem_votes": 26443,
+        "rep_votes": 3279,
+        "other_votes": 45,
+        "total_votes": 29767,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -23164,
+        "margin_pct": -77.8177,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "72": {
+        "dem_votes": 16458,
+        "rep_votes": 4024,
+        "other_votes": 22,
+        "total_votes": 20504,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -12434,
+        "margin_pct": -60.6418,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "73": {
+        "dem_votes": 33124,
+        "rep_votes": 12182,
+        "other_votes": 20,
+        "total_votes": 45326,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -20942,
+        "margin_pct": -46.2031,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "74": {
+        "dem_votes": 30663,
+        "rep_votes": 6594,
+        "other_votes": 45,
+        "total_votes": 37302,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -24069,
+        "margin_pct": -64.5247,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "75": {
+        "dem_votes": 30770,
+        "rep_votes": 6345,
+        "other_votes": 39,
+        "total_votes": 37154,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -24425,
+        "margin_pct": -65.7399,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "76": {
+        "dem_votes": 35770,
+        "rep_votes": 10098,
+        "other_votes": 22,
+        "total_votes": 45890,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -25672,
+        "margin_pct": -55.9425,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "77": {
+        "dem_votes": 10908,
+        "rep_votes": 2121,
+        "other_votes": 10,
+        "total_votes": 13039,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -8787,
+        "margin_pct": -67.3901,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "78": {
+        "dem_votes": 9365,
+        "rep_votes": 2616,
+        "other_votes": 10,
+        "total_votes": 11991,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -6749,
+        "margin_pct": -56.2839,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "79": {
+        "dem_votes": 11012,
+        "rep_votes": 1956,
+        "other_votes": 4,
+        "total_votes": 12972,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -9056,
+        "margin_pct": -69.8119,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "80": {
+        "dem_votes": 12893,
+        "rep_votes": 5253,
+        "other_votes": 11,
+        "total_votes": 18157,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -7640,
+        "margin_pct": -42.0774,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "81": {
+        "dem_votes": 21144,
+        "rep_votes": 6633,
+        "other_votes": 15,
+        "total_votes": 27792,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -14511,
+        "margin_pct": -52.2129,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "82": {
+        "dem_votes": 19061,
+        "rep_votes": 10320,
+        "other_votes": 15,
+        "total_votes": 29396,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -8741,
+        "margin_pct": -29.7353,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "83": {
+        "dem_votes": 18560,
+        "rep_votes": 1664,
+        "other_votes": 9,
+        "total_votes": 20233,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -16896,
+        "margin_pct": -83.5071,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "84": {
+        "dem_votes": 10924,
+        "rep_votes": 2406,
+        "other_votes": 9,
+        "total_votes": 13339,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -8518,
+        "margin_pct": -63.8579,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "85": {
+        "dem_votes": 11254,
+        "rep_votes": 2483,
+        "other_votes": 9,
+        "total_votes": 13746,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -8771,
+        "margin_pct": -63.8077,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "86": {
+        "dem_votes": 8702,
+        "rep_votes": 2265,
+        "other_votes": 7,
+        "total_votes": 10974,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -6437,
+        "margin_pct": -58.6568,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "87": {
+        "dem_votes": 13806,
+        "rep_votes": 3147,
+        "other_votes": 9,
+        "total_votes": 16962,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -10659,
+        "margin_pct": -62.8405,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "88": {
+        "dem_votes": 33829,
+        "rep_votes": 20296,
+        "other_votes": 6,
+        "total_votes": 54131,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -13533,
+        "margin_pct": -25.0005,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "89": {
+        "dem_votes": 19797,
+        "rep_votes": 5461,
+        "other_votes": 5,
+        "total_votes": 25263,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -14336,
+        "margin_pct": -56.747,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "90": {
+        "dem_votes": 17896,
+        "rep_votes": 15227,
+        "other_votes": 7,
+        "total_votes": 33130,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -2669,
+        "margin_pct": -8.0561,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "91": {
+        "dem_votes": 24977,
+        "rep_votes": 13998,
+        "other_votes": 6,
+        "total_votes": 38981,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -10979,
+        "margin_pct": -28.165,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "92": {
+        "dem_votes": 35219,
+        "rep_votes": 17615,
+        "other_votes": 6,
+        "total_votes": 52840,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -17604,
+        "margin_pct": -33.3157,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "93": {
+        "dem_votes": 33755,
+        "rep_votes": 20157,
+        "other_votes": 6,
+        "total_votes": 53918,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -13598,
+        "margin_pct": -25.2198,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "94": {
+        "dem_votes": 24185,
+        "rep_votes": 33081,
+        "other_votes": 11,
+        "total_votes": 57277,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 8896,
+        "margin_pct": 15.5315,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "95": {
+        "dem_votes": 29443,
+        "rep_votes": 16886,
+        "other_votes": 10,
+        "total_votes": 46339,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -12557,
+        "margin_pct": -27.0981,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "96": {
+        "dem_votes": 25553,
+        "rep_votes": 20458,
+        "other_votes": 18,
+        "total_votes": 46029,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -5095,
+        "margin_pct": -11.0691,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "97": {
+        "dem_votes": 17434,
+        "rep_votes": 17410,
+        "other_votes": 70,
+        "total_votes": 34914,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -24,
+        "margin_pct": -0.0687,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "98": {
+        "dem_votes": 18779,
+        "rep_votes": 27296,
+        "other_votes": 34,
+        "total_votes": 46109,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 8517,
+        "margin_pct": 18.4714,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "99": {
+        "dem_votes": 20090,
+        "rep_votes": 17488,
+        "other_votes": 32,
+        "total_votes": 37610,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -2602,
+        "margin_pct": -6.9184,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "100": {
+        "dem_votes": 17286,
+        "rep_votes": 16963,
+        "other_votes": 15,
+        "total_votes": 34264,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -323,
+        "margin_pct": -0.9427,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#e1f5fe"
+        }
+      },
+      "101": {
+        "dem_votes": 22582,
+        "rep_votes": 28853,
+        "other_votes": 14,
+        "total_votes": 51449,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 6271,
+        "margin_pct": 12.1888,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "102": {
+        "dem_votes": 25707,
+        "rep_votes": 33869,
+        "other_votes": 21,
+        "total_votes": 59597,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 8162,
+        "margin_pct": 13.6953,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "103": {
+        "dem_votes": 40916,
+        "rep_votes": 19954,
+        "other_votes": 31,
+        "total_votes": 60901,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -20962,
+        "margin_pct": -34.4198,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "104": {
+        "dem_votes": 22955,
+        "rep_votes": 16244,
+        "other_votes": 10,
+        "total_votes": 39209,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -6711,
+        "margin_pct": -17.116,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "105": {
+        "dem_votes": 23550,
+        "rep_votes": 31368,
+        "other_votes": 21,
+        "total_votes": 54939,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 7818,
+        "margin_pct": 14.2303,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "106": {
+        "dem_votes": 32051,
+        "rep_votes": 24860,
+        "other_votes": 19,
+        "total_votes": 56930,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -7191,
+        "margin_pct": -12.6313,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "107": {
+        "dem_votes": 34976,
+        "rep_votes": 27891,
+        "other_votes": 28,
+        "total_votes": 62895,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -7085,
+        "margin_pct": -11.2648,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "108": {
+        "dem_votes": 24592,
+        "rep_votes": 14798,
+        "other_votes": 13,
+        "total_votes": 39403,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -9794,
+        "margin_pct": -24.856,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "109": {
+        "dem_votes": 30145,
+        "rep_votes": 9256,
+        "other_votes": 44,
+        "total_votes": 39445,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -20889,
+        "margin_pct": -52.9573,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "110": {
+        "dem_votes": 34511,
+        "rep_votes": 20290,
+        "other_votes": 29,
+        "total_votes": 54830,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -14221,
+        "margin_pct": -25.9365,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "111": {
+        "dem_votes": 20065,
+        "rep_votes": 17000,
+        "other_votes": 20,
+        "total_votes": 37085,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -3065,
+        "margin_pct": -8.2648,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "112": {
+        "dem_votes": 31516,
+        "rep_votes": 30023,
+        "other_votes": 16,
+        "total_votes": 61555,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -1493,
+        "margin_pct": -2.4255,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "113": {
+        "dem_votes": 29794,
+        "rep_votes": 24366,
+        "other_votes": 21,
+        "total_votes": 54181,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -5428,
+        "margin_pct": -10.0183,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "114": {
+        "dem_votes": 23548,
+        "rep_votes": 30608,
+        "other_votes": 15,
+        "total_votes": 54171,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 7060,
+        "margin_pct": 13.0328,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "115": {
+        "dem_votes": 26016,
+        "rep_votes": 21811,
+        "other_votes": 5,
+        "total_votes": 47832,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -4205,
+        "margin_pct": -8.7912,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "116": {
+        "dem_votes": 19115,
+        "rep_votes": 23280,
+        "other_votes": 8,
+        "total_votes": 42403,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 4165,
+        "margin_pct": 9.8224,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "117": {
+        "dem_votes": 12910,
+        "rep_votes": 25991,
+        "other_votes": 8,
+        "total_votes": 38909,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 13081,
+        "margin_pct": 33.6195,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "118": {
+        "dem_votes": 17571,
+        "rep_votes": 32038,
+        "other_votes": 12,
+        "total_votes": 49621,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 14467,
+        "margin_pct": 29.155,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "119": {
+        "dem_votes": 15931,
+        "rep_votes": 18205,
+        "other_votes": 14,
+        "total_votes": 34150,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 2274,
+        "margin_pct": 6.6589,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "120": {
+        "dem_votes": 16691,
+        "rep_votes": 29072,
+        "other_votes": 10,
+        "total_votes": 45773,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 12381,
+        "margin_pct": 27.0487,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "121": {
+        "dem_votes": 19428,
+        "rep_votes": 30033,
+        "other_votes": 22,
+        "total_votes": 49483,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 10605,
+        "margin_pct": 21.4316,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "122": {
+        "dem_votes": 22661,
+        "rep_votes": 29248,
+        "other_votes": 14,
+        "total_votes": 51923,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 6587,
+        "margin_pct": 12.6861,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "123": {
+        "dem_votes": 23082,
+        "rep_votes": 17385,
+        "other_votes": 18,
+        "total_votes": 40485,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -5697,
+        "margin_pct": -14.0719,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "124": {
+        "dem_votes": 18358,
+        "rep_votes": 28696,
+        "other_votes": 26,
+        "total_votes": 47080,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 10338,
+        "margin_pct": 21.9584,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "125": {
+        "dem_votes": 30636,
+        "rep_votes": 13162,
+        "other_votes": 21,
+        "total_votes": 43819,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -17474,
+        "margin_pct": -39.8777,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "126": {
+        "dem_votes": 29029,
+        "rep_votes": 28330,
+        "other_votes": 21,
+        "total_votes": 57380,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -699,
+        "margin_pct": -1.2182,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "127": {
+        "dem_votes": 30405,
+        "rep_votes": 25421,
+        "other_votes": 21,
+        "total_votes": 55847,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -4984,
+        "margin_pct": -8.9244,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "128": {
+        "dem_votes": 26385,
+        "rep_votes": 14336,
+        "other_votes": 14,
+        "total_votes": 40735,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -12049,
+        "margin_pct": -29.579,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "129": {
+        "dem_votes": 21126,
+        "rep_votes": 11189,
+        "other_votes": 14,
+        "total_votes": 32329,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -9937,
+        "margin_pct": -30.7371,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "130": {
+        "dem_votes": 23061,
+        "rep_votes": 31413,
+        "other_votes": 21,
+        "total_votes": 54495,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 8352,
+        "margin_pct": 15.3262,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "131": {
+        "dem_votes": 23498,
+        "rep_votes": 28493,
+        "other_votes": 22,
+        "total_votes": 52013,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 4995,
+        "margin_pct": 9.6034,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "132": {
+        "dem_votes": 18446,
+        "rep_votes": 30987,
+        "other_votes": 20,
+        "total_votes": 49453,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 12541,
+        "margin_pct": 25.3594,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "133": {
+        "dem_votes": 21965,
+        "rep_votes": 33210,
+        "other_votes": 17,
+        "total_votes": 55192,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 11245,
+        "margin_pct": 20.3743,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "134": {
+        "dem_votes": 23064,
+        "rep_votes": 29288,
+        "other_votes": 23,
+        "total_votes": 52375,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 6224,
+        "margin_pct": 11.8835,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "135": {
+        "dem_votes": 37572,
+        "rep_votes": 26596,
+        "other_votes": 25,
+        "total_votes": 64193,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -10976,
+        "margin_pct": -17.0984,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "136": {
+        "dem_votes": 32865,
+        "rep_votes": 15259,
+        "other_votes": 23,
+        "total_votes": 48147,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -17606,
+        "margin_pct": -36.5672,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "137": {
+        "dem_votes": 17136,
+        "rep_votes": 7248,
+        "other_votes": 15,
+        "total_votes": 24399,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -9888,
+        "margin_pct": -40.5263,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "138": {
+        "dem_votes": 29014,
+        "rep_votes": 16955,
+        "other_votes": 19,
+        "total_votes": 45988,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -12059,
+        "margin_pct": -26.2221,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "139": {
+        "dem_votes": 16487,
+        "rep_votes": 31934,
+        "other_votes": 22,
+        "total_votes": 48443,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 15447,
+        "margin_pct": 31.887,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "140": {
+        "dem_votes": 28449,
+        "rep_votes": 18933,
+        "other_votes": 28,
+        "total_votes": 47410,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -9516,
+        "margin_pct": -20.0717,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "141": {
+        "dem_votes": 23680,
+        "rep_votes": 3097,
+        "other_votes": 19,
+        "total_votes": 26796,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -20583,
+        "margin_pct": -76.8137,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "142": {
+        "dem_votes": 25069,
+        "rep_votes": 20199,
+        "other_votes": 26,
+        "total_votes": 45294,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -4870,
+        "margin_pct": -10.752,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "143": {
+        "dem_votes": 22852,
+        "rep_votes": 19123,
+        "other_votes": 23,
+        "total_votes": 41998,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -3729,
+        "margin_pct": -8.879,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "144": {
+        "dem_votes": 23313,
+        "rep_votes": 34628,
+        "other_votes": 11,
+        "total_votes": 57952,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 11315,
+        "margin_pct": 19.5248,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "145": {
+        "dem_votes": 21682,
+        "rep_votes": 25328,
+        "other_votes": 11,
+        "total_votes": 47021,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 3646,
+        "margin_pct": 7.754,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "146": {
+        "dem_votes": 29859,
+        "rep_votes": 19228,
+        "other_votes": 20,
+        "total_votes": 49107,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -10631,
+        "margin_pct": -21.6486,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "147": {
+        "dem_votes": 23582,
+        "rep_votes": 39353,
+        "other_votes": 14,
+        "total_votes": 62949,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 15771,
+        "margin_pct": 25.0536,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "148": {
+        "dem_votes": 14075,
+        "rep_votes": 29610,
+        "other_votes": 9,
+        "total_votes": 43694,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 15535,
+        "margin_pct": 35.5541,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "149": {
+        "dem_votes": 25227,
+        "rep_votes": 15442,
+        "other_votes": 34,
+        "total_votes": 40703,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": -9785,
+        "margin_pct": -24.04,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "150": {
+        "dem_votes": 18080,
+        "rep_votes": 25074,
+        "other_votes": 16,
+        "total_votes": 43170,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Paul Rodriguez",
+        "margin": 6994,
+        "margin_pct": 16.2011,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      }
+    }
+  }
+}

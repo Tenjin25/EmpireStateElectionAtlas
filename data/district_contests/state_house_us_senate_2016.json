@@ -1,0 +1,2126 @@
+{
+  "year": 2016,
+  "scope": "state_house",
+  "contest_type": "us_senate",
+  "meta": {
+    "source": "Redistricting Data Hub NY 2016 general, allocated to 2020 blocks",
+    "input_archive": "data/ny_2016_gen_2020_blocks.zip",
+    "method": "VAP_MOD block allocation in source; county-preserving largest-remainder rounding to VTDs and districts",
+    "source_counties": 62,
+    "source_blocks": 288819,
+    "dem_total": 5221962,
+    "rep_total": 2009378,
+    "other_total": 165013,
+    "total_votes": 7396353,
+    "major_party_contested": true,
+    "vote_coverage_pct": 100,
+    "coverage_basis": "all votes in the supplied block file; not certified statewide totals",
+    "spatial_status": "estimated allocation to 2020 blocks from 2016 precinct returns",
+    "district_lines_year": 2022,
+    "crosswalk": "data/crosswalks/block20_to_2022_state_house.csv"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 35732,
+        "rep_votes": 20597,
+        "other_votes": 1065,
+        "total_votes": 57394,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -15135,
+        "margin_pct": -26.3704,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "2": {
+        "dem_votes": 33068,
+        "rep_votes": 26973,
+        "other_votes": 973,
+        "total_votes": 61014,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -6095,
+        "margin_pct": -9.9895,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "3": {
+        "dem_votes": 28742,
+        "rep_votes": 19626,
+        "other_votes": 1014,
+        "total_votes": 49382,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -9116,
+        "margin_pct": -18.4602,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "4": {
+        "dem_votes": 36158,
+        "rep_votes": 20100,
+        "other_votes": 1209,
+        "total_votes": 57467,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -16058,
+        "margin_pct": -27.943,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "5": {
+        "dem_votes": 32853,
+        "rep_votes": 24638,
+        "other_votes": 1120,
+        "total_votes": 58611,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -8215,
+        "margin_pct": -14.0161,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "6": {
+        "dem_votes": 26767,
+        "rep_votes": 6548,
+        "other_votes": 678,
+        "total_votes": 33993,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -20219,
+        "margin_pct": -59.4799,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "7": {
+        "dem_votes": 35203,
+        "rep_votes": 25105,
+        "other_votes": 1149,
+        "total_votes": 61457,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -10098,
+        "margin_pct": -16.431,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "8": {
+        "dem_votes": 36186,
+        "rep_votes": 31227,
+        "other_votes": 1030,
+        "total_votes": 68443,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -4959,
+        "margin_pct": -7.2454,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "9": {
+        "dem_votes": 34139,
+        "rep_votes": 26545,
+        "other_votes": 950,
+        "total_votes": 61634,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -7594,
+        "margin_pct": -12.3211,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "10": {
+        "dem_votes": 37409,
+        "rep_votes": 20026,
+        "other_votes": 1027,
+        "total_votes": 58462,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -17383,
+        "margin_pct": -29.7338,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "11": {
+        "dem_votes": 33944,
+        "rep_votes": 13624,
+        "other_votes": 862,
+        "total_votes": 48430,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -20320,
+        "margin_pct": -41.9575,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "12": {
+        "dem_votes": 37257,
+        "rep_votes": 24784,
+        "other_votes": 1141,
+        "total_votes": 63182,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -12473,
+        "margin_pct": -19.7414,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "13": {
+        "dem_votes": 36857,
+        "rep_votes": 15784,
+        "other_votes": 858,
+        "total_votes": 53499,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -21073,
+        "margin_pct": -39.3895,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "14": {
+        "dem_votes": 42176,
+        "rep_votes": 28105,
+        "other_votes": 966,
+        "total_votes": 71247,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -14071,
+        "margin_pct": -19.7496,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "15": {
+        "dem_votes": 38630,
+        "rep_votes": 24792,
+        "other_votes": 934,
+        "total_votes": 64356,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -13838,
+        "margin_pct": -21.5023,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "16": {
+        "dem_votes": 41018,
+        "rep_votes": 19647,
+        "other_votes": 863,
+        "total_votes": 61528,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -21371,
+        "margin_pct": -34.7338,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "17": {
+        "dem_votes": 35855,
+        "rep_votes": 26429,
+        "other_votes": 971,
+        "total_votes": 63255,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -9426,
+        "margin_pct": -14.9016,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "18": {
+        "dem_votes": 38084,
+        "rep_votes": 2753,
+        "other_votes": 602,
+        "total_votes": 41439,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -35331,
+        "margin_pct": -85.2603,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "19": {
+        "dem_votes": 34991,
+        "rep_votes": 25934,
+        "other_votes": 882,
+        "total_votes": 61807,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -9057,
+        "margin_pct": -14.6537,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "20": {
+        "dem_votes": 36405,
+        "rep_votes": 19770,
+        "other_votes": 716,
+        "total_votes": 56891,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -16635,
+        "margin_pct": -29.2401,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "21": {
+        "dem_votes": 42536,
+        "rep_votes": 20934,
+        "other_votes": 909,
+        "total_votes": 64379,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -21602,
+        "margin_pct": -33.5544,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "22": {
+        "dem_votes": 40018,
+        "rep_votes": 14274,
+        "other_votes": 820,
+        "total_votes": 55112,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -25744,
+        "margin_pct": -46.7121,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "23": {
+        "dem_votes": 29870,
+        "rep_votes": 10691,
+        "other_votes": 577,
+        "total_votes": 41138,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -19179,
+        "margin_pct": -46.6211,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "24": {
+        "dem_votes": 31134,
+        "rep_votes": 5664,
+        "other_votes": 633,
+        "total_votes": 37431,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -25470,
+        "margin_pct": -68.0452,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "25": {
+        "dem_votes": 22925,
+        "rep_votes": 6973,
+        "other_votes": 605,
+        "total_votes": 30503,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -15952,
+        "margin_pct": -52.2965,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "26": {
+        "dem_votes": 33020,
+        "rep_votes": 11395,
+        "other_votes": 821,
+        "total_votes": 45236,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -21625,
+        "margin_pct": -47.8048,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "27": {
+        "dem_votes": 24715,
+        "rep_votes": 7809,
+        "other_votes": 670,
+        "total_votes": 33194,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -16906,
+        "margin_pct": -50.9309,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "28": {
+        "dem_votes": 32982,
+        "rep_votes": 10559,
+        "other_votes": 1178,
+        "total_votes": 44719,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -22423,
+        "margin_pct": -50.142,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "29": {
+        "dem_votes": 42481,
+        "rep_votes": 1875,
+        "other_votes": 561,
+        "total_votes": 44917,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -40606,
+        "margin_pct": -90.4023,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "30": {
+        "dem_votes": 25457,
+        "rep_votes": 5904,
+        "other_votes": 825,
+        "total_votes": 32186,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -19553,
+        "margin_pct": -60.75,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "31": {
+        "dem_votes": 32350,
+        "rep_votes": 1924,
+        "other_votes": 451,
+        "total_votes": 34725,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -30426,
+        "margin_pct": -87.6199,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "32": {
+        "dem_votes": 38217,
+        "rep_votes": 1302,
+        "other_votes": 497,
+        "total_votes": 40016,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -36915,
+        "margin_pct": -92.2506,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "33": {
+        "dem_votes": 42991,
+        "rep_votes": 3512,
+        "other_votes": 640,
+        "total_votes": 47143,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -39479,
+        "margin_pct": -83.7431,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "34": {
+        "dem_votes": 29212,
+        "rep_votes": 4779,
+        "other_votes": 1124,
+        "total_votes": 35115,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -24433,
+        "margin_pct": -69.58,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "35": {
+        "dem_votes": 22693,
+        "rep_votes": 3068,
+        "other_votes": 494,
+        "total_votes": 26255,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -19625,
+        "margin_pct": -74.7477,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "36": {
+        "dem_votes": 35903,
+        "rep_votes": 4553,
+        "other_votes": 1640,
+        "total_votes": 42096,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -31350,
+        "margin_pct": -74.4726,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "37": {
+        "dem_votes": 31777,
+        "rep_votes": 5721,
+        "other_votes": 1474,
+        "total_votes": 38972,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -26056,
+        "margin_pct": -66.8583,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "38": {
+        "dem_votes": 25423,
+        "rep_votes": 4661,
+        "other_votes": 815,
+        "total_votes": 30899,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -20762,
+        "margin_pct": -67.1931,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "39": {
+        "dem_votes": 22832,
+        "rep_votes": 4017,
+        "other_votes": 752,
+        "total_votes": 27601,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -18815,
+        "margin_pct": -68.1678,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "40": {
+        "dem_votes": 17352,
+        "rep_votes": 4845,
+        "other_votes": 504,
+        "total_votes": 22701,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -12507,
+        "margin_pct": -55.0945,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "41": {
+        "dem_votes": 29939,
+        "rep_votes": 8356,
+        "other_votes": 686,
+        "total_votes": 38981,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -21583,
+        "margin_pct": -55.368,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "42": {
+        "dem_votes": 37304,
+        "rep_votes": 2248,
+        "other_votes": 1117,
+        "total_votes": 40669,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -35056,
+        "margin_pct": -86.1983,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "43": {
+        "dem_votes": 42104,
+        "rep_votes": 2602,
+        "other_votes": 1524,
+        "total_votes": 46230,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -39502,
+        "margin_pct": -85.4467,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "44": {
+        "dem_votes": 46059,
+        "rep_votes": 4360,
+        "other_votes": 2283,
+        "total_votes": 52702,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -41699,
+        "margin_pct": -79.1222,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "45": {
+        "dem_votes": 17336,
+        "rep_votes": 9028,
+        "other_votes": 537,
+        "total_votes": 26901,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -8308,
+        "margin_pct": -30.8836,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "46": {
+        "dem_votes": 26766,
+        "rep_votes": 10819,
+        "other_votes": 924,
+        "total_votes": 38509,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -15947,
+        "margin_pct": -41.4111,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "47": {
+        "dem_votes": 16513,
+        "rep_votes": 6541,
+        "other_votes": 602,
+        "total_votes": 23656,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -9972,
+        "margin_pct": -42.1542,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "48": {
+        "dem_votes": 15510,
+        "rep_votes": 7818,
+        "other_votes": 358,
+        "total_votes": 23686,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -7692,
+        "margin_pct": -32.4749,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "49": {
+        "dem_votes": 14132,
+        "rep_votes": 5161,
+        "other_votes": 493,
+        "total_votes": 19786,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -8971,
+        "margin_pct": -45.3401,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "50": {
+        "dem_votes": 29906,
+        "rep_votes": 3423,
+        "other_votes": 1910,
+        "total_votes": 35239,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -26483,
+        "margin_pct": -75.1525,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "51": {
+        "dem_votes": 24654,
+        "rep_votes": 2745,
+        "other_votes": 1256,
+        "total_votes": 28655,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -21909,
+        "margin_pct": -76.4579,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "52": {
+        "dem_votes": 55255,
+        "rep_votes": 3809,
+        "other_votes": 2317,
+        "total_votes": 61381,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -51446,
+        "margin_pct": -83.8142,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "53": {
+        "dem_votes": 35109,
+        "rep_votes": 1926,
+        "other_votes": 1931,
+        "total_votes": 38966,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -33183,
+        "margin_pct": -85.1589,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "54": {
+        "dem_votes": 27396,
+        "rep_votes": 1383,
+        "other_votes": 868,
+        "total_votes": 29647,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -26013,
+        "margin_pct": -87.7424,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "55": {
+        "dem_votes": 34207,
+        "rep_votes": 767,
+        "other_votes": 671,
+        "total_votes": 35645,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -33440,
+        "margin_pct": -93.814,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "56": {
+        "dem_votes": 41091,
+        "rep_votes": 892,
+        "other_votes": 1823,
+        "total_votes": 43806,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -40199,
+        "margin_pct": -91.766,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "57": {
+        "dem_votes": 46708,
+        "rep_votes": 1379,
+        "other_votes": 2231,
+        "total_votes": 50318,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -45329,
+        "margin_pct": -90.0851,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "58": {
+        "dem_votes": 40267,
+        "rep_votes": 932,
+        "other_votes": 474,
+        "total_votes": 41673,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -39335,
+        "margin_pct": -94.3897,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "59": {
+        "dem_votes": 36866,
+        "rep_votes": 6081,
+        "other_votes": 550,
+        "total_votes": 43497,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -30785,
+        "margin_pct": -70.775,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "60": {
+        "dem_votes": 36205,
+        "rep_votes": 1098,
+        "other_votes": 463,
+        "total_votes": 37766,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -35107,
+        "margin_pct": -92.9593,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "61": {
+        "dem_votes": 33329,
+        "rep_votes": 7698,
+        "other_votes": 895,
+        "total_votes": 41922,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -25631,
+        "margin_pct": -61.1397,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "62": {
+        "dem_votes": 27606,
+        "rep_votes": 26122,
+        "other_votes": 576,
+        "total_votes": 54304,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -1484,
+        "margin_pct": -2.7328,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "63": {
+        "dem_votes": 31731,
+        "rep_votes": 14116,
+        "other_votes": 726,
+        "total_votes": 46573,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -17615,
+        "margin_pct": -37.8223,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "64": {
+        "dem_votes": 28699,
+        "rep_votes": 19138,
+        "other_votes": 934,
+        "total_votes": 48771,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -9561,
+        "margin_pct": -19.6039,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "65": {
+        "dem_votes": 34220,
+        "rep_votes": 4848,
+        "other_votes": 1387,
+        "total_votes": 40455,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -29372,
+        "margin_pct": -72.6041,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "66": {
+        "dem_votes": 51119,
+        "rep_votes": 6681,
+        "other_votes": 1927,
+        "total_votes": 59727,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -44438,
+        "margin_pct": -74.4019,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "67": {
+        "dem_votes": 50180,
+        "rep_votes": 6870,
+        "other_votes": 1340,
+        "total_votes": 58390,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -43310,
+        "margin_pct": -74.1737,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "68": {
+        "dem_votes": 41924,
+        "rep_votes": 3314,
+        "other_votes": 1202,
+        "total_votes": 46440,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -38610,
+        "margin_pct": -83.1395,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "69": {
+        "dem_votes": 55916,
+        "rep_votes": 4657,
+        "other_votes": 1876,
+        "total_votes": 62449,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -51259,
+        "margin_pct": -82.0814,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "70": {
+        "dem_votes": 48289,
+        "rep_votes": 1582,
+        "other_votes": 1609,
+        "total_votes": 51480,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -46707,
+        "margin_pct": -90.7284,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "71": {
+        "dem_votes": 45731,
+        "rep_votes": 2302,
+        "other_votes": 1706,
+        "total_votes": 49739,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -43429,
+        "margin_pct": -87.3138,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "72": {
+        "dem_votes": 39649,
+        "rep_votes": 2437,
+        "other_votes": 1353,
+        "total_votes": 43439,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -37212,
+        "margin_pct": -85.665,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "73": {
+        "dem_votes": 45539,
+        "rep_votes": 12227,
+        "other_votes": 991,
+        "total_votes": 58757,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -33312,
+        "margin_pct": -56.6945,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "74": {
+        "dem_votes": 44603,
+        "rep_votes": 6692,
+        "other_votes": 1674,
+        "total_votes": 52969,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -37911,
+        "margin_pct": -71.5721,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "75": {
+        "dem_votes": 42827,
+        "rep_votes": 6288,
+        "other_votes": 1312,
+        "total_votes": 50427,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -36539,
+        "margin_pct": -72.4592,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "76": {
+        "dem_votes": 46872,
+        "rep_votes": 9995,
+        "other_votes": 1157,
+        "total_votes": 58024,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -36877,
+        "margin_pct": -63.5547,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "77": {
+        "dem_votes": 30351,
+        "rep_votes": 1135,
+        "other_votes": 374,
+        "total_votes": 31860,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -29216,
+        "margin_pct": -91.7012,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "78": {
+        "dem_votes": 25987,
+        "rep_votes": 1579,
+        "other_votes": 511,
+        "total_votes": 28077,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -24408,
+        "margin_pct": -86.9324,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "79": {
+        "dem_votes": 30811,
+        "rep_votes": 1043,
+        "other_votes": 360,
+        "total_votes": 32214,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -29768,
+        "margin_pct": -92.407,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "80": {
+        "dem_votes": 30466,
+        "rep_votes": 3761,
+        "other_votes": 668,
+        "total_votes": 34895,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -26705,
+        "margin_pct": -76.5296,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "81": {
+        "dem_votes": 36113,
+        "rep_votes": 4960,
+        "other_votes": 1002,
+        "total_votes": 42075,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -31153,
+        "margin_pct": -74.0416,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "82": {
+        "dem_votes": 34747,
+        "rep_votes": 6833,
+        "other_votes": 637,
+        "total_votes": 42217,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -27914,
+        "margin_pct": -66.1203,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "83": {
+        "dem_votes": 36935,
+        "rep_votes": 1074,
+        "other_votes": 411,
+        "total_votes": 38420,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -35861,
+        "margin_pct": -93.3394,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "84": {
+        "dem_votes": 29459,
+        "rep_votes": 1232,
+        "other_votes": 485,
+        "total_votes": 31176,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -28227,
+        "margin_pct": -90.5408,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "85": {
+        "dem_votes": 30624,
+        "rep_votes": 1291,
+        "other_votes": 393,
+        "total_votes": 32308,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -29333,
+        "margin_pct": -90.7918,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "86": {
+        "dem_votes": 26953,
+        "rep_votes": 1110,
+        "other_votes": 372,
+        "total_votes": 28435,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -25843,
+        "margin_pct": -90.8845,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "87": {
+        "dem_votes": 31659,
+        "rep_votes": 1884,
+        "other_votes": 509,
+        "total_votes": 34052,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -29775,
+        "margin_pct": -87.4398,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "88": {
+        "dem_votes": 45558,
+        "rep_votes": 18429,
+        "other_votes": 1008,
+        "total_votes": 64995,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -27129,
+        "margin_pct": -41.7401,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "89": {
+        "dem_votes": 36205,
+        "rep_votes": 4719,
+        "other_votes": 779,
+        "total_votes": 41703,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -31486,
+        "margin_pct": -75.5006,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "90": {
+        "dem_votes": 32017,
+        "rep_votes": 13367,
+        "other_votes": 760,
+        "total_votes": 46144,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -18650,
+        "margin_pct": -40.417,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "91": {
+        "dem_votes": 36004,
+        "rep_votes": 12937,
+        "other_votes": 832,
+        "total_votes": 49773,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -23067,
+        "margin_pct": -46.3444,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "92": {
+        "dem_votes": 45949,
+        "rep_votes": 16048,
+        "other_votes": 1281,
+        "total_votes": 63278,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -29901,
+        "margin_pct": -47.2534,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "93": {
+        "dem_votes": 43541,
+        "rep_votes": 19630,
+        "other_votes": 1180,
+        "total_votes": 64351,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -23911,
+        "margin_pct": -37.1572,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "94": {
+        "dem_votes": 34776,
+        "rep_votes": 28511,
+        "other_votes": 1078,
+        "total_votes": 64365,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -6265,
+        "margin_pct": -9.7336,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "95": {
+        "dem_votes": 38485,
+        "rep_votes": 15077,
+        "other_votes": 1163,
+        "total_votes": 54725,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -23408,
+        "margin_pct": -42.7739,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "96": {
+        "dem_votes": 39779,
+        "rep_votes": 18710,
+        "other_votes": 991,
+        "total_votes": 59480,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -21069,
+        "margin_pct": -35.422,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "97": {
+        "dem_votes": 27772,
+        "rep_votes": 12502,
+        "other_votes": 617,
+        "total_votes": 40891,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -15270,
+        "margin_pct": -37.3432,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "98": {
+        "dem_votes": 30724,
+        "rep_votes": 24676,
+        "other_votes": 1161,
+        "total_votes": 56561,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -6048,
+        "margin_pct": -10.6929,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "99": {
+        "dem_votes": 26881,
+        "rep_votes": 15275,
+        "other_votes": 776,
+        "total_votes": 42932,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -11606,
+        "margin_pct": -27.0334,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "100": {
+        "dem_votes": 28675,
+        "rep_votes": 14921,
+        "other_votes": 971,
+        "total_votes": 44567,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -13754,
+        "margin_pct": -30.8614,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "101": {
+        "dem_votes": 30163,
+        "rep_votes": 24623,
+        "other_votes": 1286,
+        "total_votes": 56072,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -5540,
+        "margin_pct": -9.8802,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "102": {
+        "dem_votes": 33002,
+        "rep_votes": 27893,
+        "other_votes": 1505,
+        "total_votes": 62400,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -5109,
+        "margin_pct": -8.1875,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "103": {
+        "dem_votes": 44255,
+        "rep_votes": 17780,
+        "other_votes": 2340,
+        "total_votes": 64375,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -26475,
+        "margin_pct": -41.1262,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "104": {
+        "dem_votes": 31442,
+        "rep_votes": 14457,
+        "other_votes": 1219,
+        "total_votes": 47118,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -16985,
+        "margin_pct": -36.0478,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "105": {
+        "dem_votes": 31074,
+        "rep_votes": 27689,
+        "other_votes": 1265,
+        "total_votes": 60028,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -3385,
+        "margin_pct": -5.639,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "106": {
+        "dem_votes": 36565,
+        "rep_votes": 21851,
+        "other_votes": 1599,
+        "total_votes": 60015,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -14714,
+        "margin_pct": -24.5172,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "107": {
+        "dem_votes": 41918,
+        "rep_votes": 23963,
+        "other_votes": 1657,
+        "total_votes": 67538,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -17955,
+        "margin_pct": -26.585,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "108": {
+        "dem_votes": 33430,
+        "rep_votes": 12842,
+        "other_votes": 1455,
+        "total_votes": 47727,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -20588,
+        "margin_pct": -43.137,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "109": {
+        "dem_votes": 39342,
+        "rep_votes": 8643,
+        "other_votes": 1656,
+        "total_votes": 49641,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -30699,
+        "margin_pct": -61.842,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "110": {
+        "dem_votes": 43141,
+        "rep_votes": 18788,
+        "other_votes": 1356,
+        "total_votes": 63285,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -24353,
+        "margin_pct": -38.4815,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "111": {
+        "dem_votes": 30317,
+        "rep_votes": 15139,
+        "other_votes": 1130,
+        "total_votes": 46586,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -15178,
+        "margin_pct": -32.5806,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "112": {
+        "dem_votes": 37755,
+        "rep_votes": 26253,
+        "other_votes": 1398,
+        "total_votes": 65406,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -11502,
+        "margin_pct": -17.5855,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "113": {
+        "dem_votes": 37054,
+        "rep_votes": 20721,
+        "other_votes": 1804,
+        "total_votes": 59579,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -16333,
+        "margin_pct": -27.414,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "114": {
+        "dem_votes": 30938,
+        "rep_votes": 24727,
+        "other_votes": 1579,
+        "total_votes": 57244,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -6211,
+        "margin_pct": -10.85,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "115": {
+        "dem_votes": 32475,
+        "rep_votes": 18996,
+        "other_votes": 1509,
+        "total_votes": 52980,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -13479,
+        "margin_pct": -25.4417,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "116": {
+        "dem_votes": 29700,
+        "rep_votes": 17683,
+        "other_votes": 1124,
+        "total_votes": 48507,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -12017,
+        "margin_pct": -24.7737,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "117": {
+        "dem_votes": 22576,
+        "rep_votes": 19833,
+        "other_votes": 929,
+        "total_votes": 43338,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -2743,
+        "margin_pct": -6.3293,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "118": {
+        "dem_votes": 29458,
+        "rep_votes": 24911,
+        "other_votes": 1235,
+        "total_votes": 55604,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -4547,
+        "margin_pct": -8.1775,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "119": {
+        "dem_votes": 26585,
+        "rep_votes": 13883,
+        "other_votes": 960,
+        "total_votes": 41428,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -12702,
+        "margin_pct": -30.6604,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "120": {
+        "dem_votes": 29666,
+        "rep_votes": 22001,
+        "other_votes": 1240,
+        "total_votes": 52907,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -7665,
+        "margin_pct": -14.4877,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "121": {
+        "dem_votes": 32435,
+        "rep_votes": 25237,
+        "other_votes": 1553,
+        "total_votes": 59225,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -7198,
+        "margin_pct": -12.1537,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "122": {
+        "dem_votes": 34357,
+        "rep_votes": 23149,
+        "other_votes": 1460,
+        "total_votes": 58966,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -11208,
+        "margin_pct": -19.0076,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "123": {
+        "dem_votes": 35428,
+        "rep_votes": 15617,
+        "other_votes": 1566,
+        "total_votes": 52611,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -19811,
+        "margin_pct": -37.6556,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "124": {
+        "dem_votes": 30237,
+        "rep_votes": 25483,
+        "other_votes": 1257,
+        "total_votes": 56977,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -4754,
+        "margin_pct": -8.3437,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "125": {
+        "dem_votes": 37833,
+        "rep_votes": 12669,
+        "other_votes": 2474,
+        "total_votes": 52976,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -25164,
+        "margin_pct": -47.5008,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "126": {
+        "dem_votes": 42049,
+        "rep_votes": 22722,
+        "other_votes": 1300,
+        "total_votes": 66071,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -19327,
+        "margin_pct": -29.2519,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "127": {
+        "dem_votes": 43014,
+        "rep_votes": 20649,
+        "other_votes": 1255,
+        "total_votes": 64918,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -22365,
+        "margin_pct": -34.4512,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "128": {
+        "dem_votes": 40087,
+        "rep_votes": 11868,
+        "other_votes": 1247,
+        "total_votes": 53202,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -28219,
+        "margin_pct": -53.0412,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "129": {
+        "dem_votes": 32581,
+        "rep_votes": 9355,
+        "other_votes": 1286,
+        "total_votes": 43222,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -23226,
+        "margin_pct": -53.7365,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "130": {
+        "dem_votes": 33968,
+        "rep_votes": 26946,
+        "other_votes": 1272,
+        "total_votes": 62186,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -7022,
+        "margin_pct": -11.2919,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "131": {
+        "dem_votes": 33749,
+        "rep_votes": 22035,
+        "other_votes": 1386,
+        "total_votes": 57170,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -11714,
+        "margin_pct": -20.4898,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "132": {
+        "dem_votes": 29284,
+        "rep_votes": 28874,
+        "other_votes": 1393,
+        "total_votes": 59551,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -410,
+        "margin_pct": -0.6885,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#e1f5fe"
+        }
+      },
+      "133": {
+        "dem_votes": 32494,
+        "rep_votes": 28445,
+        "other_votes": 1508,
+        "total_votes": 62447,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -4049,
+        "margin_pct": -6.4839,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "134": {
+        "dem_votes": 37943,
+        "rep_votes": 25013,
+        "other_votes": 1151,
+        "total_votes": 64107,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -12930,
+        "margin_pct": -20.1694,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "135": {
+        "dem_votes": 46457,
+        "rep_votes": 25194,
+        "other_votes": 1455,
+        "total_votes": 73106,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -21263,
+        "margin_pct": -29.0852,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "136": {
+        "dem_votes": 45999,
+        "rep_votes": 14486,
+        "other_votes": 1715,
+        "total_votes": 62200,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -31513,
+        "margin_pct": -50.664,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "137": {
+        "dem_votes": 34116,
+        "rep_votes": 6621,
+        "other_votes": 972,
+        "total_votes": 41709,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -27495,
+        "margin_pct": -65.921,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "138": {
+        "dem_votes": 38709,
+        "rep_votes": 15559,
+        "other_votes": 1939,
+        "total_votes": 56207,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -23150,
+        "margin_pct": -41.187,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "139": {
+        "dem_votes": 28082,
+        "rep_votes": 27959,
+        "other_votes": 1273,
+        "total_votes": 57314,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -123,
+        "margin_pct": -0.2146,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "140": {
+        "dem_votes": 40980,
+        "rep_votes": 15882,
+        "other_votes": 1465,
+        "total_votes": 58327,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -25098,
+        "margin_pct": -43.0298,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "141": {
+        "dem_votes": 40573,
+        "rep_votes": 2734,
+        "other_votes": 857,
+        "total_votes": 44164,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -37839,
+        "margin_pct": -85.6784,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "142": {
+        "dem_votes": 39243,
+        "rep_votes": 15398,
+        "other_votes": 1076,
+        "total_votes": 55717,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -23845,
+        "margin_pct": -42.7966,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "143": {
+        "dem_votes": 37182,
+        "rep_votes": 15524,
+        "other_votes": 1038,
+        "total_votes": 53744,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -21658,
+        "margin_pct": -40.2985,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "144": {
+        "dem_votes": 34518,
+        "rep_votes": 27746,
+        "other_votes": 1116,
+        "total_votes": 63380,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -6772,
+        "margin_pct": -10.6848,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "145": {
+        "dem_votes": 35370,
+        "rep_votes": 20327,
+        "other_votes": 1025,
+        "total_votes": 56722,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -15043,
+        "margin_pct": -26.5206,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "146": {
+        "dem_votes": 40445,
+        "rep_votes": 17449,
+        "other_votes": 1066,
+        "total_votes": 58960,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -22996,
+        "margin_pct": -39.0027,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "147": {
+        "dem_votes": 35918,
+        "rep_votes": 30429,
+        "other_votes": 1152,
+        "total_votes": 67499,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -5489,
+        "margin_pct": -8.132,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "148": {
+        "dem_votes": 24254,
+        "rep_votes": 24971,
+        "other_votes": 1068,
+        "total_votes": 50293,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": 717,
+        "margin_pct": 1.4256,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "149": {
+        "dem_votes": 36371,
+        "rep_votes": 12069,
+        "other_votes": 1406,
+        "total_votes": 49846,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -24302,
+        "margin_pct": -48.7542,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "150": {
+        "dem_votes": 30036,
+        "rep_votes": 21786,
+        "other_votes": 1034,
+        "total_votes": 52856,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Wendy Long",
+        "margin": -8250,
+        "margin_pct": -15.6084,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      }
+    }
+  }
+}

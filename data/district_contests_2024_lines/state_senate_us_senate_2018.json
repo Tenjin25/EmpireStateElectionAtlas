@@ -1,0 +1,908 @@
+{
+  "year": 2018,
+  "scope": "state_senate",
+  "contest_type": "us_senate",
+  "meta": {
+    "source": "Redistricting Data Hub NY 2018 general, allocated to 2020 blocks",
+    "input_archive": "data/ny_2018_gen_2020_blocks.zip",
+    "method": "VAP_MOD block allocation in source; county-preserving largest-remainder rounding to VTDs and districts",
+    "source_counties": 62,
+    "source_blocks": 288819,
+    "dem_total": 4057250,
+    "rep_total": 1998565,
+    "other_total": 3872,
+    "total_votes": 6059687,
+    "major_party_contested": true,
+    "vote_coverage_pct": 100,
+    "coverage_basis": "all votes in the supplied block file; not certified statewide totals",
+    "spatial_status": "estimated allocation to 2020 blocks from 2018 precinct returns",
+    "district_lines_year": 2022,
+    "crosswalk": "data/crosswalks/block20_to_2022_state_senate.csv"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 69872,
+        "rep_votes": 54554,
+        "other_votes": 38,
+        "total_votes": 124464,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -15318,
+        "margin_pct": -12.3072,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "2": {
+        "dem_votes": 69057,
+        "rep_votes": 62254,
+        "other_votes": 42,
+        "total_votes": 131353,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -6803,
+        "margin_pct": -5.1792,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "3": {
+        "dem_votes": 53636,
+        "rep_votes": 51073,
+        "other_votes": 26,
+        "total_votes": 104735,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -2563,
+        "margin_pct": -2.4471,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "4": {
+        "dem_votes": 55406,
+        "rep_votes": 25434,
+        "other_votes": 19,
+        "total_votes": 80859,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -29972,
+        "margin_pct": -37.067,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "5": {
+        "dem_votes": 67010,
+        "rep_votes": 59759,
+        "other_votes": 39,
+        "total_votes": 126808,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -7251,
+        "margin_pct": -5.7181,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "6": {
+        "dem_votes": 72420,
+        "rep_votes": 28723,
+        "other_votes": 40,
+        "total_votes": 101183,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -43697,
+        "margin_pct": -43.1861,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "7": {
+        "dem_votes": 70490,
+        "rep_votes": 47665,
+        "other_votes": 58,
+        "total_votes": 118213,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -22825,
+        "margin_pct": -19.3084,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "8": {
+        "dem_votes": 58606,
+        "rep_votes": 69423,
+        "other_votes": 29,
+        "total_votes": 128058,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": 10817,
+        "margin_pct": 8.447,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "9": {
+        "dem_votes": 67217,
+        "rep_votes": 45467,
+        "other_votes": 38,
+        "total_votes": 112722,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -21750,
+        "margin_pct": -19.2953,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "10": {
+        "dem_votes": 60532,
+        "rep_votes": 10609,
+        "other_votes": 38,
+        "total_votes": 71179,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -49923,
+        "margin_pct": -70.1373,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "11": {
+        "dem_votes": 53937,
+        "rep_votes": 18860,
+        "other_votes": 51,
+        "total_votes": 72848,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -35077,
+        "margin_pct": -48.1509,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "12": {
+        "dem_votes": 52045,
+        "rep_votes": 11581,
+        "other_votes": 78,
+        "total_votes": 63704,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -40464,
+        "margin_pct": -63.5188,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "13": {
+        "dem_votes": 41272,
+        "rep_votes": 5469,
+        "other_votes": 37,
+        "total_votes": 46778,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -35803,
+        "margin_pct": -76.5381,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "14": {
+        "dem_votes": 74343,
+        "rep_votes": 7731,
+        "other_votes": 77,
+        "total_votes": 82151,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -66612,
+        "margin_pct": -81.0848,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "15": {
+        "dem_votes": 43123,
+        "rep_votes": 15069,
+        "other_votes": 37,
+        "total_votes": 58229,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -28054,
+        "margin_pct": -48.1787,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "16": {
+        "dem_votes": 36995,
+        "rep_votes": 15139,
+        "other_votes": 47,
+        "total_votes": 52181,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -21856,
+        "margin_pct": -41.885,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "17": {
+        "dem_votes": 26158,
+        "rep_votes": 12249,
+        "other_votes": 40,
+        "total_votes": 38447,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -13909,
+        "margin_pct": -36.1771,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "18": {
+        "dem_votes": 58151,
+        "rep_votes": 3787,
+        "other_votes": 61,
+        "total_votes": 61999,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -54364,
+        "margin_pct": -87.6853,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "19": {
+        "dem_votes": 69552,
+        "rep_votes": 3349,
+        "other_votes": 33,
+        "total_votes": 72934,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -66203,
+        "margin_pct": -90.7711,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "20": {
+        "dem_votes": 98344,
+        "rep_votes": 4916,
+        "other_votes": 98,
+        "total_votes": 103358,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -93428,
+        "margin_pct": -90.3926,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "21": {
+        "dem_votes": 73121,
+        "rep_votes": 9841,
+        "other_votes": 62,
+        "total_votes": 83024,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -63280,
+        "margin_pct": -76.2189,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "22": {
+        "dem_votes": 20743,
+        "rep_votes": 26311,
+        "other_votes": 105,
+        "total_votes": 47159,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": 5568,
+        "margin_pct": 11.8069,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "23": {
+        "dem_votes": 45202,
+        "rep_votes": 21088,
+        "other_votes": 74,
+        "total_votes": 66364,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -24114,
+        "margin_pct": -36.336,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "24": {
+        "dem_votes": 40302,
+        "rep_votes": 54798,
+        "other_votes": 69,
+        "total_votes": 95169,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": 14496,
+        "margin_pct": 15.2319,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "25": {
+        "dem_votes": 83623,
+        "rep_votes": 1689,
+        "other_votes": 92,
+        "total_votes": 85404,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -81934,
+        "margin_pct": -95.937,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "26": {
+        "dem_votes": 84393,
+        "rep_votes": 13621,
+        "other_votes": 119,
+        "total_votes": 98133,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -70772,
+        "margin_pct": -72.1185,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "27": {
+        "dem_votes": 83169,
+        "rep_votes": 9715,
+        "other_votes": 142,
+        "total_votes": 93026,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -73454,
+        "margin_pct": -78.9607,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "28": {
+        "dem_votes": 87870,
+        "rep_votes": 18446,
+        "other_votes": 148,
+        "total_votes": 106464,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -69424,
+        "margin_pct": -65.2089,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "29": {
+        "dem_votes": 65077,
+        "rep_votes": 4390,
+        "other_votes": 57,
+        "total_votes": 69524,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -60687,
+        "margin_pct": -87.2893,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "30": {
+        "dem_votes": 92781,
+        "rep_votes": 3399,
+        "other_votes": 116,
+        "total_votes": 96296,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -89382,
+        "margin_pct": -92.8201,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "31": {
+        "dem_votes": 73535,
+        "rep_votes": 4856,
+        "other_votes": 94,
+        "total_votes": 78485,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -68679,
+        "margin_pct": -87.5059,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "32": {
+        "dem_votes": 49654,
+        "rep_votes": 1868,
+        "other_votes": 25,
+        "total_votes": 51547,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -47786,
+        "margin_pct": -92.7037,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "33": {
+        "dem_votes": 52485,
+        "rep_votes": 6140,
+        "other_votes": 57,
+        "total_votes": 58682,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -46345,
+        "margin_pct": -78.9765,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "34": {
+        "dem_votes": 56698,
+        "rep_votes": 12388,
+        "other_votes": 45,
+        "total_votes": 69131,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -44310,
+        "margin_pct": -64.0957,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "35": {
+        "dem_votes": 68412,
+        "rep_votes": 25551,
+        "other_votes": 56,
+        "total_votes": 94019,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -42861,
+        "margin_pct": -45.5876,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "36": {
+        "dem_votes": 72851,
+        "rep_votes": 5205,
+        "other_votes": 28,
+        "total_votes": 78084,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -67646,
+        "margin_pct": -86.6323,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "37": {
+        "dem_votes": 76548,
+        "rep_votes": 35824,
+        "other_votes": 80,
+        "total_votes": 112452,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -40724,
+        "margin_pct": -36.2146,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "38": {
+        "dem_votes": 56720,
+        "rep_votes": 36398,
+        "other_votes": 56,
+        "total_votes": 93174,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -20322,
+        "margin_pct": -21.8108,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "39": {
+        "dem_votes": 62787,
+        "rep_votes": 47269,
+        "other_votes": 41,
+        "total_votes": 110097,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -15518,
+        "margin_pct": -14.0948,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "40": {
+        "dem_votes": 74823,
+        "rep_votes": 48585,
+        "other_votes": 73,
+        "total_votes": 123481,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -26238,
+        "margin_pct": -21.2486,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "41": {
+        "dem_votes": 85241,
+        "rep_votes": 54714,
+        "other_votes": 83,
+        "total_votes": 140038,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -30527,
+        "margin_pct": -21.7991,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "42": {
+        "dem_votes": 53842,
+        "rep_votes": 42699,
+        "other_votes": 30,
+        "total_votes": 96571,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -11143,
+        "margin_pct": -11.5387,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "43": {
+        "dem_votes": 68530,
+        "rep_votes": 48312,
+        "other_votes": 69,
+        "total_votes": 116911,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -20218,
+        "margin_pct": -17.2935,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "44": {
+        "dem_votes": 69866,
+        "rep_votes": 50830,
+        "other_votes": 28,
+        "total_votes": 120724,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -19036,
+        "margin_pct": -15.7682,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "45": {
+        "dem_votes": 63109,
+        "rep_votes": 44368,
+        "other_votes": 23,
+        "total_votes": 107500,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -18741,
+        "margin_pct": -17.4335,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "46": {
+        "dem_votes": 73885,
+        "rep_votes": 43129,
+        "other_votes": 110,
+        "total_votes": 117124,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -30756,
+        "margin_pct": -26.2593,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "47": {
+        "dem_votes": 106456,
+        "rep_votes": 11412,
+        "other_votes": 186,
+        "total_votes": 118054,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -95044,
+        "margin_pct": -80.5089,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "48": {
+        "dem_votes": 66426,
+        "rep_votes": 41122,
+        "other_votes": 87,
+        "total_votes": 107635,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -25304,
+        "margin_pct": -23.5091,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "49": {
+        "dem_votes": 43923,
+        "rep_votes": 52962,
+        "other_votes": 38,
+        "total_votes": 96923,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": 9039,
+        "margin_pct": 9.326,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "50": {
+        "dem_votes": 70722,
+        "rep_votes": 53713,
+        "other_votes": 77,
+        "total_votes": 124512,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -17009,
+        "margin_pct": -13.6605,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "51": {
+        "dem_votes": 60278,
+        "rep_votes": 57780,
+        "other_votes": 64,
+        "total_votes": 118122,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -2498,
+        "margin_pct": -2.1148,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "52": {
+        "dem_votes": 73596,
+        "rep_votes": 39193,
+        "other_votes": 160,
+        "total_votes": 112949,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -34403,
+        "margin_pct": -30.4589,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "53": {
+        "dem_votes": 54614,
+        "rep_votes": 55021,
+        "other_votes": 54,
+        "total_votes": 109689,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": 407,
+        "margin_pct": 0.371,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "54": {
+        "dem_votes": 60452,
+        "rep_votes": 62465,
+        "other_votes": 39,
+        "total_votes": 122956,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": 2013,
+        "margin_pct": 1.6372,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "55": {
+        "dem_votes": 85304,
+        "rep_votes": 44426,
+        "other_votes": 52,
+        "total_votes": 129782,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -40878,
+        "margin_pct": -31.4974,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "56": {
+        "dem_votes": 66419,
+        "rep_votes": 35071,
+        "other_votes": 48,
+        "total_votes": 101538,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -31348,
+        "margin_pct": -30.8732,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "57": {
+        "dem_votes": 46399,
+        "rep_votes": 62276,
+        "other_votes": 33,
+        "total_votes": 108708,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": 15877,
+        "margin_pct": 14.6052,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "58": {
+        "dem_votes": 52485,
+        "rep_votes": 62894,
+        "other_votes": 48,
+        "total_votes": 115427,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": 10409,
+        "margin_pct": 9.0178,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "59": {
+        "dem_votes": 79968,
+        "rep_votes": 9655,
+        "other_votes": 140,
+        "total_votes": 89763,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -70313,
+        "margin_pct": -78.3318,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "60": {
+        "dem_votes": 68932,
+        "rep_votes": 68846,
+        "other_votes": 0,
+        "total_votes": 137778,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -86,
+        "margin_pct": -0.0624,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "61": {
+        "dem_votes": 73336,
+        "rep_votes": 39161,
+        "other_votes": 0,
+        "total_votes": 112497,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -34175,
+        "margin_pct": -30.3786,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "62": {
+        "dem_votes": 50751,
+        "rep_votes": 58170,
+        "other_votes": 38,
+        "total_votes": 108959,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": 7419,
+        "margin_pct": 6.809,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "63": {
+        "dem_votes": 63756,
+        "rep_votes": 19853,
+        "other_votes": 0,
+        "total_votes": 83609,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Chele Chiavacci Farley",
+        "margin": -43903,
+        "margin_pct": -52.5099,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2574 @@
+{
+  "year": 2024,
+  "scope": "state_house",
+  "contest_type": "state_house",
+  "meta": {
+    "source": "New York State Board of Elections certified general election results",
+    "source_url": "https://results.elections.ny.gov/search?df=2024&dt=2024",
+    "input_csv": "data/nyboe_certified/2024_all_elections_county.csv",
+    "method": "direct certified district and county-portion totals; fusion ballot lines summed by candidate",
+    "source_districts": 150,
+    "source_counties": 62,
+    "dem_total": 4203227,
+    "rep_total": 3001967,
+    "other_total": 55338,
+    "total_votes": 7260532,
+    "major_party_contested": true,
+    "spatial_status": "direct district totals; no statewide precinct allocation",
+    "district_lines_year": 2024
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 35244,
+        "rep_votes": 27253,
+        "other_votes": 26,
+        "total_votes": 62523,
+        "dem_candidate": "Tommy John Schiavoni",
+        "rep_candidate": "Stephen F. Kiely",
+        "margin": -7991,
+        "margin_pct": -12.7809,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        },
+        "winner_candidate": "Tommy John Schiavoni",
+        "winner_party": "DEM",
+        "winner_votes": 35244
+      },
+      "2": {
+        "dem_votes": 25455,
+        "rep_votes": 46488,
+        "other_votes": 28,
+        "total_votes": 71971,
+        "dem_candidate": "Tricia L. Chiaramonte",
+        "rep_candidate": "Jodi A. Giglio",
+        "margin": 21033,
+        "margin_pct": 29.2243,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        },
+        "winner_candidate": "Jodi A. Giglio",
+        "winner_party": "REP",
+        "winner_votes": 46488
+      },
+      "3": {
+        "dem_votes": 21451,
+        "rep_votes": 32634,
+        "other_votes": 14,
+        "total_votes": 54099,
+        "dem_candidate": "Trina R. Miles",
+        "rep_candidate": "Joseph P. De Stefano",
+        "margin": 11183,
+        "margin_pct": 20.6714,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        },
+        "winner_candidate": "Joseph P. De Stefano",
+        "winner_party": "REP",
+        "winner_votes": 32634
+      },
+      "4": {
+        "dem_votes": 30795,
+        "rep_votes": 29964,
+        "other_votes": 36,
+        "total_votes": 60795,
+        "dem_candidate": "Rebecca A. Kassay",
+        "rep_candidate": "Edward A. Flood",
+        "margin": -831,
+        "margin_pct": -1.3669,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        },
+        "winner_candidate": "Rebecca A. Kassay",
+        "winner_party": "DEM",
+        "winner_votes": 30795
+      },
+      "5": {
+        "dem_votes": 22783,
+        "rep_votes": 41474,
+        "other_votes": 47,
+        "total_votes": 64304,
+        "dem_candidate": "Michael A. Reynolds",
+        "rep_candidate": "Douglas M. Smith",
+        "margin": 18691,
+        "margin_pct": 29.0666,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        },
+        "winner_candidate": "Douglas M. Smith",
+        "winner_party": "REP",
+        "winner_votes": 41474
+      },
+      "6": {
+        "dem_votes": 22039,
+        "rep_votes": 11483,
+        "other_votes": 16,
+        "total_votes": 33538,
+        "dem_candidate": "Philip R. Ramos",
+        "rep_candidate": "Daniel Mitola",
+        "margin": -10556,
+        "margin_pct": -31.4747,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        },
+        "winner_candidate": "Philip R. Ramos",
+        "winner_party": "DEM",
+        "winner_votes": 22039
+      },
+      "7": {
+        "dem_votes": 25003,
+        "rep_votes": 42656,
+        "other_votes": 18,
+        "total_votes": 67677,
+        "dem_candidate": "Garrett J. Petersen",
+        "rep_candidate": "Jarett C. Gandolfo",
+        "margin": 17653,
+        "margin_pct": 26.0842,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        },
+        "winner_candidate": "Jarett C. Gandolfo",
+        "winner_party": "REP",
+        "winner_votes": 42656
+      },
+      "8": {
+        "dem_votes": 26016,
+        "rep_votes": 50568,
+        "other_votes": 28,
+        "total_votes": 76612,
+        "dem_candidate": "Steven P. Basileo",
+        "rep_candidate": "Michael J. Fitzpatrick",
+        "margin": 24552,
+        "margin_pct": 32.0472,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "winner_candidate": "Michael J. Fitzpatrick",
+        "winner_party": "REP",
+        "winner_votes": 50568
+      },
+      "9": {
+        "dem_votes": 22372,
+        "rep_votes": 46458,
+        "other_votes": 21,
+        "total_votes": 68851,
+        "dem_candidate": "Steven J. Dellavecchia",
+        "rep_candidate": "Michael A. Durso",
+        "margin": 24086,
+        "margin_pct": 34.9828,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "winner_candidate": "Michael A. Durso",
+        "winner_party": "REP",
+        "winner_votes": 46458
+      },
+      "10": {
+        "dem_votes": 35938,
+        "rep_votes": 28287,
+        "other_votes": 45,
+        "total_votes": 64270,
+        "dem_candidate": "Steve Stern",
+        "rep_candidate": "Aamir Sultan",
+        "margin": -7651,
+        "margin_pct": -11.9045,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        },
+        "winner_candidate": "Steve Stern",
+        "winner_party": "DEM",
+        "winner_votes": 35938
+      },
+      "11": {
+        "dem_votes": 26878,
+        "rep_votes": 25981,
+        "other_votes": 27,
+        "total_votes": 52886,
+        "dem_candidate": "Kwani B. O'Pharrow",
+        "rep_candidate": "Joseph R. Cardinale",
+        "margin": -897,
+        "margin_pct": -1.6961,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        },
+        "winner_candidate": "Kwani B. O'Pharrow",
+        "winner_party": "DEM",
+        "winner_votes": 26878
+      },
+      "12": {
+        "dem_votes": 29137,
+        "rep_votes": 38808,
+        "other_votes": 53,
+        "total_votes": 67998,
+        "dem_candidate": "Thomas J. Cox",
+        "rep_candidate": "Keith Brown",
+        "margin": 9671,
+        "margin_pct": 14.2225,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        },
+        "winner_candidate": "Keith Brown",
+        "winner_party": "REP",
+        "winner_votes": 38808
+      },
+      "13": {
+        "dem_votes": 30850,
+        "rep_votes": 25200,
+        "other_votes": 99,
+        "total_votes": 56149,
+        "dem_candidate": "Charles D. Lavine",
+        "rep_candidate": "Ruka Anzai",
+        "margin": -5650,
+        "margin_pct": -10.0625,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        },
+        "winner_candidate": "Charles D. Lavine",
+        "winner_party": "DEM",
+        "winner_votes": 30850
+      },
+      "14": {
+        "dem_votes": 27907,
+        "rep_votes": 49645,
+        "other_votes": 55,
+        "total_votes": 77607,
+        "dem_candidate": "Ellen M. Lederer DeFrancesco",
+        "rep_candidate": "David G. McDonough",
+        "margin": 21738,
+        "margin_pct": 28.0104,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        },
+        "winner_candidate": "David G. McDonough",
+        "winner_party": "REP",
+        "winner_votes": 49645
+      },
+      "15": {
+        "dem_votes": 28081,
+        "rep_votes": 38847,
+        "other_votes": 103,
+        "total_votes": 67031,
+        "dem_candidate": "William L. Murphy",
+        "rep_candidate": "Jacob Ryan Blumencranz",
+        "margin": 10766,
+        "margin_pct": 16.0612,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        },
+        "winner_candidate": "Jacob Ryan Blumencranz",
+        "winner_party": "REP",
+        "winner_votes": 38847
+      },
+      "16": {
+        "dem_votes": 34104,
+        "rep_votes": 34843,
+        "other_votes": 111,
+        "total_votes": 69058,
+        "dem_candidate": "Gina L. Sillitti",
+        "rep_candidate": "Daniel J. Norber",
+        "margin": 739,
+        "margin_pct": 1.0701,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        },
+        "winner_candidate": "Daniel J. Norber",
+        "winner_party": "REP",
+        "winner_votes": 34843
+      },
+      "17": {
+        "dem_votes": 23887,
+        "rep_votes": 45027,
+        "other_votes": 79,
+        "total_votes": 68993,
+        "dem_candidate": "Harpreet S. Toor",
+        "rep_candidate": "John K. Mikulin",
+        "margin": 21140,
+        "margin_pct": 30.6408,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "winner_candidate": "John K. Mikulin",
+        "winner_party": "REP",
+        "winner_votes": 45027
+      },
+      "18": {
+        "dem_votes": 33418,
+        "rep_votes": 7274,
+        "other_votes": 40,
+        "total_votes": 40732,
+        "dem_candidate": "Noah Burroughs",
+        "rep_candidate": "Danielle Samantha Smikle",
+        "margin": -26144,
+        "margin_pct": -64.1854,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Noah Burroughs",
+        "winner_party": "DEM",
+        "winner_votes": 33418
+      },
+      "19": {
+        "dem_votes": 23726,
+        "rep_votes": 42865,
+        "other_votes": 88,
+        "total_votes": 66679,
+        "dem_candidate": "Sanjeev Kumar Jindal",
+        "rep_candidate": "Edward P. Ra",
+        "margin": 19139,
+        "margin_pct": 28.7032,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        },
+        "winner_candidate": "Edward P. Ra",
+        "winner_party": "REP",
+        "winner_votes": 42865
+      },
+      "20": {
+        "dem_votes": 23616,
+        "rep_votes": 39591,
+        "other_votes": 57,
+        "total_votes": 63264,
+        "dem_candidate": "Tina M. Posterli",
+        "rep_candidate": "Eric G. Brown",
+        "margin": 15975,
+        "margin_pct": 25.2513,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        },
+        "winner_candidate": "Eric G. Brown",
+        "winner_party": "REP",
+        "winner_votes": 39591
+      },
+      "21": {
+        "dem_votes": 36036,
+        "rep_votes": 33424,
+        "other_votes": 75,
+        "total_votes": 69535,
+        "dem_candidate": "Judy A. Griffin",
+        "rep_candidate": "Brian F. Curran",
+        "margin": -2612,
+        "margin_pct": -3.7564,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        },
+        "winner_candidate": "Judy A. Griffin",
+        "winner_party": "DEM",
+        "winner_votes": 36036
+      },
+      "22": {
+        "dem_votes": 36552,
+        "rep_votes": 22205,
+        "other_votes": 227,
+        "total_votes": 58984,
+        "dem_candidate": "Michaelle C. Solages",
+        "rep_candidate": "Ian Joseph Bergstrom",
+        "margin": -14347,
+        "margin_pct": -24.3235,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        },
+        "winner_candidate": "Michaelle C. Solages",
+        "winner_party": "DEM",
+        "winner_votes": 36552
+      },
+      "23": {
+        "dem_votes": 24235,
+        "rep_votes": 22667,
+        "other_votes": 92,
+        "total_votes": 46994,
+        "dem_candidate": "Stacey G. Pheffer Amato",
+        "rep_candidate": "Thomas P. Sullivan",
+        "margin": -1568,
+        "margin_pct": -3.3366,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        },
+        "winner_candidate": "Stacey G. Pheffer Amato",
+        "winner_party": "DEM",
+        "winner_votes": 24235
+      },
+      "24": {
+        "dem_votes": 23300,
+        "rep_votes": 13383,
+        "other_votes": 1456,
+        "total_votes": 38139,
+        "dem_candidate": "David I. Weprin",
+        "rep_candidate": "Ruben D. Cruz, II",
+        "margin": -9917,
+        "margin_pct": -26.0023,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        },
+        "winner_candidate": "David I. Weprin",
+        "winner_party": "DEM",
+        "winner_votes": 23300
+      },
+      "25": {
+        "dem_votes": 16712,
+        "rep_votes": 14741,
+        "other_votes": 135,
+        "total_votes": 31588,
+        "dem_candidate": "Nily D. Rozic",
+        "rep_candidate": "Kenneth Paek",
+        "margin": -1971,
+        "margin_pct": -6.2397,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        },
+        "winner_candidate": "Nily D. Rozic",
+        "winner_party": "DEM",
+        "winner_votes": 16712
+      },
+      "26": {
+        "dem_votes": 27022,
+        "rep_votes": 0,
+        "other_votes": 12880,
+        "total_votes": 39902,
+        "dem_candidate": "Edward C. Braunstein",
+        "rep_candidate": "",
+        "margin": -27022,
+        "margin_pct": -67.7209,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Edward C. Braunstein",
+        "winner_party": "DEM",
+        "winner_votes": 27022
+      },
+      "27": {
+        "dem_votes": 20429,
+        "rep_votes": 15150,
+        "other_votes": 96,
+        "total_votes": 35675,
+        "dem_candidate": "Sam Berger",
+        "rep_candidate": "Angelo King",
+        "margin": -5279,
+        "margin_pct": -14.7975,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        },
+        "winner_candidate": "Sam Berger",
+        "winner_party": "DEM",
+        "winner_votes": 20429
+      },
+      "28": {
+        "dem_votes": 28376,
+        "rep_votes": 19900,
+        "other_votes": 117,
+        "total_votes": 48393,
+        "dem_candidate": "Andrew D. Hevesi",
+        "rep_candidate": "Jonathan D. Rinaldi",
+        "margin": -8476,
+        "margin_pct": -17.5149,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        },
+        "winner_candidate": "Andrew D. Hevesi",
+        "winner_party": "DEM",
+        "winner_votes": 28376
+      },
+      "29": {
+        "dem_votes": 37110,
+        "rep_votes": 6015,
+        "other_votes": 142,
+        "total_votes": 43267,
+        "dem_candidate": "Alicia L. Hyndman",
+        "rep_candidate": "Dwayne Moore",
+        "margin": -31095,
+        "margin_pct": -71.8677,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Alicia L. Hyndman",
+        "winner_party": "DEM",
+        "winner_votes": 37110
+      },
+      "30": {
+        "dem_votes": 18453,
+        "rep_votes": 12025,
+        "other_votes": 94,
+        "total_votes": 30572,
+        "dem_candidate": "Steven B. Raga",
+        "rep_candidate": "Brandon P. Castro",
+        "margin": -6428,
+        "margin_pct": -21.0258,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        },
+        "winner_candidate": "Steven B. Raga",
+        "winner_party": "DEM",
+        "winner_votes": 18453
+      },
+      "31": {
+        "dem_votes": 28127,
+        "rep_votes": 0,
+        "other_votes": 172,
+        "total_votes": 28299,
+        "dem_candidate": "Khaleel M. Anderson",
+        "rep_candidate": "",
+        "margin": -28127,
+        "margin_pct": -99.3922,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Khaleel M. Anderson",
+        "winner_party": "DEM",
+        "winner_votes": 28127
+      },
+      "32": {
+        "dem_votes": 32663,
+        "rep_votes": 0,
+        "other_votes": 184,
+        "total_votes": 32847,
+        "dem_candidate": "Vivian E. Cook",
+        "rep_candidate": "",
+        "margin": -32663,
+        "margin_pct": -99.4398,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Vivian E. Cook",
+        "winner_party": "DEM",
+        "winner_votes": 32663
+      },
+      "33": {
+        "dem_votes": 39298,
+        "rep_votes": 0,
+        "other_votes": 443,
+        "total_votes": 39741,
+        "dem_candidate": "Clyde Vanel",
+        "rep_candidate": "",
+        "margin": -39298,
+        "margin_pct": -98.8853,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Clyde Vanel",
+        "winner_party": "DEM",
+        "winner_votes": 39298
+      },
+      "34": {
+        "dem_votes": 26635,
+        "rep_votes": 0,
+        "other_votes": 491,
+        "total_votes": 27126,
+        "dem_candidate": "Jessica Gonzalez-Rojas",
+        "rep_candidate": "",
+        "margin": -26635,
+        "margin_pct": -98.1899,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Jessica Gonzalez-Rojas",
+        "winner_party": "DEM",
+        "winner_votes": 26635
+      },
+      "35": {
+        "dem_votes": 18978,
+        "rep_votes": 0,
+        "other_votes": 252,
+        "total_votes": 19230,
+        "dem_candidate": "Larinda C. Hooks",
+        "rep_candidate": "",
+        "margin": -18978,
+        "margin_pct": -98.6895,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Larinda C. Hooks",
+        "winner_party": "DEM",
+        "winner_votes": 18978
+      },
+      "36": {
+        "dem_votes": 37911,
+        "rep_votes": 0,
+        "other_votes": 596,
+        "total_votes": 38507,
+        "dem_candidate": "Zohran Kwame Mamdani",
+        "rep_candidate": "",
+        "margin": -37911,
+        "margin_pct": -98.4522,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Zohran Kwame Mamdani",
+        "winner_party": "DEM",
+        "winner_votes": 37911
+      },
+      "37": {
+        "dem_votes": 34293,
+        "rep_votes": 0,
+        "other_votes": 533,
+        "total_votes": 34826,
+        "dem_candidate": "Claire Valdez",
+        "rep_candidate": "",
+        "margin": -34293,
+        "margin_pct": -98.4695,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Claire Valdez",
+        "winner_party": "DEM",
+        "winner_votes": 34293
+      },
+      "38": {
+        "dem_votes": 22718,
+        "rep_votes": 0,
+        "other_votes": 519,
+        "total_votes": 23237,
+        "dem_candidate": "Jenifer Rajkumar",
+        "rep_candidate": "",
+        "margin": -22718,
+        "margin_pct": -97.7665,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Jenifer Rajkumar",
+        "winner_party": "DEM",
+        "winner_votes": 22718
+      },
+      "39": {
+        "dem_votes": 19859,
+        "rep_votes": 0,
+        "other_votes": 525,
+        "total_votes": 20384,
+        "dem_candidate": "Catalina Cruz",
+        "rep_candidate": "",
+        "margin": -19859,
+        "margin_pct": -97.4245,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Catalina Cruz",
+        "winner_party": "DEM",
+        "winner_votes": 19859
+      },
+      "40": {
+        "dem_votes": 13481,
+        "rep_votes": 10814,
+        "other_votes": 68,
+        "total_votes": 24363,
+        "dem_candidate": "Ron Kim",
+        "rep_candidate": "Philip S.C. Wang",
+        "margin": -2667,
+        "margin_pct": -10.9469,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        },
+        "winner_candidate": "Ron Kim",
+        "winner_party": "DEM",
+        "winner_votes": 13481
+      },
+      "41": {
+        "dem_votes": 37348,
+        "rep_votes": 0,
+        "other_votes": 345,
+        "total_votes": 37693,
+        "dem_candidate": "Kalman Yeger",
+        "rep_candidate": "",
+        "margin": -37348,
+        "margin_pct": -99.0847,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Kalman Yeger",
+        "winner_party": "DEM",
+        "winner_votes": 37348
+      },
+      "42": {
+        "dem_votes": 34509,
+        "rep_votes": 0,
+        "other_votes": 471,
+        "total_votes": 34980,
+        "dem_candidate": "Rodneyse Bichotte",
+        "rep_candidate": "",
+        "margin": -34509,
+        "margin_pct": -98.6535,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Rodneyse Bichotte",
+        "winner_party": "DEM",
+        "winner_votes": 34509
+      },
+      "43": {
+        "dem_votes": 43422,
+        "rep_votes": 0,
+        "other_votes": 243,
+        "total_votes": 43665,
+        "dem_candidate": "Brian A. Cunningham",
+        "rep_candidate": "",
+        "margin": -43422,
+        "margin_pct": -99.4435,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Brian A. Cunningham",
+        "winner_party": "DEM",
+        "winner_votes": 43422
+      },
+      "44": {
+        "dem_votes": 47081,
+        "rep_votes": 8087,
+        "other_votes": 284,
+        "total_votes": 55452,
+        "dem_candidate": "Robert C. Carroll",
+        "rep_candidate": "John L. Bennett",
+        "margin": -38994,
+        "margin_pct": -70.3203,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Robert C. Carroll",
+        "winner_party": "DEM",
+        "winner_votes": 47081
+      },
+      "45": {
+        "dem_votes": 15151,
+        "rep_votes": 15383,
+        "other_votes": 138,
+        "total_votes": 30672,
+        "dem_candidate": "Joey Cohen-Saban",
+        "rep_candidate": "Michael Novakhov",
+        "margin": 232,
+        "margin_pct": 0.7564,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fee8c8"
+        },
+        "winner_candidate": "Michael Novakhov",
+        "winner_party": "REP",
+        "winner_votes": 15383
+      },
+      "46": {
+        "dem_votes": 19540,
+        "rep_votes": 21031,
+        "other_votes": 160,
+        "total_votes": 40731,
+        "dem_candidate": "Chris McCreight",
+        "rep_candidate": "Alec Brook-Krasny",
+        "margin": 1491,
+        "margin_pct": 3.6606,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        },
+        "winner_candidate": "Alec Brook-Krasny",
+        "winner_party": "REP",
+        "winner_votes": 21031
+      },
+      "47": {
+        "dem_votes": 16365,
+        "rep_votes": 10566,
+        "other_votes": 121,
+        "total_votes": 27052,
+        "dem_candidate": "William Colton",
+        "rep_candidate": "David Sepiashvili",
+        "margin": -5799,
+        "margin_pct": -21.4365,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        },
+        "winner_candidate": "William Colton",
+        "winner_party": "DEM",
+        "winner_votes": 16365
+      },
+      "48": {
+        "dem_votes": 24643,
+        "rep_votes": 0,
+        "other_votes": 279,
+        "total_votes": 24922,
+        "dem_candidate": "Simcha Eichenstein",
+        "rep_candidate": "",
+        "margin": -24643,
+        "margin_pct": -98.8805,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Simcha Eichenstein",
+        "winner_party": "DEM",
+        "winner_votes": 24643
+      },
+      "49": {
+        "dem_votes": 0,
+        "rep_votes": 15093,
+        "other_votes": 425,
+        "total_votes": 15518,
+        "dem_candidate": "",
+        "rep_candidate": "Lester Chang",
+        "margin": 15093,
+        "margin_pct": 97.2612,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        },
+        "winner_candidate": "Lester Chang",
+        "winner_party": "REP",
+        "winner_votes": 15093
+      },
+      "50": {
+        "dem_votes": 36598,
+        "rep_votes": 0,
+        "other_votes": 749,
+        "total_votes": 37347,
+        "dem_candidate": "Emily E. Gallagher",
+        "rep_candidate": "",
+        "margin": -36598,
+        "margin_pct": -97.9945,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Emily E. Gallagher",
+        "winner_party": "DEM",
+        "winner_votes": 36598
+      },
+      "51": {
+        "dem_votes": 22007,
+        "rep_votes": 6554,
+        "other_votes": 91,
+        "total_votes": 28652,
+        "dem_candidate": "Marcela Mitaynes",
+        "rep_candidate": "Erik S. Frankel",
+        "margin": -15453,
+        "margin_pct": -53.9334,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Marcela Mitaynes",
+        "winner_party": "DEM",
+        "winner_votes": 22007
+      },
+      "52": {
+        "dem_votes": 60758,
+        "rep_votes": 0,
+        "other_votes": 3961,
+        "total_votes": 64719,
+        "dem_candidate": "Jo Anne Simon",
+        "rep_candidate": "",
+        "margin": -60758,
+        "margin_pct": -93.8797,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Jo Anne Simon",
+        "winner_party": "DEM",
+        "winner_votes": 60758
+      },
+      "53": {
+        "dem_votes": 33100,
+        "rep_votes": 0,
+        "other_votes": 245,
+        "total_votes": 33345,
+        "dem_candidate": "Maritza Davila",
+        "rep_candidate": "",
+        "margin": -33100,
+        "margin_pct": -99.2653,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Maritza Davila",
+        "winner_party": "DEM",
+        "winner_votes": 33100
+      },
+      "54": {
+        "dem_votes": 21908,
+        "rep_votes": 0,
+        "other_votes": 277,
+        "total_votes": 22185,
+        "dem_candidate": "Erik Martin Dilan",
+        "rep_candidate": "",
+        "margin": -21908,
+        "margin_pct": -98.7514,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Erik Martin Dilan",
+        "winner_party": "DEM",
+        "winner_votes": 21908
+      },
+      "55": {
+        "dem_votes": 28825,
+        "rep_votes": 2612,
+        "other_votes": 51,
+        "total_votes": 31488,
+        "dem_candidate": "Latrice Walker",
+        "rep_candidate": "Berneda W. Jackson",
+        "margin": -26213,
+        "margin_pct": -83.2476,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Latrice Walker",
+        "winner_party": "DEM",
+        "winner_votes": 28825
+      },
+      "56": {
+        "dem_votes": 37956,
+        "rep_votes": 0,
+        "other_votes": 371,
+        "total_votes": 38327,
+        "dem_candidate": "Stefani L. Zinerman",
+        "rep_candidate": "",
+        "margin": -37956,
+        "margin_pct": -99.032,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Stefani L. Zinerman",
+        "winner_party": "DEM",
+        "winner_votes": 37956
+      },
+      "57": {
+        "dem_votes": 47424,
+        "rep_votes": 0,
+        "other_votes": 317,
+        "total_votes": 47741,
+        "dem_candidate": "Phara Souffrant Forrest",
+        "rep_candidate": "",
+        "margin": -47424,
+        "margin_pct": -99.336,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Phara Souffrant Forrest",
+        "winner_party": "DEM",
+        "winner_votes": 47424
+      },
+      "58": {
+        "dem_votes": 35744,
+        "rep_votes": 0,
+        "other_votes": 71,
+        "total_votes": 35815,
+        "dem_candidate": "Monique Chandler-Waterman",
+        "rep_candidate": "",
+        "margin": -35744,
+        "margin_pct": -99.8018,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Monique Chandler-Waterman",
+        "winner_party": "DEM",
+        "winner_votes": 35744
+      },
+      "59": {
+        "dem_votes": 41030,
+        "rep_votes": 0,
+        "other_votes": 190,
+        "total_votes": 41220,
+        "dem_candidate": "Jaime R. Williams",
+        "rep_candidate": "",
+        "margin": -41030,
+        "margin_pct": -99.5391,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Jaime R. Williams",
+        "winner_party": "DEM",
+        "winner_votes": 41030
+      },
+      "60": {
+        "dem_votes": 29257,
+        "rep_votes": 0,
+        "other_votes": 103,
+        "total_votes": 29360,
+        "dem_candidate": "Nikki Lucas",
+        "rep_candidate": "",
+        "margin": -29257,
+        "margin_pct": -99.6492,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Nikki Lucas",
+        "winner_party": "DEM",
+        "winner_votes": 29257
+      },
+      "61": {
+        "dem_votes": 31984,
+        "rep_votes": 0,
+        "other_votes": 704,
+        "total_votes": 32688,
+        "dem_candidate": "Charles D. Fall",
+        "rep_candidate": "",
+        "margin": -31984,
+        "margin_pct": -97.8463,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Charles D. Fall",
+        "winner_party": "DEM",
+        "winner_votes": 31984
+      },
+      "62": {
+        "dem_votes": 0,
+        "rep_votes": 58409,
+        "other_votes": 696,
+        "total_votes": 59105,
+        "dem_candidate": "",
+        "rep_candidate": "Michael W. Reilly, Jr",
+        "margin": 58409,
+        "margin_pct": 98.8224,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        },
+        "winner_candidate": "Michael W. Reilly, Jr",
+        "winner_party": "REP",
+        "winner_votes": 58409
+      },
+      "63": {
+        "dem_votes": 21481,
+        "rep_votes": 29156,
+        "other_votes": 247,
+        "total_votes": 50884,
+        "dem_candidate": "Matthew Mobilia",
+        "rep_candidate": "Sam T. Pirozzolo",
+        "margin": 7675,
+        "margin_pct": 15.0833,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        },
+        "winner_candidate": "Sam T. Pirozzolo",
+        "winner_party": "REP",
+        "winner_votes": 29156
+      },
+      "64": {
+        "dem_votes": 0,
+        "rep_votes": 41352,
+        "other_votes": 1157,
+        "total_votes": 42509,
+        "dem_candidate": "",
+        "rep_candidate": "Michael Tannousis",
+        "margin": 41352,
+        "margin_pct": 97.2782,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        },
+        "winner_candidate": "Michael Tannousis",
+        "winner_party": "REP",
+        "winner_votes": 41352
+      },
+      "65": {
+        "dem_votes": 33630,
+        "rep_votes": 0,
+        "other_votes": 303,
+        "total_votes": 33933,
+        "dem_candidate": "Grace Lee",
+        "rep_candidate": "",
+        "margin": -33630,
+        "margin_pct": -99.1071,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Grace Lee",
+        "winner_party": "DEM",
+        "winner_votes": 33630
+      },
+      "66": {
+        "dem_votes": 47097,
+        "rep_votes": 0,
+        "other_votes": 515,
+        "total_votes": 47612,
+        "dem_candidate": "Deborah J. Glick",
+        "rep_candidate": "",
+        "margin": -47097,
+        "margin_pct": -98.9183,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Deborah J. Glick",
+        "winner_party": "DEM",
+        "winner_votes": 47097
+      },
+      "67": {
+        "dem_votes": 52239,
+        "rep_votes": 0,
+        "other_votes": 633,
+        "total_votes": 52872,
+        "dem_candidate": "Linda B. Rosenthal",
+        "rep_candidate": "",
+        "margin": -52239,
+        "margin_pct": -98.8028,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Linda B. Rosenthal",
+        "winner_party": "DEM",
+        "winner_votes": 52239
+      },
+      "68": {
+        "dem_votes": 34635,
+        "rep_votes": 0,
+        "other_votes": 420,
+        "total_votes": 35055,
+        "dem_candidate": "Edward Gibbs",
+        "rep_candidate": "",
+        "margin": -34635,
+        "margin_pct": -98.8019,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Edward Gibbs",
+        "winner_party": "DEM",
+        "winner_votes": 34635
+      },
+      "69": {
+        "dem_votes": 48223,
+        "rep_votes": 0,
+        "other_votes": 434,
+        "total_votes": 48657,
+        "dem_candidate": "Micah C. Lasher",
+        "rep_candidate": "",
+        "margin": -48223,
+        "margin_pct": -99.108,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Micah C. Lasher",
+        "winner_party": "DEM",
+        "winner_votes": 48223
+      },
+      "70": {
+        "dem_votes": 41529,
+        "rep_votes": 3989,
+        "other_votes": 144,
+        "total_votes": 45662,
+        "dem_candidate": "Jordan J.G. Wright",
+        "rep_candidate": "Seson Adams",
+        "margin": -37540,
+        "margin_pct": -82.2128,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Jordan J.G. Wright",
+        "winner_party": "DEM",
+        "winner_votes": 41529
+      },
+      "71": {
+        "dem_votes": 37267,
+        "rep_votes": 5621,
+        "other_votes": 167,
+        "total_votes": 43055,
+        "dem_candidate": "Al Taylor",
+        "rep_candidate": "Joziel Andujar",
+        "margin": -31646,
+        "margin_pct": -73.5013,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Al Taylor",
+        "winner_party": "DEM",
+        "winner_votes": 37267
+      },
+      "72": {
+        "dem_votes": 30439,
+        "rep_votes": 0,
+        "other_votes": 254,
+        "total_votes": 30693,
+        "dem_candidate": "Manny De Los Santos",
+        "rep_candidate": "",
+        "margin": -30439,
+        "margin_pct": -99.1724,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Manny De Los Santos",
+        "winner_party": "DEM",
+        "winner_votes": 30439
+      },
+      "73": {
+        "dem_votes": 42552,
+        "rep_votes": 15414,
+        "other_votes": 93,
+        "total_votes": 58059,
+        "dem_candidate": "Alex Bores",
+        "rep_candidate": "Awadhesh Gupta",
+        "margin": -27138,
+        "margin_pct": -46.7421,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Alex Bores",
+        "winner_party": "DEM",
+        "winner_votes": 42552
+      },
+      "74": {
+        "dem_votes": 42651,
+        "rep_votes": 0,
+        "other_votes": 445,
+        "total_votes": 43096,
+        "dem_candidate": "Harvey D. Epstein",
+        "rep_candidate": "",
+        "margin": -42651,
+        "margin_pct": -98.9674,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Harvey D. Epstein",
+        "winner_party": "DEM",
+        "winner_votes": 42651
+      },
+      "75": {
+        "dem_votes": 43531,
+        "rep_votes": 0,
+        "other_votes": 404,
+        "total_votes": 43935,
+        "dem_candidate": "Tony Simone",
+        "rep_candidate": "",
+        "margin": -43531,
+        "margin_pct": -99.0805,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Tony Simone",
+        "winner_party": "DEM",
+        "winner_votes": 43531
+      },
+      "76": {
+        "dem_votes": 50508,
+        "rep_votes": 0,
+        "other_votes": 584,
+        "total_votes": 51092,
+        "dem_candidate": "Rebecca A. Seawright",
+        "rep_candidate": "",
+        "margin": -50508,
+        "margin_pct": -98.857,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Rebecca A. Seawright",
+        "winner_party": "DEM",
+        "winner_votes": 50508
+      },
+      "77": {
+        "dem_votes": 18104,
+        "rep_votes": 5020,
+        "other_votes": 1257,
+        "total_votes": 24381,
+        "dem_candidate": "Landon C. Dais",
+        "rep_candidate": "Norman Sobe McGill",
+        "margin": -13084,
+        "margin_pct": -53.6647,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Landon C. Dais",
+        "winner_party": "DEM",
+        "winner_votes": 18104
+      },
+      "78": {
+        "dem_votes": 17254,
+        "rep_votes": 6229,
+        "other_votes": 47,
+        "total_votes": 23530,
+        "dem_candidate": "George A. Alvarez",
+        "rep_candidate": "John Santiago",
+        "margin": -11025,
+        "margin_pct": -46.8551,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "George A. Alvarez",
+        "winner_party": "DEM",
+        "winner_votes": 17254
+      },
+      "79": {
+        "dem_votes": 20585,
+        "rep_votes": 4238,
+        "other_votes": 880,
+        "total_votes": 25703,
+        "dem_candidate": "Chantel Jackson",
+        "rep_candidate": "Sharon Darby",
+        "margin": -16347,
+        "margin_pct": -63.5996,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Chantel Jackson",
+        "winner_party": "DEM",
+        "winner_votes": 20585
+      },
+      "80": {
+        "dem_votes": 20766,
+        "rep_votes": 8243,
+        "other_votes": 1728,
+        "total_votes": 30737,
+        "dem_candidate": "John Zaccaro, Jr.",
+        "rep_candidate": "Nicholas Marricco",
+        "margin": -12523,
+        "margin_pct": -40.7424,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "John Zaccaro, Jr.",
+        "winner_party": "DEM",
+        "winner_votes": 20766
+      },
+      "81": {
+        "dem_votes": 29907,
+        "rep_votes": 8944,
+        "other_votes": 298,
+        "total_votes": 39149,
+        "dem_candidate": "Jeffrey Dinowitz",
+        "rep_candidate": "Kevin Pazmino",
+        "margin": -20963,
+        "margin_pct": -53.5467,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Jeffrey Dinowitz",
+        "winner_party": "DEM",
+        "winner_votes": 29907
+      },
+      "82": {
+        "dem_votes": 29668,
+        "rep_votes": 13362,
+        "other_votes": 87,
+        "total_votes": 43117,
+        "dem_candidate": "Michael Benedetto",
+        "rep_candidate": "Juan De La Cruz",
+        "margin": -16306,
+        "margin_pct": -37.818,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        },
+        "winner_candidate": "Michael Benedetto",
+        "winner_party": "DEM",
+        "winner_votes": 29668
+      },
+      "83": {
+        "dem_votes": 30322,
+        "rep_votes": 3934,
+        "other_votes": 41,
+        "total_votes": 34297,
+        "dem_candidate": "Carl E. Heastie",
+        "rep_candidate": "Stephanie Liggio",
+        "margin": -26388,
+        "margin_pct": -76.9397,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Carl E. Heastie",
+        "winner_party": "DEM",
+        "winner_votes": 30322
+      },
+      "84": {
+        "dem_votes": 20303,
+        "rep_votes": 5328,
+        "other_votes": 819,
+        "total_votes": 26450,
+        "dem_candidate": "Amanda N. Septimo",
+        "rep_candidate": "Rosaline Nieves",
+        "margin": -14975,
+        "margin_pct": -56.6163,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Amanda N. Septimo",
+        "winner_party": "DEM",
+        "winner_votes": 20303
+      },
+      "85": {
+        "dem_votes": 20881,
+        "rep_votes": 4849,
+        "other_votes": 746,
+        "total_votes": 26476,
+        "dem_candidate": "Emerita Torres",
+        "rep_candidate": "Kelly Atkinson",
+        "margin": -16032,
+        "margin_pct": -60.553,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Emerita Torres",
+        "winner_party": "DEM",
+        "winner_votes": 20881
+      },
+      "86": {
+        "dem_votes": 17491,
+        "rep_votes": 5369,
+        "other_votes": 645,
+        "total_votes": 23505,
+        "dem_candidate": "Yudelka  Tapia",
+        "rep_candidate": "Woodrow Hines Jr",
+        "margin": -12122,
+        "margin_pct": -51.572,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Yudelka  Tapia",
+        "winner_party": "DEM",
+        "winner_votes": 17491
+      },
+      "87": {
+        "dem_votes": 25635,
+        "rep_votes": 0,
+        "other_votes": 208,
+        "total_votes": 25843,
+        "dem_candidate": "Karines Reyes",
+        "rep_candidate": "",
+        "margin": -25635,
+        "margin_pct": -99.1951,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Karines Reyes",
+        "winner_party": "DEM",
+        "winner_votes": 25635
+      },
+      "88": {
+        "dem_votes": 44946,
+        "rep_votes": 24065,
+        "other_votes": 29,
+        "total_votes": 69040,
+        "dem_candidate": "Amy Paulin",
+        "rep_candidate": "Thomas H. Fix Jr.",
+        "margin": -20881,
+        "margin_pct": -30.2448,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        },
+        "winner_candidate": "Amy Paulin",
+        "winner_party": "DEM",
+        "winner_votes": 44946
+      },
+      "89": {
+        "dem_votes": 31486,
+        "rep_votes": 0,
+        "other_votes": 69,
+        "total_votes": 31555,
+        "dem_candidate": "J. Gary Pretlow",
+        "rep_candidate": "",
+        "margin": -31486,
+        "margin_pct": -99.7813,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "J. Gary Pretlow",
+        "winner_party": "DEM",
+        "winner_votes": 31486
+      },
+      "90": {
+        "dem_votes": 27146,
+        "rep_votes": 20944,
+        "other_votes": 17,
+        "total_votes": 48107,
+        "dem_candidate": "Nader J. Sayegh",
+        "rep_candidate": "John Isaac",
+        "margin": -6202,
+        "margin_pct": -12.8921,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        },
+        "winner_candidate": "Nader J. Sayegh",
+        "winner_party": "DEM",
+        "winner_votes": 27146
+      },
+      "91": {
+        "dem_votes": 35097,
+        "rep_votes": 17333,
+        "other_votes": 11,
+        "total_votes": 52441,
+        "dem_candidate": "Steven Otis",
+        "rep_candidate": "Katie Manger",
+        "margin": -17764,
+        "margin_pct": -33.8743,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        },
+        "winner_candidate": "Steven Otis",
+        "winner_party": "DEM",
+        "winner_votes": 35097
+      },
+      "92": {
+        "dem_votes": 44569,
+        "rep_votes": 23200,
+        "other_votes": 36,
+        "total_votes": 67805,
+        "dem_candidate": "MaryJane C. Shimsky",
+        "rep_candidate": "Alessandro Crocco",
+        "margin": -21369,
+        "margin_pct": -31.5154,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        },
+        "winner_candidate": "MaryJane C. Shimsky",
+        "winner_party": "DEM",
+        "winner_votes": 44569
+      },
+      "93": {
+        "dem_votes": 48997,
+        "rep_votes": 0,
+        "other_votes": 161,
+        "total_votes": 49158,
+        "dem_candidate": "Chris Burdick",
+        "rep_candidate": "",
+        "margin": -48997,
+        "margin_pct": -99.6725,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Chris Burdick",
+        "winner_party": "DEM",
+        "winner_votes": 48997
+      },
+      "94": {
+        "dem_votes": 27798,
+        "rep_votes": 46450,
+        "other_votes": 16,
+        "total_votes": 74264,
+        "dem_candidate": "Zachary C. Couzens",
+        "rep_candidate": "Matthew J. Slater",
+        "margin": 18652,
+        "margin_pct": 25.1158,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        },
+        "winner_candidate": "Matthew J. Slater",
+        "winner_party": "REP",
+        "winner_votes": 46450
+      },
+      "95": {
+        "dem_votes": 38472,
+        "rep_votes": 21808,
+        "other_votes": 29,
+        "total_votes": 60309,
+        "dem_candidate": "Dana Levenberg",
+        "rep_candidate": "Michael L. Capalbo",
+        "margin": -16664,
+        "margin_pct": -27.631,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        },
+        "winner_candidate": "Dana Levenberg",
+        "winner_party": "DEM",
+        "winner_votes": 38472
+      },
+      "96": {
+        "dem_votes": 36433,
+        "rep_votes": 25458,
+        "other_votes": 47,
+        "total_votes": 61938,
+        "dem_candidate": "Patrick Carroll",
+        "rep_candidate": "Ronald D. Diz",
+        "margin": -10975,
+        "margin_pct": -17.7193,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        },
+        "winner_candidate": "Patrick Carroll",
+        "winner_party": "DEM",
+        "winner_votes": 36433
+      },
+      "97": {
+        "dem_votes": 24749,
+        "rep_votes": 21098,
+        "other_votes": 1833,
+        "total_votes": 47680,
+        "dem_candidate": "Aron B. Wieder",
+        "rep_candidate": "John W. McGowan",
+        "margin": -3651,
+        "margin_pct": -7.6573,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        },
+        "winner_candidate": "Aron B. Wieder",
+        "winner_party": "DEM",
+        "winner_votes": 24749
+      },
+      "98": {
+        "dem_votes": 0,
+        "rep_votes": 42063,
+        "other_votes": 427,
+        "total_votes": 42490,
+        "dem_candidate": "",
+        "rep_candidate": "Karl A. Brabenec",
+        "margin": 42063,
+        "margin_pct": 98.9951,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        },
+        "winner_candidate": "Karl A. Brabenec",
+        "winner_party": "REP",
+        "winner_votes": 42063
+      },
+      "99": {
+        "dem_votes": 28346,
+        "rep_votes": 21683,
+        "other_votes": 26,
+        "total_votes": 50055,
+        "dem_candidate": "Christopher W. Eachus",
+        "rep_candidate": "Tom Lapolla",
+        "margin": -6663,
+        "margin_pct": -13.3114,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        },
+        "winner_candidate": "Christopher W. Eachus",
+        "winner_party": "DEM",
+        "winner_votes": 28346
+      },
+      "100": {
+        "dem_votes": 27073,
+        "rep_votes": 24395,
+        "other_votes": 24,
+        "total_votes": 51492,
+        "dem_candidate": "Paula Elaine Kay",
+        "rep_candidate": "Louis J. Ingrassia, Jr.",
+        "margin": -2678,
+        "margin_pct": -5.2008,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        },
+        "winner_candidate": "Paula Elaine Kay",
+        "winner_party": "DEM",
+        "winner_votes": 27073
+      },
+      "101": {
+        "dem_votes": 0,
+        "rep_votes": 44817,
+        "other_votes": 428,
+        "total_votes": 45245,
+        "dem_candidate": "",
+        "rep_candidate": "Brian M. Maher",
+        "margin": 44817,
+        "margin_pct": 99.054,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        },
+        "winner_candidate": "Brian M. Maher",
+        "winner_party": "REP",
+        "winner_votes": 44817
+      },
+      "102": {
+        "dem_votes": 26423,
+        "rep_votes": 46038,
+        "other_votes": 36,
+        "total_votes": 72497,
+        "dem_candidate": "Janet S. Tweed",
+        "rep_candidate": "Christopher Tague",
+        "margin": 19615,
+        "margin_pct": 27.0563,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        },
+        "winner_candidate": "Christopher Tague",
+        "winner_party": "REP",
+        "winner_votes": 46038
+      },
+      "103": {
+        "dem_votes": 46993,
+        "rep_votes": 26176,
+        "other_votes": 107,
+        "total_votes": 73276,
+        "dem_candidate": "Sarahana Shrestha",
+        "rep_candidate": "Jack Hayes",
+        "margin": -20817,
+        "margin_pct": -28.409,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        },
+        "winner_candidate": "Sarahana Shrestha",
+        "winner_party": "DEM",
+        "winner_votes": 46993
+      },
+      "104": {
+        "dem_votes": 37275,
+        "rep_votes": 0,
+        "other_votes": 237,
+        "total_votes": 37512,
+        "dem_candidate": "Jonathan G. Jacobson",
+        "rep_candidate": "",
+        "margin": -37275,
+        "margin_pct": -99.3682,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Jonathan G. Jacobson",
+        "winner_party": "DEM",
+        "winner_votes": 37275
+      },
+      "105": {
+        "dem_votes": 0,
+        "rep_votes": 48958,
+        "other_votes": 515,
+        "total_votes": 49473,
+        "dem_candidate": "",
+        "rep_candidate": "Anil R. Beephan, Jr.",
+        "margin": 48958,
+        "margin_pct": 98.959,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        },
+        "winner_candidate": "Anil R. Beephan, Jr.",
+        "winner_party": "REP",
+        "winner_votes": 48958
+      },
+      "106": {
+        "dem_votes": 40541,
+        "rep_votes": 30219,
+        "other_votes": 100,
+        "total_votes": 70860,
+        "dem_candidate": "Didi Barrett",
+        "rep_candidate": "Stephan L. Krakower",
+        "margin": -10322,
+        "margin_pct": -14.5668,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        },
+        "winner_candidate": "Didi Barrett",
+        "winner_party": "DEM",
+        "winner_votes": 40541
+      },
+      "107": {
+        "dem_votes": 35433,
+        "rep_votes": 39770,
+        "other_votes": 67,
+        "total_votes": 75270,
+        "dem_candidate": "Chloe E. Pierce",
+        "rep_candidate": "Scott H. Bendett",
+        "margin": 4337,
+        "margin_pct": 5.7619,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        },
+        "winner_candidate": "Scott H. Bendett",
+        "winner_party": "REP",
+        "winner_votes": 39770
+      },
+      "108": {
+        "dem_votes": 35851,
+        "rep_votes": 0,
+        "other_votes": 432,
+        "total_votes": 36283,
+        "dem_candidate": "John T. McDonald, III",
+        "rep_candidate": "",
+        "margin": -35851,
+        "margin_pct": -98.8094,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "John T. McDonald, III",
+        "winner_party": "DEM",
+        "winner_votes": 35851
+      },
+      "109": {
+        "dem_votes": 35870,
+        "rep_votes": 13671,
+        "other_votes": 206,
+        "total_votes": 49747,
+        "dem_candidate": "Gabriella A. Romero",
+        "rep_candidate": "Alicia M. Purdy",
+        "margin": -22199,
+        "margin_pct": -44.6238,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Gabriella A. Romero",
+        "winner_party": "DEM",
+        "winner_votes": 35870
+      },
+      "110": {
+        "dem_votes": 39715,
+        "rep_votes": 28381,
+        "other_votes": 88,
+        "total_votes": 68184,
+        "dem_candidate": "Phillip G. Steck",
+        "rep_candidate": "Jeff Madden",
+        "margin": -11334,
+        "margin_pct": -16.6227,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        },
+        "winner_candidate": "Phillip G. Steck",
+        "winner_party": "DEM",
+        "winner_votes": 39715
+      },
+      "111": {
+        "dem_votes": 30842,
+        "rep_votes": 18689,
+        "other_votes": 73,
+        "total_votes": 49604,
+        "dem_candidate": "Angelo L. Santabarbara",
+        "rep_candidate": "Joseph C. Mastroianni",
+        "margin": -12153,
+        "margin_pct": -24.5,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        },
+        "winner_candidate": "Angelo L. Santabarbara",
+        "winner_party": "DEM",
+        "winner_votes": 30842
+      },
+      "112": {
+        "dem_votes": 30956,
+        "rep_votes": 44288,
+        "other_votes": 30,
+        "total_votes": 75274,
+        "dem_candidate": "Joe Seeman",
+        "rep_candidate": "Mary Beth Walsh",
+        "margin": 13332,
+        "margin_pct": 17.7113,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        },
+        "winner_candidate": "Mary Beth Walsh",
+        "winner_party": "REP",
+        "winner_votes": 44288
+      },
+      "113": {
+        "dem_votes": 38348,
+        "rep_votes": 31540,
+        "other_votes": 29,
+        "total_votes": 69917,
+        "dem_candidate": "Carrie Woerner",
+        "rep_candidate": "Jeremy Messina",
+        "margin": -6808,
+        "margin_pct": -9.7373,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        },
+        "winner_candidate": "Carrie Woerner",
+        "winner_party": "DEM",
+        "winner_votes": 38348
+      },
+      "114": {
+        "dem_votes": 0,
+        "rep_votes": 50550,
+        "other_votes": 387,
+        "total_votes": 50937,
+        "dem_candidate": "",
+        "rep_candidate": "Matthew J. Simpson",
+        "margin": 50550,
+        "margin_pct": 99.2402,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        },
+        "winner_candidate": "Matthew J. Simpson",
+        "winner_party": "REP",
+        "winner_votes": 50550
+      },
+      "115": {
+        "dem_votes": 44871,
+        "rep_votes": 0,
+        "other_votes": 275,
+        "total_votes": 45146,
+        "dem_candidate": "D. Billy Jones",
+        "rep_candidate": "",
+        "margin": -44871,
+        "margin_pct": -99.3909,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "D. Billy Jones",
+        "winner_party": "DEM",
+        "winner_votes": 44871
+      },
+      "116": {
+        "dem_votes": 0,
+        "rep_votes": 43672,
+        "other_votes": 315,
+        "total_votes": 43987,
+        "dem_candidate": "",
+        "rep_candidate": "Scott A. Gray",
+        "margin": 43672,
+        "margin_pct": 99.2839,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        },
+        "winner_candidate": "Scott A. Gray",
+        "winner_party": "REP",
+        "winner_votes": 43672
+      },
+      "117": {
+        "dem_votes": 0,
+        "rep_votes": 41447,
+        "other_votes": 155,
+        "total_votes": 41602,
+        "dem_candidate": "",
+        "rep_candidate": "Kenneth Blankenbush",
+        "margin": 41447,
+        "margin_pct": 99.6274,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        },
+        "winner_candidate": "Kenneth Blankenbush",
+        "winner_party": "REP",
+        "winner_votes": 41447
+      },
+      "118": {
+        "dem_votes": 0,
+        "rep_votes": 50250,
+        "other_votes": 432,
+        "total_votes": 50682,
+        "dem_candidate": "",
+        "rep_candidate": "Robert J. Smullen",
+        "margin": 50250,
+        "margin_pct": 99.1476,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        },
+        "winner_candidate": "Robert J. Smullen",
+        "winner_party": "REP",
+        "winner_votes": 50250
+      },
+      "119": {
+        "dem_votes": 23337,
+        "rep_votes": 22629,
+        "other_votes": 26,
+        "total_votes": 45992,
+        "dem_candidate": "Marianne Buttenschon",
+        "rep_candidate": "Christine Esposito",
+        "margin": -708,
+        "margin_pct": -1.5394,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        },
+        "winner_candidate": "Marianne Buttenschon",
+        "winner_party": "DEM",
+        "winner_votes": 23337
+      },
+      "120": {
+        "dem_votes": 0,
+        "rep_votes": 48550,
+        "other_votes": 588,
+        "total_votes": 49138,
+        "dem_candidate": "",
+        "rep_candidate": "William A. Barclay",
+        "margin": 48550,
+        "margin_pct": 98.8034,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        },
+        "winner_candidate": "William A. Barclay",
+        "winner_party": "REP",
+        "winner_votes": 48550
+      },
+      "121": {
+        "dem_votes": 20325,
+        "rep_votes": 42259,
+        "other_votes": 56,
+        "total_votes": 62640,
+        "dem_candidate": "Vicki Davis",
+        "rep_candidate": "Joe Angelino",
+        "margin": 21934,
+        "margin_pct": 35.016,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "winner_candidate": "Joe Angelino",
+        "winner_party": "REP",
+        "winner_votes": 42259
+      },
+      "122": {
+        "dem_votes": 24630,
+        "rep_votes": 41705,
+        "other_votes": 35,
+        "total_votes": 66370,
+        "dem_candidate": "Adrienne Martini",
+        "rep_candidate": "Brian D. Miller",
+        "margin": 17075,
+        "margin_pct": 25.727,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        },
+        "winner_candidate": "Brian D. Miller",
+        "winner_party": "REP",
+        "winner_votes": 41705
+      },
+      "123": {
+        "dem_votes": 32441,
+        "rep_votes": 22149,
+        "other_votes": 64,
+        "total_votes": 54654,
+        "dem_candidate": "Donna A. Lupardo",
+        "rep_candidate": "Lisa M. OKeefe",
+        "margin": -10292,
+        "margin_pct": -18.8312,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        },
+        "winner_candidate": "Donna A. Lupardo",
+        "winner_party": "DEM",
+        "winner_votes": 32441
+      },
+      "124": {
+        "dem_votes": 0,
+        "rep_votes": 46573,
+        "other_votes": 344,
+        "total_votes": 46917,
+        "dem_candidate": "",
+        "rep_candidate": "Christopher S. Friend",
+        "margin": 46573,
+        "margin_pct": 99.2668,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        },
+        "winner_candidate": "Christopher S. Friend",
+        "winner_party": "REP",
+        "winner_votes": 46573
+      },
+      "125": {
+        "dem_votes": 44304,
+        "rep_votes": 0,
+        "other_votes": 1131,
+        "total_votes": 45435,
+        "dem_candidate": "Anna Kelles",
+        "rep_candidate": "",
+        "margin": -44304,
+        "margin_pct": -97.5107,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Anna Kelles",
+        "winner_party": "DEM",
+        "winner_votes": 44304
+      },
+      "126": {
+        "dem_votes": 32842,
+        "rep_votes": 40164,
+        "other_votes": 31,
+        "total_votes": 73037,
+        "dem_candidate": "Ian Phillips",
+        "rep_candidate": "John Lemondes, Jr.",
+        "margin": 7322,
+        "margin_pct": 10.0251,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        },
+        "winner_candidate": "John Lemondes, Jr.",
+        "winner_party": "REP",
+        "winner_votes": 40164
+      },
+      "127": {
+        "dem_votes": 41280,
+        "rep_votes": 31710,
+        "other_votes": 41,
+        "total_votes": 73031,
+        "dem_candidate": "Albert A. Stirpe, Jr.",
+        "rep_candidate": "Timothy R. Kelly",
+        "margin": -9570,
+        "margin_pct": -13.104,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        },
+        "winner_candidate": "Albert A. Stirpe, Jr.",
+        "winner_party": "DEM",
+        "winner_votes": 41280
+      },
+      "128": {
+        "dem_votes": 34748,
+        "rep_votes": 20382,
+        "other_votes": 47,
+        "total_votes": 55177,
+        "dem_candidate": "Pamela Jo Hunter",
+        "rep_candidate": "Daniel A. Ciciarelli",
+        "margin": -14366,
+        "margin_pct": -26.0362,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        },
+        "winner_candidate": "Pamela Jo Hunter",
+        "winner_party": "DEM",
+        "winner_votes": 34748
+      },
+      "129": {
+        "dem_votes": 35165,
+        "rep_votes": 0,
+        "other_votes": 527,
+        "total_votes": 35692,
+        "dem_candidate": "William B. Magnarelli",
+        "rep_candidate": "",
+        "margin": -35165,
+        "margin_pct": -98.5235,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "William B. Magnarelli",
+        "winner_party": "DEM",
+        "winner_votes": 35165
+      },
+      "130": {
+        "dem_votes": 25071,
+        "rep_votes": 44001,
+        "other_votes": 16,
+        "total_votes": 69088,
+        "dem_candidate": "James Schuler",
+        "rep_candidate": "Brian D. Manktelow",
+        "margin": 18930,
+        "margin_pct": 27.3998,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        },
+        "winner_candidate": "Brian D. Manktelow",
+        "winner_party": "REP",
+        "winner_votes": 44001
+      },
+      "131": {
+        "dem_votes": 0,
+        "rep_votes": 49250,
+        "other_votes": 383,
+        "total_votes": 49633,
+        "dem_candidate": "",
+        "rep_candidate": "Jeff Gallahan",
+        "margin": 49250,
+        "margin_pct": 99.2283,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        },
+        "winner_candidate": "Jeff Gallahan",
+        "winner_party": "REP",
+        "winner_votes": 49250
+      },
+      "132": {
+        "dem_votes": 0,
+        "rep_votes": 49589,
+        "other_votes": 385,
+        "total_votes": 49974,
+        "dem_candidate": "",
+        "rep_candidate": "Philip A. Palmesano",
+        "margin": 49589,
+        "margin_pct": 99.2296,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        },
+        "winner_candidate": "Philip A. Palmesano",
+        "winner_party": "REP",
+        "winner_votes": 49589
+      },
+      "133": {
+        "dem_votes": 24195,
+        "rep_votes": 44991,
+        "other_votes": 27,
+        "total_votes": 69213,
+        "dem_candidate": "Colleen Walsh-Williams",
+        "rep_candidate": "Andrea K. Bailey",
+        "margin": 20796,
+        "margin_pct": 30.0464,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "winner_candidate": "Andrea K. Bailey",
+        "winner_party": "REP",
+        "winner_votes": 44991
+      },
+      "134": {
+        "dem_votes": 0,
+        "rep_votes": 48903,
+        "other_votes": 314,
+        "total_votes": 49217,
+        "dem_candidate": "",
+        "rep_candidate": "Josh Jensen",
+        "margin": 48903,
+        "margin_pct": 99.362,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        },
+        "winner_candidate": "Josh Jensen",
+        "winner_party": "REP",
+        "winner_votes": 48903
+      },
+      "135": {
+        "dem_votes": 45484,
+        "rep_votes": 32908,
+        "other_votes": 27,
+        "total_votes": 78419,
+        "dem_candidate": "Jen Lunsford",
+        "rep_candidate": "Kimberly DeRosa",
+        "margin": -12576,
+        "margin_pct": -16.0369,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        },
+        "winner_candidate": "Jen Lunsford",
+        "winner_party": "DEM",
+        "winner_votes": 45484
+      },
+      "136": {
+        "dem_votes": 40919,
+        "rep_votes": 19769,
+        "other_votes": 32,
+        "total_votes": 60720,
+        "dem_candidate": "Sarah H. Clark",
+        "rep_candidate": "Orlando J. Rivera",
+        "margin": -21150,
+        "margin_pct": -34.832,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        },
+        "winner_candidate": "Sarah H. Clark",
+        "winner_party": "DEM",
+        "winner_votes": 40919
+      },
+      "137": {
+        "dem_votes": 26691,
+        "rep_votes": 10573,
+        "other_votes": 17,
+        "total_votes": 37281,
+        "dem_candidate": "Demond L. Meeks",
+        "rep_candidate": "Marcus C. Williams",
+        "margin": -16118,
+        "margin_pct": -43.2338,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Demond L. Meeks",
+        "winner_party": "DEM",
+        "winner_votes": 26691
+      },
+      "138": {
+        "dem_votes": 37010,
+        "rep_votes": 23354,
+        "other_votes": 28,
+        "total_votes": 60392,
+        "dem_candidate": "Harry B. Bronson",
+        "rep_candidate": "Tracy A. DiFlorio",
+        "margin": -13656,
+        "margin_pct": -22.6123,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        },
+        "winner_candidate": "Harry B. Bronson",
+        "winner_party": "DEM",
+        "winner_votes": 37010
+      },
+      "139": {
+        "dem_votes": 0,
+        "rep_votes": 50330,
+        "other_votes": 204,
+        "total_votes": 50534,
+        "dem_candidate": "",
+        "rep_candidate": "Stephen M. Hawley",
+        "margin": 50330,
+        "margin_pct": 99.5963,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        },
+        "winner_candidate": "Stephen M. Hawley",
+        "winner_party": "REP",
+        "winner_votes": 50330
+      },
+      "140": {
+        "dem_votes": 43988,
+        "rep_votes": 0,
+        "other_votes": 354,
+        "total_votes": 44342,
+        "dem_candidate": "William C. Conrad, III",
+        "rep_candidate": "",
+        "margin": -43988,
+        "margin_pct": -99.2017,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "William C. Conrad, III",
+        "winner_party": "DEM",
+        "winner_votes": 43988
+      },
+      "141": {
+        "dem_votes": 35582,
+        "rep_votes": 0,
+        "other_votes": 287,
+        "total_votes": 35869,
+        "dem_candidate": "Crystal D. Peoples",
+        "rep_candidate": "",
+        "margin": -35582,
+        "margin_pct": -99.1999,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Crystal D. Peoples",
+        "winner_party": "DEM",
+        "winner_votes": 35582
+      },
+      "142": {
+        "dem_votes": 29192,
+        "rep_votes": 28375,
+        "other_votes": 83,
+        "total_votes": 57650,
+        "dem_candidate": "Patrick B. Burke",
+        "rep_candidate": "Marc D. Priore",
+        "margin": -817,
+        "margin_pct": -1.4172,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        },
+        "winner_candidate": "Patrick B. Burke",
+        "winner_party": "DEM",
+        "winner_votes": 29192
+      },
+      "143": {
+        "dem_votes": 28208,
+        "rep_votes": 30409,
+        "other_votes": 64,
+        "total_votes": 58681,
+        "dem_candidate": "Monica Piga Wallace",
+        "rep_candidate": "Patrick J. Chludzinski",
+        "margin": 2201,
+        "margin_pct": 3.7508,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        },
+        "winner_candidate": "Patrick J. Chludzinski",
+        "winner_party": "REP",
+        "winner_votes": 30409
+      },
+      "144": {
+        "dem_votes": 27402,
+        "rep_votes": 44350,
+        "other_votes": 35,
+        "total_votes": 71787,
+        "dem_candidate": "Michelle M. Roman",
+        "rep_candidate": "Paul A. Bologna",
+        "margin": 16948,
+        "margin_pct": 23.6087,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        },
+        "winner_candidate": "Paul A. Bologna",
+        "winner_party": "REP",
+        "winner_votes": 44350
+      },
+      "145": {
+        "dem_votes": 23774,
+        "rep_votes": 37667,
+        "other_votes": 22,
+        "total_votes": 61463,
+        "dem_candidate": "Jeffrey Elder",
+        "rep_candidate": "Angelo J. Morinello",
+        "margin": 13893,
+        "margin_pct": 22.6038,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        },
+        "winner_candidate": "Angelo J. Morinello",
+        "winner_party": "REP",
+        "winner_votes": 37667
+      },
+      "146": {
+        "dem_votes": 37370,
+        "rep_votes": 24881,
+        "other_votes": 60,
+        "total_votes": 62311,
+        "dem_candidate": "Karen M. McMahon",
+        "rep_candidate": "Deborah L. Kilbourn",
+        "margin": -12489,
+        "margin_pct": -20.043,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        },
+        "winner_candidate": "Karen M. McMahon",
+        "winner_party": "DEM",
+        "winner_votes": 37370
+      },
+      "147": {
+        "dem_votes": 24555,
+        "rep_votes": 52247,
+        "other_votes": 49,
+        "total_votes": 76851,
+        "dem_candidate": "Darci B. Cramer",
+        "rep_candidate": "David J. DiPietro",
+        "margin": 27692,
+        "margin_pct": 36.0334,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        },
+        "winner_candidate": "David J. DiPietro",
+        "winner_party": "REP",
+        "winner_votes": 52247
+      },
+      "148": {
+        "dem_votes": 15893,
+        "rep_votes": 38536,
+        "other_votes": 14,
+        "total_votes": 54443,
+        "dem_candidate": "Daniel J. Brown",
+        "rep_candidate": "Joseph Sempolinski",
+        "margin": 22643,
+        "margin_pct": 41.5903,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        },
+        "winner_candidate": "Joseph Sempolinski",
+        "winner_party": "REP",
+        "winner_votes": 38536
+      },
+      "149": {
+        "dem_votes": 38091,
+        "rep_votes": 0,
+        "other_votes": 449,
+        "total_votes": 38540,
+        "dem_candidate": "Jonathan D. Rivera",
+        "rep_candidate": "",
+        "margin": -38091,
+        "margin_pct": -98.835,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        },
+        "winner_candidate": "Jonathan D. Rivera",
+        "winner_party": "DEM",
+        "winner_votes": 38091
+      },
+      "150": {
+        "dem_votes": 20264,
+        "rep_votes": 34297,
+        "other_votes": 25,
+        "total_votes": 54586,
+        "dem_candidate": "Mike Bobseine",
+        "rep_candidate": "Andrew M. Molitor",
+        "margin": 14033,
+        "margin_pct": 25.7081,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        },
+        "winner_candidate": "Andrew M. Molitor",
+        "winner_party": "REP",
+        "winner_votes": 34297
+      }
+    }
+  }
+}

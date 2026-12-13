@@ -1,0 +1,2126 @@
+{
+  "year": 2018,
+  "scope": "state_house",
+  "contest_type": "comptroller",
+  "meta": {
+    "source": "Redistricting Data Hub NY 2018 general, allocated to 2020 blocks",
+    "input_archive": "data/ny_2018_gen_2020_blocks.zip",
+    "method": "VAP_MOD block allocation in source; county-preserving largest-remainder rounding to VTDs and districts",
+    "source_counties": 62,
+    "source_blocks": 288819,
+    "dem_total": 4028191,
+    "rep_total": 1883270,
+    "other_total": 106107,
+    "total_votes": 6017568,
+    "major_party_contested": true,
+    "vote_coverage_pct": 100,
+    "coverage_basis": "all votes in the supplied block file; not certified statewide totals",
+    "spatial_status": "estimated allocation to 2020 blocks from 2018 precinct returns",
+    "district_lines_year": 2024,
+    "crosswalk": "data/crosswalks/block20_to_2024_state_house.csv"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 29941,
+        "rep_votes": 17752,
+        "other_votes": 560,
+        "total_votes": 48253,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -12189,
+        "margin_pct": -25.2606,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "2": {
+        "dem_votes": 26476,
+        "rep_votes": 26344,
+        "other_votes": 583,
+        "total_votes": 53403,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -132,
+        "margin_pct": -0.2472,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "3": {
+        "dem_votes": 21293,
+        "rep_votes": 17616,
+        "other_votes": 546,
+        "total_votes": 39455,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -3677,
+        "margin_pct": -9.3195,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "4": {
+        "dem_votes": 27637,
+        "rep_votes": 17554,
+        "other_votes": 629,
+        "total_votes": 45820,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -10083,
+        "margin_pct": -22.0057,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "5": {
+        "dem_votes": 22794,
+        "rep_votes": 22402,
+        "other_votes": 543,
+        "total_votes": 45739,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -392,
+        "margin_pct": -0.857,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#e1f5fe"
+        }
+      },
+      "6": {
+        "dem_votes": 20518,
+        "rep_votes": 5505,
+        "other_votes": 280,
+        "total_votes": 26303,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -15013,
+        "margin_pct": -57.0771,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "7": {
+        "dem_votes": 26178,
+        "rep_votes": 23680,
+        "other_votes": 680,
+        "total_votes": 50538,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -2498,
+        "margin_pct": -4.9428,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "8": {
+        "dem_votes": 27023,
+        "rep_votes": 28293,
+        "other_votes": 598,
+        "total_votes": 55914,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": 1270,
+        "margin_pct": 2.2713,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "9": {
+        "dem_votes": 24051,
+        "rep_votes": 25299,
+        "other_votes": 514,
+        "total_votes": 49864,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": 1248,
+        "margin_pct": 2.5028,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "10": {
+        "dem_votes": 29051,
+        "rep_votes": 17483,
+        "other_votes": 471,
+        "total_votes": 47005,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -11568,
+        "margin_pct": -24.6101,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "11": {
+        "dem_votes": 25486,
+        "rep_votes": 12810,
+        "other_votes": 412,
+        "total_votes": 38708,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -12676,
+        "margin_pct": -32.7478,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "12": {
+        "dem_votes": 28528,
+        "rep_votes": 21954,
+        "other_votes": 622,
+        "total_votes": 51104,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -6574,
+        "margin_pct": -12.864,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "13": {
+        "dem_votes": 28923,
+        "rep_votes": 14189,
+        "other_votes": 432,
+        "total_votes": 43544,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -14734,
+        "margin_pct": -33.837,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "14": {
+        "dem_votes": 30350,
+        "rep_votes": 26882,
+        "other_votes": 551,
+        "total_votes": 57783,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -3468,
+        "margin_pct": -6.0018,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "15": {
+        "dem_votes": 27985,
+        "rep_votes": 21318,
+        "other_votes": 534,
+        "total_votes": 49837,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -6667,
+        "margin_pct": -13.3776,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "16": {
+        "dem_votes": 32506,
+        "rep_votes": 17050,
+        "other_votes": 420,
+        "total_votes": 49976,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -15456,
+        "margin_pct": -30.9268,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "17": {
+        "dem_votes": 25210,
+        "rep_votes": 24495,
+        "other_votes": 518,
+        "total_votes": 50223,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -715,
+        "margin_pct": -1.4237,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "18": {
+        "dem_votes": 30525,
+        "rep_votes": 2209,
+        "other_votes": 199,
+        "total_votes": 32933,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -28316,
+        "margin_pct": -85.9806,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "19": {
+        "dem_votes": 25191,
+        "rep_votes": 23229,
+        "other_votes": 501,
+        "total_votes": 48921,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -1962,
+        "margin_pct": -4.0105,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "20": {
+        "dem_votes": 24666,
+        "rep_votes": 19152,
+        "other_votes": 501,
+        "total_votes": 44319,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -5514,
+        "margin_pct": -12.4416,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "21": {
+        "dem_votes": 33134,
+        "rep_votes": 19037,
+        "other_votes": 544,
+        "total_votes": 52715,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -14097,
+        "margin_pct": -26.7419,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "22": {
+        "dem_votes": 30875,
+        "rep_votes": 12161,
+        "other_votes": 407,
+        "total_votes": 43443,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -18714,
+        "margin_pct": -43.0771,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "23": {
+        "dem_votes": 19040,
+        "rep_votes": 11190,
+        "other_votes": 403,
+        "total_votes": 30633,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -7850,
+        "margin_pct": -25.626,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "24": {
+        "dem_votes": 21214,
+        "rep_votes": 4343,
+        "other_votes": 322,
+        "total_votes": 25879,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -16871,
+        "margin_pct": -65.1919,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "25": {
+        "dem_votes": 15703,
+        "rep_votes": 6212,
+        "other_votes": 388,
+        "total_votes": 22303,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -9491,
+        "margin_pct": -42.5548,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "26": {
+        "dem_votes": 23109,
+        "rep_votes": 10959,
+        "other_votes": 477,
+        "total_votes": 34545,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -12150,
+        "margin_pct": -35.1715,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "27": {
+        "dem_votes": 16746,
+        "rep_votes": 7065,
+        "other_votes": 385,
+        "total_votes": 24196,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -9681,
+        "margin_pct": -40.0107,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "28": {
+        "dem_votes": 23689,
+        "rep_votes": 9523,
+        "other_votes": 768,
+        "total_votes": 33980,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -14166,
+        "margin_pct": -41.6892,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "29": {
+        "dem_votes": 33275,
+        "rep_votes": 1153,
+        "other_votes": 213,
+        "total_votes": 34641,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -32122,
+        "margin_pct": -92.7283,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "30": {
+        "dem_votes": 16167,
+        "rep_votes": 4148,
+        "other_votes": 458,
+        "total_votes": 20773,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -12019,
+        "margin_pct": -57.8588,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "31": {
+        "dem_votes": 23022,
+        "rep_votes": 1329,
+        "other_votes": 177,
+        "total_votes": 24528,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -21693,
+        "margin_pct": -88.4418,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "32": {
+        "dem_votes": 28427,
+        "rep_votes": 738,
+        "other_votes": 187,
+        "total_votes": 29352,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -27689,
+        "margin_pct": -94.3343,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "33": {
+        "dem_votes": 33173,
+        "rep_votes": 2805,
+        "other_votes": 285,
+        "total_votes": 36263,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -30368,
+        "margin_pct": -83.7438,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "34": {
+        "dem_votes": 22115,
+        "rep_votes": 3951,
+        "other_votes": 727,
+        "total_votes": 26793,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -18164,
+        "margin_pct": -67.7938,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "35": {
+        "dem_votes": 16258,
+        "rep_votes": 2525,
+        "other_votes": 290,
+        "total_votes": 19073,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -13733,
+        "margin_pct": -72.0023,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "36": {
+        "dem_votes": 29595,
+        "rep_votes": 3885,
+        "other_votes": 1076,
+        "total_votes": 34556,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -25710,
+        "margin_pct": -74.401,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "37": {
+        "dem_votes": 24707,
+        "rep_votes": 5159,
+        "other_votes": 1041,
+        "total_votes": 30907,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -19548,
+        "margin_pct": -63.2478,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "38": {
+        "dem_votes": 17886,
+        "rep_votes": 4049,
+        "other_votes": 465,
+        "total_votes": 22400,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -13837,
+        "margin_pct": -61.7723,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "39": {
+        "dem_votes": 16536,
+        "rep_votes": 3517,
+        "other_votes": 441,
+        "total_votes": 20494,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -13019,
+        "margin_pct": -63.5259,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "40": {
+        "dem_votes": 11608,
+        "rep_votes": 4643,
+        "other_votes": 281,
+        "total_votes": 16532,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -6965,
+        "margin_pct": -42.1304,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "41": {
+        "dem_votes": 19658,
+        "rep_votes": 8844,
+        "other_votes": 348,
+        "total_votes": 28850,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -10814,
+        "margin_pct": -37.4835,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "42": {
+        "dem_votes": 29781,
+        "rep_votes": 2299,
+        "other_votes": 697,
+        "total_votes": 32777,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -27482,
+        "margin_pct": -83.8454,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "43": {
+        "dem_votes": 37125,
+        "rep_votes": 2016,
+        "other_votes": 985,
+        "total_votes": 40126,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -35109,
+        "margin_pct": -87.4969,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "44": {
+        "dem_votes": 39361,
+        "rep_votes": 4122,
+        "other_votes": 1589,
+        "total_votes": 45072,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -35239,
+        "margin_pct": -78.1838,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "45": {
+        "dem_votes": 9155,
+        "rep_votes": 10031,
+        "other_votes": 314,
+        "total_votes": 19500,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": 876,
+        "margin_pct": 4.4923,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "46": {
+        "dem_votes": 19022,
+        "rep_votes": 11360,
+        "other_votes": 479,
+        "total_votes": 30861,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -7662,
+        "margin_pct": -24.8275,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "47": {
+        "dem_votes": 10946,
+        "rep_votes": 6505,
+        "other_votes": 357,
+        "total_votes": 17808,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -4441,
+        "margin_pct": -24.9382,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "48": {
+        "dem_votes": 6836,
+        "rep_votes": 9688,
+        "other_votes": 213,
+        "total_votes": 16737,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": 2852,
+        "margin_pct": 17.0401,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "49": {
+        "dem_votes": 9555,
+        "rep_votes": 5188,
+        "other_votes": 250,
+        "total_votes": 14993,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -4367,
+        "margin_pct": -29.1269,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "50": {
+        "dem_votes": 25964,
+        "rep_votes": 2705,
+        "other_votes": 1356,
+        "total_votes": 30025,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -23259,
+        "margin_pct": -77.4654,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "51": {
+        "dem_votes": 20501,
+        "rep_votes": 2513,
+        "other_votes": 790,
+        "total_votes": 23804,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -17988,
+        "margin_pct": -75.5671,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "52": {
+        "dem_votes": 51197,
+        "rep_votes": 3409,
+        "other_votes": 1758,
+        "total_votes": 56364,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -47788,
+        "margin_pct": -84.7846,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "53": {
+        "dem_votes": 29044,
+        "rep_votes": 1393,
+        "other_votes": 1315,
+        "total_votes": 31752,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -27651,
+        "margin_pct": -87.0843,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "54": {
+        "dem_votes": 20710,
+        "rep_votes": 922,
+        "other_votes": 515,
+        "total_votes": 22147,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -19788,
+        "margin_pct": -89.3484,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "55": {
+        "dem_votes": 26792,
+        "rep_votes": 505,
+        "other_votes": 323,
+        "total_votes": 27620,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -26287,
+        "margin_pct": -95.1738,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "56": {
+        "dem_votes": 35542,
+        "rep_votes": 686,
+        "other_votes": 1181,
+        "total_votes": 37409,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -34856,
+        "margin_pct": -93.1754,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "57": {
+        "dem_votes": 41287,
+        "rep_votes": 1021,
+        "other_votes": 1475,
+        "total_votes": 43783,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -40266,
+        "margin_pct": -91.9672,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "58": {
+        "dem_votes": 33136,
+        "rep_votes": 650,
+        "other_votes": 204,
+        "total_votes": 33990,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -32486,
+        "margin_pct": -95.5752,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "59": {
+        "dem_votes": 26948,
+        "rep_votes": 6307,
+        "other_votes": 241,
+        "total_votes": 33496,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -20641,
+        "margin_pct": -61.6223,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "60": {
+        "dem_votes": 28005,
+        "rep_votes": 811,
+        "other_votes": 178,
+        "total_votes": 28994,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -27194,
+        "margin_pct": -93.7918,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "61": {
+        "dem_votes": 26533,
+        "rep_votes": 7700,
+        "other_votes": 549,
+        "total_votes": 34782,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -18833,
+        "margin_pct": -54.1458,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "62": {
+        "dem_votes": 14429,
+        "rep_votes": 26154,
+        "other_votes": 381,
+        "total_votes": 40964,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": 11725,
+        "margin_pct": 28.6227,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "63": {
+        "dem_votes": 22071,
+        "rep_votes": 14760,
+        "other_votes": 452,
+        "total_votes": 37283,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -7311,
+        "margin_pct": -19.6095,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "64": {
+        "dem_votes": 18390,
+        "rep_votes": 18940,
+        "other_votes": 525,
+        "total_votes": 37855,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": 550,
+        "margin_pct": 1.4529,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "65": {
+        "dem_votes": 28705,
+        "rep_votes": 4044,
+        "other_votes": 979,
+        "total_votes": 33728,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -24661,
+        "margin_pct": -73.1173,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "66": {
+        "dem_votes": 42972,
+        "rep_votes": 4961,
+        "other_votes": 1218,
+        "total_votes": 49151,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -38011,
+        "margin_pct": -77.3352,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "67": {
+        "dem_votes": 42950,
+        "rep_votes": 5777,
+        "other_votes": 978,
+        "total_votes": 49705,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -37173,
+        "margin_pct": -74.7872,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "68": {
+        "dem_votes": 33135,
+        "rep_votes": 2672,
+        "other_votes": 746,
+        "total_votes": 36553,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -30463,
+        "margin_pct": -83.3393,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "69": {
+        "dem_votes": 46460,
+        "rep_votes": 3856,
+        "other_votes": 1200,
+        "total_votes": 51516,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -42604,
+        "margin_pct": -82.7005,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "70": {
+        "dem_votes": 40536,
+        "rep_votes": 1350,
+        "other_votes": 880,
+        "total_votes": 42766,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -39186,
+        "margin_pct": -91.6289,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "71": {
+        "dem_votes": 38303,
+        "rep_votes": 1933,
+        "other_votes": 1058,
+        "total_votes": 41294,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -36370,
+        "margin_pct": -88.0757,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "72": {
+        "dem_votes": 30577,
+        "rep_votes": 1933,
+        "other_votes": 807,
+        "total_votes": 33317,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -28644,
+        "margin_pct": -85.9741,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "73": {
+        "dem_votes": 36142,
+        "rep_votes": 9902,
+        "other_votes": 639,
+        "total_votes": 46683,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -26240,
+        "margin_pct": -56.2089,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "74": {
+        "dem_votes": 36903,
+        "rep_votes": 5359,
+        "other_votes": 1100,
+        "total_votes": 43362,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -31544,
+        "margin_pct": -72.7457,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "75": {
+        "dem_votes": 35689,
+        "rep_votes": 4831,
+        "other_votes": 918,
+        "total_votes": 41438,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -30858,
+        "margin_pct": -74.4679,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "76": {
+        "dem_votes": 38942,
+        "rep_votes": 8345,
+        "other_votes": 905,
+        "total_votes": 48192,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -30597,
+        "margin_pct": -63.4898,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "77": {
+        "dem_votes": 21454,
+        "rep_votes": 839,
+        "other_votes": 192,
+        "total_votes": 22485,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -20615,
+        "margin_pct": -91.6833,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "78": {
+        "dem_votes": 18218,
+        "rep_votes": 1244,
+        "other_votes": 273,
+        "total_votes": 19735,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -16974,
+        "margin_pct": -86.0096,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "79": {
+        "dem_votes": 22133,
+        "rep_votes": 750,
+        "other_votes": 166,
+        "total_votes": 23049,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -21383,
+        "margin_pct": -92.7719,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "80": {
+        "dem_votes": 21861,
+        "rep_votes": 3105,
+        "other_votes": 342,
+        "total_votes": 25308,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -18756,
+        "margin_pct": -74.111,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "81": {
+        "dem_votes": 28317,
+        "rep_votes": 4469,
+        "other_votes": 609,
+        "total_votes": 33395,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -23848,
+        "margin_pct": -71.4119,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "82": {
+        "dem_votes": 27217,
+        "rep_votes": 6520,
+        "other_votes": 386,
+        "total_votes": 34123,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -20697,
+        "margin_pct": -60.6541,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "83": {
+        "dem_votes": 29203,
+        "rep_votes": 809,
+        "other_votes": 154,
+        "total_votes": 30166,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -28394,
+        "margin_pct": -94.1258,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "84": {
+        "dem_votes": 21335,
+        "rep_votes": 911,
+        "other_votes": 263,
+        "total_votes": 22509,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -20424,
+        "margin_pct": -90.737,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "85": {
+        "dem_votes": 22113,
+        "rep_votes": 1034,
+        "other_votes": 190,
+        "total_votes": 23337,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -21079,
+        "margin_pct": -90.3244,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "86": {
+        "dem_votes": 19402,
+        "rep_votes": 823,
+        "other_votes": 145,
+        "total_votes": 20370,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -18579,
+        "margin_pct": -91.2077,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "87": {
+        "dem_votes": 22640,
+        "rep_votes": 1365,
+        "other_votes": 247,
+        "total_votes": 24252,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -21275,
+        "margin_pct": -87.7247,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "88": {
+        "dem_votes": 36667,
+        "rep_votes": 15596,
+        "other_votes": 658,
+        "total_votes": 52921,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -21071,
+        "margin_pct": -39.816,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "89": {
+        "dem_votes": 27781,
+        "rep_votes": 3831,
+        "other_votes": 324,
+        "total_votes": 31936,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -23950,
+        "margin_pct": -74.9937,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "90": {
+        "dem_votes": 23567,
+        "rep_votes": 11368,
+        "other_votes": 404,
+        "total_votes": 35339,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -12199,
+        "margin_pct": -34.5199,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "91": {
+        "dem_votes": 28765,
+        "rep_votes": 11050,
+        "other_votes": 519,
+        "total_votes": 40334,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -17715,
+        "margin_pct": -43.9208,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "92": {
+        "dem_votes": 38221,
+        "rep_votes": 13914,
+        "other_votes": 759,
+        "total_votes": 52894,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -24307,
+        "margin_pct": -45.9542,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "93": {
+        "dem_votes": 36200,
+        "rep_votes": 16230,
+        "other_votes": 713,
+        "total_votes": 53143,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -19970,
+        "margin_pct": -37.5779,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "94": {
+        "dem_votes": 26685,
+        "rep_votes": 25991,
+        "other_votes": 644,
+        "total_votes": 53320,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -694,
+        "margin_pct": -1.3016,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "95": {
+        "dem_votes": 31474,
+        "rep_votes": 13794,
+        "other_votes": 737,
+        "total_votes": 46005,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -17680,
+        "margin_pct": -38.4306,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "96": {
+        "dem_votes": 31956,
+        "rep_votes": 15383,
+        "other_votes": 571,
+        "total_votes": 47910,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -16573,
+        "margin_pct": -34.5919,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "97": {
+        "dem_votes": 20591,
+        "rep_votes": 10653,
+        "other_votes": 341,
+        "total_votes": 31585,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -9938,
+        "margin_pct": -31.4643,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "98": {
+        "dem_votes": 21071,
+        "rep_votes": 21294,
+        "other_votes": 744,
+        "total_votes": 43109,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": 223,
+        "margin_pct": 0.5173,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fee8c8"
+        }
+      },
+      "99": {
+        "dem_votes": 21250,
+        "rep_votes": 13950,
+        "other_votes": 406,
+        "total_votes": 35606,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -7300,
+        "margin_pct": -20.5022,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "100": {
+        "dem_votes": 21208,
+        "rep_votes": 13826,
+        "other_votes": 528,
+        "total_votes": 35562,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -7382,
+        "margin_pct": -20.7581,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "101": {
+        "dem_votes": 25202,
+        "rep_votes": 23881,
+        "other_votes": 896,
+        "total_votes": 49979,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -1321,
+        "margin_pct": -2.6431,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "102": {
+        "dem_votes": 28129,
+        "rep_votes": 27127,
+        "other_votes": 1191,
+        "total_votes": 56447,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -1002,
+        "margin_pct": -1.7751,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "103": {
+        "dem_votes": 42648,
+        "rep_votes": 17969,
+        "other_votes": 1393,
+        "total_votes": 62010,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -24679,
+        "margin_pct": -39.7984,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "104": {
+        "dem_votes": 25746,
+        "rep_votes": 13930,
+        "other_votes": 691,
+        "total_votes": 40367,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -11816,
+        "margin_pct": -29.2714,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "105": {
+        "dem_votes": 24830,
+        "rep_votes": 25937,
+        "other_votes": 681,
+        "total_votes": 51448,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": 1107,
+        "margin_pct": 2.1517,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "106": {
+        "dem_votes": 32866,
+        "rep_votes": 21715,
+        "other_votes": 924,
+        "total_votes": 55505,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -11151,
+        "margin_pct": -20.0901,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "107": {
+        "dem_votes": 36687,
+        "rep_votes": 22870,
+        "other_votes": 1360,
+        "total_votes": 60917,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -13817,
+        "margin_pct": -22.6817,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "108": {
+        "dem_votes": 26997,
+        "rep_votes": 11515,
+        "other_votes": 1082,
+        "total_votes": 39594,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -15482,
+        "margin_pct": -39.1019,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "109": {
+        "dem_votes": 32595,
+        "rep_votes": 7179,
+        "other_votes": 1235,
+        "total_votes": 41009,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -25416,
+        "margin_pct": -61.9766,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "110": {
+        "dem_votes": 36242,
+        "rep_votes": 16611,
+        "other_votes": 927,
+        "total_votes": 53780,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -19631,
+        "margin_pct": -36.5024,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "111": {
+        "dem_votes": 23271,
+        "rep_votes": 13968,
+        "other_votes": 786,
+        "total_votes": 38025,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -9303,
+        "margin_pct": -24.4655,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "112": {
+        "dem_votes": 31349,
+        "rep_votes": 24467,
+        "other_votes": 1072,
+        "total_votes": 56888,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -6882,
+        "margin_pct": -12.0975,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "113": {
+        "dem_votes": 30559,
+        "rep_votes": 19622,
+        "other_votes": 1179,
+        "total_votes": 51360,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -10937,
+        "margin_pct": -21.2948,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "114": {
+        "dem_votes": 24463,
+        "rep_votes": 23113,
+        "other_votes": 994,
+        "total_votes": 48570,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -1350,
+        "margin_pct": -2.7795,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "115": {
+        "dem_votes": 27843,
+        "rep_votes": 16177,
+        "other_votes": 877,
+        "total_votes": 44897,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -11666,
+        "margin_pct": -25.9839,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "116": {
+        "dem_votes": 22462,
+        "rep_votes": 17866,
+        "other_votes": 737,
+        "total_votes": 41065,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -4596,
+        "margin_pct": -11.192,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "117": {
+        "dem_votes": 15376,
+        "rep_votes": 19237,
+        "other_votes": 678,
+        "total_votes": 35291,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": 3861,
+        "margin_pct": 10.9405,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "118": {
+        "dem_votes": 20776,
+        "rep_votes": 25233,
+        "other_votes": 903,
+        "total_votes": 46912,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": 4457,
+        "margin_pct": 9.5008,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "119": {
+        "dem_votes": 21221,
+        "rep_votes": 14873,
+        "other_votes": 643,
+        "total_votes": 36737,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -6348,
+        "margin_pct": -17.2796,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "120": {
+        "dem_votes": 20432,
+        "rep_votes": 22507,
+        "other_votes": 894,
+        "total_votes": 43833,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": 2075,
+        "margin_pct": 4.7339,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "121": {
+        "dem_votes": 23187,
+        "rep_votes": 24488,
+        "other_votes": 951,
+        "total_votes": 48626,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": 1301,
+        "margin_pct": 2.6755,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "122": {
+        "dem_votes": 26942,
+        "rep_votes": 24155,
+        "other_votes": 1037,
+        "total_votes": 52134,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -2787,
+        "margin_pct": -5.3458,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "123": {
+        "dem_votes": 28427,
+        "rep_votes": 15961,
+        "other_votes": 1033,
+        "total_votes": 45421,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -12466,
+        "margin_pct": -27.4455,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "124": {
+        "dem_votes": 22331,
+        "rep_votes": 24808,
+        "other_votes": 1000,
+        "total_votes": 48139,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": 2477,
+        "margin_pct": 5.1455,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "125": {
+        "dem_votes": 33295,
+        "rep_votes": 11436,
+        "other_votes": 1639,
+        "total_votes": 46370,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -21859,
+        "margin_pct": -47.1404,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "126": {
+        "dem_votes": 32679,
+        "rep_votes": 23432,
+        "other_votes": 987,
+        "total_votes": 57098,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -9247,
+        "margin_pct": -16.195,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "127": {
+        "dem_votes": 33497,
+        "rep_votes": 21244,
+        "other_votes": 1050,
+        "total_votes": 55791,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -12253,
+        "margin_pct": -21.9623,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "128": {
+        "dem_votes": 30961,
+        "rep_votes": 12227,
+        "other_votes": 972,
+        "total_votes": 44160,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -18734,
+        "margin_pct": -42.423,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "129": {
+        "dem_votes": 25996,
+        "rep_votes": 9429,
+        "other_votes": 934,
+        "total_votes": 36359,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -16567,
+        "margin_pct": -45.5651,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "130": {
+        "dem_votes": 24931,
+        "rep_votes": 25614,
+        "other_votes": 1071,
+        "total_votes": 51616,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": 683,
+        "margin_pct": 1.3232,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "131": {
+        "dem_votes": 26663,
+        "rep_votes": 23209,
+        "other_votes": 1110,
+        "total_votes": 50982,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -3454,
+        "margin_pct": -6.7749,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "132": {
+        "dem_votes": 21291,
+        "rep_votes": 26271,
+        "other_votes": 1193,
+        "total_votes": 48755,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": 4980,
+        "margin_pct": 10.2143,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "133": {
+        "dem_votes": 24549,
+        "rep_votes": 27387,
+        "other_votes": 1214,
+        "total_votes": 53150,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": 2838,
+        "margin_pct": 5.3396,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "134": {
+        "dem_votes": 26227,
+        "rep_votes": 24506,
+        "other_votes": 887,
+        "total_votes": 51620,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -1721,
+        "margin_pct": -3.334,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "135": {
+        "dem_votes": 37886,
+        "rep_votes": 24677,
+        "other_votes": 1136,
+        "total_votes": 63699,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -13209,
+        "margin_pct": -20.7366,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "136": {
+        "dem_votes": 36352,
+        "rep_votes": 13664,
+        "other_votes": 1185,
+        "total_votes": 51201,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -22688,
+        "margin_pct": -44.3116,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "137": {
+        "dem_votes": 23505,
+        "rep_votes": 5984,
+        "other_votes": 558,
+        "total_votes": 30047,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -17521,
+        "margin_pct": -58.312,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "138": {
+        "dem_votes": 31292,
+        "rep_votes": 14683,
+        "other_votes": 1433,
+        "total_votes": 47408,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -16609,
+        "margin_pct": -35.0342,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "139": {
+        "dem_votes": 18593,
+        "rep_votes": 25641,
+        "other_votes": 1113,
+        "total_votes": 45347,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": 7048,
+        "margin_pct": 15.5424,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "140": {
+        "dem_votes": 30536,
+        "rep_votes": 15839,
+        "other_votes": 958,
+        "total_votes": 47333,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -14697,
+        "margin_pct": -31.0502,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "141": {
+        "dem_votes": 29603,
+        "rep_votes": 2434,
+        "other_votes": 564,
+        "total_votes": 32601,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -27169,
+        "margin_pct": -83.3379,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "142": {
+        "dem_votes": 28125,
+        "rep_votes": 16097,
+        "other_votes": 781,
+        "total_votes": 45003,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -12028,
+        "margin_pct": -26.7271,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "143": {
+        "dem_votes": 26193,
+        "rep_votes": 15393,
+        "other_votes": 745,
+        "total_votes": 42331,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -10800,
+        "margin_pct": -25.5132,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "144": {
+        "dem_votes": 24951,
+        "rep_votes": 27255,
+        "other_votes": 805,
+        "total_votes": 53011,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": 2304,
+        "margin_pct": 4.3463,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "145": {
+        "dem_votes": 24167,
+        "rep_votes": 20178,
+        "other_votes": 771,
+        "total_votes": 45116,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -3989,
+        "margin_pct": -8.8417,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "146": {
+        "dem_votes": 30736,
+        "rep_votes": 17440,
+        "other_votes": 742,
+        "total_votes": 48918,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -13296,
+        "margin_pct": -27.1802,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "147": {
+        "dem_votes": 26487,
+        "rep_votes": 31659,
+        "other_votes": 921,
+        "total_votes": 59067,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": 5172,
+        "margin_pct": 8.7562,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "148": {
+        "dem_votes": 16581,
+        "rep_votes": 23193,
+        "other_votes": 803,
+        "total_votes": 40577,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": 6612,
+        "margin_pct": 16.2949,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "149": {
+        "dem_votes": 27572,
+        "rep_votes": 12295,
+        "other_votes": 985,
+        "total_votes": 40852,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -15277,
+        "margin_pct": -37.396,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "150": {
+        "dem_votes": 21700,
+        "rep_votes": 21025,
+        "other_votes": 739,
+        "total_votes": 43464,
+        "dem_candidate": "Thomas P. DiNapoli",
+        "rep_candidate": "Jonathan Trichter",
+        "margin": -675,
+        "margin_pct": -1.553,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      }
+    }
+  }
+}

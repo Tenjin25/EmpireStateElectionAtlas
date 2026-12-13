@@ -1,0 +1,2126 @@
+{
+  "year": 2018,
+  "scope": "state_house",
+  "contest_type": "attorney_general",
+  "meta": {
+    "source": "Redistricting Data Hub NY 2018 general, allocated to 2020 blocks",
+    "input_archive": "data/ny_2018_gen_2020_blocks.zip",
+    "method": "VAP_MOD block allocation in source; county-preserving largest-remainder rounding to VTDs and districts",
+    "source_counties": 62,
+    "source_blocks": 288819,
+    "dem_total": 3739480,
+    "rep_total": 2108962,
+    "other_total": 145678,
+    "total_votes": 5994120,
+    "major_party_contested": true,
+    "vote_coverage_pct": 100,
+    "coverage_basis": "all votes in the supplied block file; not certified statewide totals",
+    "spatial_status": "estimated allocation to 2020 blocks from 2018 precinct returns",
+    "district_lines_year": 2022,
+    "crosswalk": "data/crosswalks/block20_to_2022_state_house.csv"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 28385,
+        "rep_votes": 21234,
+        "other_votes": 924,
+        "total_votes": 50543,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -7151,
+        "margin_pct": -14.1483,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "2": {
+        "dem_votes": 21893,
+        "rep_votes": 27127,
+        "other_votes": 927,
+        "total_votes": 49947,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 5234,
+        "margin_pct": 10.4791,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "3": {
+        "dem_votes": 19245,
+        "rep_votes": 18993,
+        "other_votes": 819,
+        "total_votes": 39057,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -252,
+        "margin_pct": -0.6452,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#e1f5fe"
+        }
+      },
+      "4": {
+        "dem_votes": 26005,
+        "rep_votes": 19689,
+        "other_votes": 851,
+        "total_votes": 46545,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -6316,
+        "margin_pct": -13.5697,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "5": {
+        "dem_votes": 20161,
+        "rep_votes": 24141,
+        "other_votes": 854,
+        "total_votes": 45156,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 3980,
+        "margin_pct": 8.8139,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "6": {
+        "dem_votes": 19926,
+        "rep_votes": 5895,
+        "other_votes": 418,
+        "total_votes": 26239,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -14031,
+        "margin_pct": -53.4738,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "7": {
+        "dem_votes": 23015,
+        "rep_votes": 26037,
+        "other_votes": 1019,
+        "total_votes": 50071,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 3022,
+        "margin_pct": 6.0354,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "8": {
+        "dem_votes": 22888,
+        "rep_votes": 30722,
+        "other_votes": 986,
+        "total_votes": 54596,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 7834,
+        "margin_pct": 14.349,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "9": {
+        "dem_votes": 20745,
+        "rep_votes": 27345,
+        "other_votes": 878,
+        "total_votes": 48968,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 6600,
+        "margin_pct": 13.4782,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "10": {
+        "dem_votes": 27147,
+        "rep_votes": 18699,
+        "other_votes": 849,
+        "total_votes": 46695,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -8448,
+        "margin_pct": -18.0919,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "11": {
+        "dem_votes": 24051,
+        "rep_votes": 13759,
+        "other_votes": 628,
+        "total_votes": 38438,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -10292,
+        "margin_pct": -26.7756,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "12": {
+        "dem_votes": 25937,
+        "rep_votes": 23686,
+        "other_votes": 1009,
+        "total_votes": 50632,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -2251,
+        "margin_pct": -4.4458,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "13": {
+        "dem_votes": 26576,
+        "rep_votes": 15593,
+        "other_votes": 745,
+        "total_votes": 42914,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -10983,
+        "margin_pct": -25.593,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "14": {
+        "dem_votes": 26685,
+        "rep_votes": 29581,
+        "other_votes": 978,
+        "total_votes": 57244,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 2896,
+        "margin_pct": 5.059,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "15": {
+        "dem_votes": 25656,
+        "rep_votes": 23575,
+        "other_votes": 888,
+        "total_votes": 50119,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -2081,
+        "margin_pct": -4.1521,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "16": {
+        "dem_votes": 28985,
+        "rep_votes": 19196,
+        "other_votes": 770,
+        "total_votes": 48951,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -9789,
+        "margin_pct": -19.9975,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "17": {
+        "dem_votes": 21922,
+        "rep_votes": 26391,
+        "other_votes": 865,
+        "total_votes": 49178,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 4469,
+        "margin_pct": 9.0874,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "18": {
+        "dem_votes": 30464,
+        "rep_votes": 2401,
+        "other_votes": 230,
+        "total_votes": 33095,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -28063,
+        "margin_pct": -84.7953,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "19": {
+        "dem_votes": 22048,
+        "rep_votes": 25644,
+        "other_votes": 811,
+        "total_votes": 48503,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 3596,
+        "margin_pct": 7.414,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "20": {
+        "dem_votes": 22469,
+        "rep_votes": 20735,
+        "other_votes": 800,
+        "total_votes": 44004,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -1734,
+        "margin_pct": -3.9406,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "21": {
+        "dem_votes": 30653,
+        "rep_votes": 20833,
+        "other_votes": 843,
+        "total_votes": 52329,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -9820,
+        "margin_pct": -18.7659,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "22": {
+        "dem_votes": 29737,
+        "rep_votes": 13240,
+        "other_votes": 578,
+        "total_votes": 43555,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -16497,
+        "margin_pct": -37.8762,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "23": {
+        "dem_votes": 17952,
+        "rep_votes": 11618,
+        "other_votes": 656,
+        "total_votes": 30226,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -6334,
+        "margin_pct": -20.9555,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "24": {
+        "dem_votes": 20256,
+        "rep_votes": 4496,
+        "other_votes": 522,
+        "total_votes": 25274,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -15760,
+        "margin_pct": -62.3566,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "25": {
+        "dem_votes": 15168,
+        "rep_votes": 6218,
+        "other_votes": 617,
+        "total_votes": 22003,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -8950,
+        "margin_pct": -40.6763,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "26": {
+        "dem_votes": 21568,
+        "rep_votes": 11396,
+        "other_votes": 1005,
+        "total_votes": 33969,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -10172,
+        "margin_pct": -29.9449,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "27": {
+        "dem_votes": 15723,
+        "rep_votes": 7410,
+        "other_votes": 610,
+        "total_votes": 23743,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -8313,
+        "margin_pct": -35.0124,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "28": {
+        "dem_votes": 23396,
+        "rep_votes": 9786,
+        "other_votes": 1071,
+        "total_votes": 34253,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -13610,
+        "margin_pct": -39.7337,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "29": {
+        "dem_votes": 33669,
+        "rep_votes": 1160,
+        "other_votes": 170,
+        "total_votes": 34999,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -32509,
+        "margin_pct": -92.8855,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "30": {
+        "dem_votes": 17012,
+        "rep_votes": 5026,
+        "other_votes": 647,
+        "total_votes": 22685,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -11986,
+        "margin_pct": -52.8367,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "31": {
+        "dem_votes": 23608,
+        "rep_votes": 1357,
+        "other_votes": 212,
+        "total_votes": 25177,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -22251,
+        "margin_pct": -88.3783,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "32": {
+        "dem_votes": 29376,
+        "rep_votes": 799,
+        "other_votes": 161,
+        "total_votes": 30336,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -28577,
+        "margin_pct": -94.2016,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "33": {
+        "dem_votes": 33197,
+        "rep_votes": 2935,
+        "other_votes": 332,
+        "total_votes": 36464,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -30262,
+        "margin_pct": -82.9914,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "34": {
+        "dem_votes": 21828,
+        "rep_votes": 3863,
+        "other_votes": 697,
+        "total_votes": 26388,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -17965,
+        "margin_pct": -68.0802,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "35": {
+        "dem_votes": 15902,
+        "rep_votes": 2319,
+        "other_votes": 348,
+        "total_votes": 18569,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -13583,
+        "margin_pct": -73.1488,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "36": {
+        "dem_votes": 29556,
+        "rep_votes": 3672,
+        "other_votes": 940,
+        "total_votes": 34168,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -25884,
+        "margin_pct": -75.7551,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "37": {
+        "dem_votes": 25210,
+        "rep_votes": 4915,
+        "other_votes": 973,
+        "total_votes": 31098,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -20295,
+        "margin_pct": -65.2614,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "38": {
+        "dem_votes": 16979,
+        "rep_votes": 3932,
+        "other_votes": 486,
+        "total_votes": 21397,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -13047,
+        "margin_pct": -60.9758,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "39": {
+        "dem_votes": 16157,
+        "rep_votes": 3347,
+        "other_votes": 518,
+        "total_votes": 20022,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -12810,
+        "margin_pct": -63.9796,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "40": {
+        "dem_votes": 11226,
+        "rep_votes": 4558,
+        "other_votes": 453,
+        "total_votes": 16237,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -6668,
+        "margin_pct": -41.0667,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "41": {
+        "dem_votes": 19467,
+        "rep_votes": 8816,
+        "other_votes": 583,
+        "total_votes": 28866,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -10651,
+        "margin_pct": -36.8981,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "42": {
+        "dem_votes": 30389,
+        "rep_votes": 2263,
+        "other_votes": 452,
+        "total_votes": 33104,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -28126,
+        "margin_pct": -84.9625,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "43": {
+        "dem_votes": 38608,
+        "rep_votes": 1749,
+        "other_votes": 531,
+        "total_votes": 40888,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -36859,
+        "margin_pct": -90.1463,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "44": {
+        "dem_votes": 39765,
+        "rep_votes": 4111,
+        "other_votes": 1327,
+        "total_votes": 45203,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -35654,
+        "margin_pct": -78.8753,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "45": {
+        "dem_votes": 8902,
+        "rep_votes": 9940,
+        "other_votes": 578,
+        "total_votes": 19420,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 1038,
+        "margin_pct": 5.345,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "46": {
+        "dem_votes": 18510,
+        "rep_votes": 11524,
+        "other_votes": 835,
+        "total_votes": 30869,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -6986,
+        "margin_pct": -22.6311,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "47": {
+        "dem_votes": 10591,
+        "rep_votes": 6569,
+        "other_votes": 532,
+        "total_votes": 17692,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -4022,
+        "margin_pct": -22.7334,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "48": {
+        "dem_votes": 7491,
+        "rep_votes": 9195,
+        "other_votes": 476,
+        "total_votes": 17162,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 1704,
+        "margin_pct": 9.9289,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "49": {
+        "dem_votes": 9320,
+        "rep_votes": 5166,
+        "other_votes": 393,
+        "total_votes": 14879,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -4154,
+        "margin_pct": -27.9185,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "50": {
+        "dem_votes": 26813,
+        "rep_votes": 2578,
+        "other_votes": 851,
+        "total_votes": 30242,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -24235,
+        "margin_pct": -80.1369,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "51": {
+        "dem_votes": 20521,
+        "rep_votes": 2393,
+        "other_votes": 626,
+        "total_votes": 23540,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -18128,
+        "margin_pct": -77.0093,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "52": {
+        "dem_votes": 51781,
+        "rep_votes": 3503,
+        "other_votes": 1566,
+        "total_votes": 56850,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -48278,
+        "margin_pct": -84.9217,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "53": {
+        "dem_votes": 30004,
+        "rep_votes": 1254,
+        "other_votes": 695,
+        "total_votes": 31953,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -28750,
+        "margin_pct": -89.9759,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "54": {
+        "dem_votes": 21177,
+        "rep_votes": 871,
+        "other_votes": 285,
+        "total_votes": 22333,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -20306,
+        "margin_pct": -90.9237,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "55": {
+        "dem_votes": 27564,
+        "rep_votes": 466,
+        "other_votes": 194,
+        "total_votes": 28224,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -27098,
+        "margin_pct": -96.0105,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "56": {
+        "dem_votes": 37007,
+        "rep_votes": 603,
+        "other_votes": 492,
+        "total_votes": 38102,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -36404,
+        "margin_pct": -95.5435,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "57": {
+        "dem_votes": 42800,
+        "rep_votes": 901,
+        "other_votes": 851,
+        "total_votes": 44552,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -41899,
+        "margin_pct": -94.0452,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "58": {
+        "dem_votes": 33865,
+        "rep_votes": 630,
+        "other_votes": 155,
+        "total_votes": 34650,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -33235,
+        "margin_pct": -95.9163,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "59": {
+        "dem_votes": 26862,
+        "rep_votes": 6441,
+        "other_votes": 399,
+        "total_votes": 33702,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -20421,
+        "margin_pct": -60.5928,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "60": {
+        "dem_votes": 28512,
+        "rep_votes": 749,
+        "other_votes": 131,
+        "total_votes": 29392,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -27763,
+        "margin_pct": -94.4577,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "61": {
+        "dem_votes": 26452,
+        "rep_votes": 7943,
+        "other_votes": 667,
+        "total_votes": 35062,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -18509,
+        "margin_pct": -52.7893,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "62": {
+        "dem_votes": 12975,
+        "rep_votes": 27250,
+        "other_votes": 656,
+        "total_votes": 40881,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 14275,
+        "margin_pct": 34.9184,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "63": {
+        "dem_votes": 20854,
+        "rep_votes": 15550,
+        "other_votes": 728,
+        "total_votes": 37132,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -5304,
+        "margin_pct": -14.2842,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "64": {
+        "dem_votes": 17515,
+        "rep_votes": 19882,
+        "other_votes": 797,
+        "total_votes": 38194,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 2367,
+        "margin_pct": 6.1973,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "65": {
+        "dem_votes": 29591,
+        "rep_votes": 3947,
+        "other_votes": 913,
+        "total_votes": 34451,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -25644,
+        "margin_pct": -74.4362,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "66": {
+        "dem_votes": 42973,
+        "rep_votes": 5079,
+        "other_votes": 1248,
+        "total_votes": 49300,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -37894,
+        "margin_pct": -76.8641,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "67": {
+        "dem_votes": 42464,
+        "rep_votes": 6012,
+        "other_votes": 1256,
+        "total_votes": 49732,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -36452,
+        "margin_pct": -73.2969,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "68": {
+        "dem_votes": 34095,
+        "rep_votes": 2674,
+        "other_votes": 639,
+        "total_votes": 37408,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -31421,
+        "margin_pct": -83.9954,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "69": {
+        "dem_votes": 46851,
+        "rep_votes": 3957,
+        "other_votes": 1349,
+        "total_votes": 52157,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -42894,
+        "margin_pct": -82.2402,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "70": {
+        "dem_votes": 41765,
+        "rep_votes": 1266,
+        "other_votes": 644,
+        "total_votes": 43675,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -40499,
+        "margin_pct": -92.7281,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "71": {
+        "dem_votes": 39323,
+        "rep_votes": 1870,
+        "other_votes": 821,
+        "total_votes": 42014,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -37453,
+        "margin_pct": -89.1441,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "72": {
+        "dem_votes": 31408,
+        "rep_votes": 1814,
+        "other_votes": 713,
+        "total_votes": 33935,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -29594,
+        "margin_pct": -87.2079,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "73": {
+        "dem_votes": 35424,
+        "rep_votes": 10505,
+        "other_votes": 964,
+        "total_votes": 46893,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -24919,
+        "margin_pct": -53.1401,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "74": {
+        "dem_votes": 36872,
+        "rep_votes": 5512,
+        "other_votes": 1109,
+        "total_votes": 43493,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -31360,
+        "margin_pct": -72.1036,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "75": {
+        "dem_votes": 36151,
+        "rep_votes": 4807,
+        "other_votes": 1063,
+        "total_votes": 42021,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -31344,
+        "margin_pct": -74.5913,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "76": {
+        "dem_votes": 38275,
+        "rep_votes": 8770,
+        "other_votes": 1190,
+        "total_votes": 48235,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -29505,
+        "margin_pct": -61.1693,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "77": {
+        "dem_votes": 22098,
+        "rep_votes": 777,
+        "other_votes": 169,
+        "total_votes": 23044,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -21321,
+        "margin_pct": -92.523,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "78": {
+        "dem_votes": 18544,
+        "rep_votes": 1236,
+        "other_votes": 216,
+        "total_votes": 19996,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -17308,
+        "margin_pct": -86.5573,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "79": {
+        "dem_votes": 22843,
+        "rep_votes": 712,
+        "other_votes": 147,
+        "total_votes": 23702,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -22131,
+        "margin_pct": -93.3719,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "80": {
+        "dem_votes": 22151,
+        "rep_votes": 3302,
+        "other_votes": 387,
+        "total_votes": 25840,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -18849,
+        "margin_pct": -72.945,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "81": {
+        "dem_votes": 27850,
+        "rep_votes": 4805,
+        "other_votes": 812,
+        "total_votes": 33467,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -23045,
+        "margin_pct": -68.8589,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "82": {
+        "dem_votes": 26959,
+        "rep_votes": 6927,
+        "other_votes": 520,
+        "total_votes": 34406,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -20032,
+        "margin_pct": -58.2224,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "83": {
+        "dem_votes": 29717,
+        "rep_votes": 795,
+        "other_votes": 125,
+        "total_votes": 30637,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -28922,
+        "margin_pct": -94.4022,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "84": {
+        "dem_votes": 21393,
+        "rep_votes": 844,
+        "other_votes": 236,
+        "total_votes": 22473,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -20549,
+        "margin_pct": -91.4386,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "85": {
+        "dem_votes": 22641,
+        "rep_votes": 998,
+        "other_votes": 188,
+        "total_votes": 23827,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -21643,
+        "margin_pct": -90.8339,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "86": {
+        "dem_votes": 19680,
+        "rep_votes": 783,
+        "other_votes": 115,
+        "total_votes": 20578,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -18897,
+        "margin_pct": -91.8311,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "87": {
+        "dem_votes": 23239,
+        "rep_votes": 1345,
+        "other_votes": 265,
+        "total_votes": 24849,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -21894,
+        "margin_pct": -88.1082,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "88": {
+        "dem_votes": 35268,
+        "rep_votes": 16712,
+        "other_votes": 1015,
+        "total_votes": 52995,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -18556,
+        "margin_pct": -35.0146,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "89": {
+        "dem_votes": 28020,
+        "rep_votes": 4082,
+        "other_votes": 418,
+        "total_votes": 32520,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -23938,
+        "margin_pct": -73.6101,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "90": {
+        "dem_votes": 22380,
+        "rep_votes": 12153,
+        "other_votes": 665,
+        "total_votes": 35198,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -10227,
+        "margin_pct": -29.0556,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "91": {
+        "dem_votes": 28010,
+        "rep_votes": 11544,
+        "other_votes": 756,
+        "total_votes": 40310,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -16466,
+        "margin_pct": -40.8484,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "92": {
+        "dem_votes": 36904,
+        "rep_votes": 15093,
+        "other_votes": 1137,
+        "total_votes": 53134,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -21811,
+        "margin_pct": -41.049,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "93": {
+        "dem_votes": 34976,
+        "rep_votes": 17173,
+        "other_votes": 962,
+        "total_votes": 53111,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -17803,
+        "margin_pct": -33.5204,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "94": {
+        "dem_votes": 24120,
+        "rep_votes": 27710,
+        "other_votes": 1115,
+        "total_votes": 52945,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 3590,
+        "margin_pct": 6.7806,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "95": {
+        "dem_votes": 30069,
+        "rep_votes": 14842,
+        "other_votes": 1048,
+        "total_votes": 45959,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -15227,
+        "margin_pct": -33.1317,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "96": {
+        "dem_votes": 28781,
+        "rep_votes": 16847,
+        "other_votes": 2063,
+        "total_votes": 47691,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -11934,
+        "margin_pct": -25.0236,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "97": {
+        "dem_votes": 18998,
+        "rep_votes": 11303,
+        "other_votes": 1334,
+        "total_votes": 31635,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -7695,
+        "margin_pct": -24.3243,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "98": {
+        "dem_votes": 19181,
+        "rep_votes": 22760,
+        "other_votes": 2622,
+        "total_votes": 44563,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 3579,
+        "margin_pct": 8.0313,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "99": {
+        "dem_votes": 19513,
+        "rep_votes": 14780,
+        "other_votes": 1259,
+        "total_votes": 35552,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -4733,
+        "margin_pct": -13.3129,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "100": {
+        "dem_votes": 19491,
+        "rep_votes": 15330,
+        "other_votes": 1853,
+        "total_votes": 36674,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -4161,
+        "margin_pct": -11.3459,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "101": {
+        "dem_votes": 20710,
+        "rep_votes": 24534,
+        "other_votes": 2549,
+        "total_votes": 47793,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 3824,
+        "margin_pct": 8.0012,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "102": {
+        "dem_votes": 22354,
+        "rep_votes": 30502,
+        "other_votes": 1832,
+        "total_votes": 54688,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 8148,
+        "margin_pct": 14.8991,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "103": {
+        "dem_votes": 39256,
+        "rep_votes": 20079,
+        "other_votes": 2318,
+        "total_votes": 61653,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -19177,
+        "margin_pct": -31.1047,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "104": {
+        "dem_votes": 24292,
+        "rep_votes": 14805,
+        "other_votes": 1356,
+        "total_votes": 40453,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -9487,
+        "margin_pct": -23.4519,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "105": {
+        "dem_votes": 22656,
+        "rep_votes": 27281,
+        "other_votes": 1288,
+        "total_votes": 51225,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 4625,
+        "margin_pct": 9.0288,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "106": {
+        "dem_votes": 29787,
+        "rep_votes": 23625,
+        "other_votes": 1560,
+        "total_votes": 54972,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -6162,
+        "margin_pct": -11.2093,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "107": {
+        "dem_votes": 29416,
+        "rep_votes": 28180,
+        "other_votes": 1931,
+        "total_votes": 59527,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -1236,
+        "margin_pct": -2.0764,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "108": {
+        "dem_votes": 22018,
+        "rep_votes": 14857,
+        "other_votes": 1530,
+        "total_votes": 38405,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -7161,
+        "margin_pct": -18.646,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "109": {
+        "dem_votes": 29401,
+        "rep_votes": 9704,
+        "other_votes": 1555,
+        "total_votes": 40660,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -19697,
+        "margin_pct": -48.4432,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "110": {
+        "dem_votes": 29766,
+        "rep_votes": 21716,
+        "other_votes": 1574,
+        "total_votes": 53056,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -8050,
+        "margin_pct": -15.1726,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "111": {
+        "dem_votes": 18627,
+        "rep_votes": 17411,
+        "other_votes": 1213,
+        "total_votes": 37251,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -1216,
+        "margin_pct": -3.2643,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "112": {
+        "dem_votes": 24870,
+        "rep_votes": 28217,
+        "other_votes": 1645,
+        "total_votes": 54732,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 3347,
+        "margin_pct": 6.1153,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "113": {
+        "dem_votes": 25070,
+        "rep_votes": 23895,
+        "other_votes": 1642,
+        "total_votes": 50607,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -1175,
+        "margin_pct": -2.3218,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "114": {
+        "dem_votes": 18792,
+        "rep_votes": 27606,
+        "other_votes": 1489,
+        "total_votes": 47887,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 8814,
+        "margin_pct": 18.4058,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "115": {
+        "dem_votes": 23044,
+        "rep_votes": 19671,
+        "other_votes": 1314,
+        "total_votes": 44029,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -3373,
+        "margin_pct": -7.6609,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "116": {
+        "dem_votes": 17877,
+        "rep_votes": 20624,
+        "other_votes": 1079,
+        "total_votes": 39580,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 2747,
+        "margin_pct": 6.9404,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "117": {
+        "dem_votes": 12187,
+        "rep_votes": 21941,
+        "other_votes": 1045,
+        "total_votes": 35173,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 9754,
+        "margin_pct": 27.7315,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "118": {
+        "dem_votes": 15359,
+        "rep_votes": 29364,
+        "other_votes": 1498,
+        "total_votes": 46221,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 14005,
+        "margin_pct": 30.3001,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "119": {
+        "dem_votes": 17263,
+        "rep_votes": 17551,
+        "other_votes": 1064,
+        "total_votes": 35878,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 288,
+        "margin_pct": 0.8027,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fee8c8"
+        }
+      },
+      "120": {
+        "dem_votes": 16087,
+        "rep_votes": 25365,
+        "other_votes": 1340,
+        "total_votes": 42792,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 9278,
+        "margin_pct": 21.6816,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "121": {
+        "dem_votes": 20058,
+        "rep_votes": 29161,
+        "other_votes": 1651,
+        "total_votes": 50870,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 9103,
+        "margin_pct": 17.8946,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "122": {
+        "dem_votes": 21909,
+        "rep_votes": 27766,
+        "other_votes": 1514,
+        "total_votes": 51189,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 5857,
+        "margin_pct": 11.4419,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "123": {
+        "dem_votes": 25192,
+        "rep_votes": 18222,
+        "other_votes": 1453,
+        "total_votes": 44867,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -6970,
+        "margin_pct": -15.5348,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "124": {
+        "dem_votes": 18782,
+        "rep_votes": 26917,
+        "other_votes": 1616,
+        "total_votes": 47315,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 8135,
+        "margin_pct": 17.1933,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "125": {
+        "dem_votes": 31581,
+        "rep_votes": 12730,
+        "other_votes": 1677,
+        "total_votes": 45988,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -18851,
+        "margin_pct": -40.9911,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "126": {
+        "dem_votes": 26356,
+        "rep_votes": 28371,
+        "other_votes": 1478,
+        "total_votes": 56205,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 2015,
+        "margin_pct": 3.5851,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "127": {
+        "dem_votes": 28312,
+        "rep_votes": 25224,
+        "other_votes": 1516,
+        "total_votes": 55052,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -3088,
+        "margin_pct": -5.6092,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "128": {
+        "dem_votes": 27894,
+        "rep_votes": 14766,
+        "other_votes": 1227,
+        "total_votes": 43887,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -13128,
+        "margin_pct": -29.9132,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "129": {
+        "dem_votes": 22930,
+        "rep_votes": 11770,
+        "other_votes": 1148,
+        "total_votes": 35848,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -11160,
+        "margin_pct": -31.1314,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "130": {
+        "dem_votes": 20371,
+        "rep_votes": 29044,
+        "other_votes": 1502,
+        "total_votes": 50917,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 8673,
+        "margin_pct": 17.0336,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "131": {
+        "dem_votes": 20906,
+        "rep_votes": 25350,
+        "other_votes": 1525,
+        "total_votes": 47781,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 4444,
+        "margin_pct": 9.3008,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "132": {
+        "dem_votes": 17858,
+        "rep_votes": 29564,
+        "other_votes": 1815,
+        "total_votes": 49237,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 11706,
+        "margin_pct": 23.7748,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "133": {
+        "dem_votes": 20158,
+        "rep_votes": 30344,
+        "other_votes": 1693,
+        "total_votes": 52195,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 10186,
+        "margin_pct": 19.5153,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "134": {
+        "dem_votes": 21311,
+        "rep_votes": 28316,
+        "other_votes": 1329,
+        "total_votes": 50956,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 7005,
+        "margin_pct": 13.7472,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "135": {
+        "dem_votes": 33432,
+        "rep_votes": 28272,
+        "other_votes": 1473,
+        "total_votes": 63177,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -5160,
+        "margin_pct": -8.1675,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "136": {
+        "dem_votes": 33837,
+        "rep_votes": 16165,
+        "other_votes": 1514,
+        "total_votes": 51516,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -17672,
+        "margin_pct": -34.3039,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "137": {
+        "dem_votes": 22682,
+        "rep_votes": 6967,
+        "other_votes": 689,
+        "total_votes": 30338,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -15715,
+        "margin_pct": -51.7997,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "138": {
+        "dem_votes": 28191,
+        "rep_votes": 16611,
+        "other_votes": 1570,
+        "total_votes": 46372,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -11580,
+        "margin_pct": -24.972,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "139": {
+        "dem_votes": 14251,
+        "rep_votes": 30350,
+        "other_votes": 1575,
+        "total_votes": 46176,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 16099,
+        "margin_pct": 34.8644,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "140": {
+        "dem_votes": 24310,
+        "rep_votes": 20609,
+        "other_votes": 1334,
+        "total_votes": 46253,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -3701,
+        "margin_pct": -8.0016,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "141": {
+        "dem_votes": 29280,
+        "rep_votes": 3953,
+        "other_votes": 515,
+        "total_votes": 33748,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -25327,
+        "margin_pct": -75.0474,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "142": {
+        "dem_votes": 21091,
+        "rep_votes": 21999,
+        "other_votes": 1289,
+        "total_votes": 44379,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 908,
+        "margin_pct": 2.046,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "143": {
+        "dem_votes": 19898,
+        "rep_votes": 20438,
+        "other_votes": 1262,
+        "total_votes": 41598,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 540,
+        "margin_pct": 1.2981,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "144": {
+        "dem_votes": 18448,
+        "rep_votes": 32922,
+        "other_votes": 1326,
+        "total_votes": 52696,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 14474,
+        "margin_pct": 27.467,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "145": {
+        "dem_votes": 19147,
+        "rep_votes": 25035,
+        "other_votes": 1080,
+        "total_votes": 45262,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 5888,
+        "margin_pct": 13.0087,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "146": {
+        "dem_votes": 25374,
+        "rep_votes": 22195,
+        "other_votes": 1051,
+        "total_votes": 48620,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -3179,
+        "margin_pct": -6.5385,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "147": {
+        "dem_votes": 18041,
+        "rep_votes": 36812,
+        "other_votes": 1380,
+        "total_votes": 56233,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 18771,
+        "margin_pct": 33.3808,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "148": {
+        "dem_votes": 11883,
+        "rep_votes": 27243,
+        "other_votes": 1099,
+        "total_votes": 40225,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 15360,
+        "margin_pct": 38.1852,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "149": {
+        "dem_votes": 23174,
+        "rep_votes": 16293,
+        "other_votes": 1232,
+        "total_votes": 40699,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": -6881,
+        "margin_pct": -16.907,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "150": {
+        "dem_votes": 15852,
+        "rep_votes": 25889,
+        "other_votes": 1099,
+        "total_votes": 42840,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Keith Wofford",
+        "margin": 10037,
+        "margin_pct": 23.429,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  }
+}

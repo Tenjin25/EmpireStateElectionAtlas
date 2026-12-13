@@ -1,0 +1,2127 @@
+{
+  "year": 2008,
+  "scope": "state_house",
+  "contest_type": "president",
+  "meta": {
+    "source": "Dave's Redistricting New York 2020 VTD election data v08",
+    "source_url": "https://github.com/dra2020/vtd_data/blob/master/2020_VTD/NY/Election_Data_NY.v08.zip",
+    "input_archive": "data/dra_election_data_ny_v08.zip",
+    "method": "direct VTD20 vote aggregation; district votes split by VTD area weights using largest remainders",
+    "source_vtds": 14191,
+    "source_counties": 62,
+    "dem_total": 4804945,
+    "rep_total": 2752771,
+    "other_total": 97015,
+    "total_votes": 7654731,
+    "major_party_contested": true,
+    "coverage_basis": "all votes in DRA source file; not certified statewide totals",
+    "spatial_status": "2008/2012 results assigned by DRA to 2020 Census VTDs",
+    "source_license": "CC BY-SA 4.0; DRA archive prohibits sale",
+    "district_lines_year": 2024,
+    "crosswalk": "data/crosswalks/precinct_to_2024_state_house.csv"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 31590,
+        "rep_votes": 23856,
+        "other_votes": 812,
+        "total_votes": 56258,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -7734,
+        "margin_pct": -13.7474,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "2": {
+        "dem_votes": 31194,
+        "rep_votes": 34084,
+        "other_votes": 780,
+        "total_votes": 66058,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 2890,
+        "margin_pct": 4.3749,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "3": {
+        "dem_votes": 27628,
+        "rep_votes": 22160,
+        "other_votes": 639,
+        "total_votes": 50427,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -5468,
+        "margin_pct": -10.8434,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "4": {
+        "dem_votes": 32588,
+        "rep_votes": 24146,
+        "other_votes": 652,
+        "total_votes": 57386,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -8442,
+        "margin_pct": -14.7109,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "5": {
+        "dem_votes": 28254,
+        "rep_votes": 29999,
+        "other_votes": 636,
+        "total_votes": 58889,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 1745,
+        "margin_pct": 2.9632,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "6": {
+        "dem_votes": 25233,
+        "rep_votes": 9097,
+        "other_votes": 348,
+        "total_votes": 34678,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -16136,
+        "margin_pct": -46.5309,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "7": {
+        "dem_votes": 29784,
+        "rep_votes": 31497,
+        "other_votes": 711,
+        "total_votes": 61992,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 1713,
+        "margin_pct": 2.7633,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "8": {
+        "dem_votes": 30593,
+        "rep_votes": 38771,
+        "other_votes": 707,
+        "total_votes": 70071,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 8178,
+        "margin_pct": 11.671,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "9": {
+        "dem_votes": 27588,
+        "rep_votes": 35134,
+        "other_votes": 675,
+        "total_votes": 63397,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 7546,
+        "margin_pct": 11.9028,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "10": {
+        "dem_votes": 32762,
+        "rep_votes": 25659,
+        "other_votes": 522,
+        "total_votes": 58943,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -7103,
+        "margin_pct": -12.0506,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "11": {
+        "dem_votes": 31115,
+        "rep_votes": 17930,
+        "other_votes": 512,
+        "total_votes": 49557,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -13185,
+        "margin_pct": -26.6057,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "12": {
+        "dem_votes": 31449,
+        "rep_votes": 31028,
+        "other_votes": 687,
+        "total_votes": 63164,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -421,
+        "margin_pct": -0.6665,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#e1f5fe"
+        }
+      },
+      "13": {
+        "dem_votes": 32455,
+        "rep_votes": 22170,
+        "other_votes": 532,
+        "total_votes": 55157,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -10285,
+        "margin_pct": -18.6468,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "14": {
+        "dem_votes": 33825,
+        "rep_votes": 37742,
+        "other_votes": 681,
+        "total_votes": 72248,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 3917,
+        "margin_pct": 5.4216,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "15": {
+        "dem_votes": 32427,
+        "rep_votes": 32241,
+        "other_votes": 617,
+        "total_votes": 65285,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -186,
+        "margin_pct": -0.2849,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "16": {
+        "dem_votes": 35368,
+        "rep_votes": 27477,
+        "other_votes": 563,
+        "total_votes": 63408,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -7891,
+        "margin_pct": -12.4448,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "17": {
+        "dem_votes": 29347,
+        "rep_votes": 34613,
+        "other_votes": 623,
+        "total_votes": 64583,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 5266,
+        "margin_pct": 8.1538,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "18": {
+        "dem_votes": 40200,
+        "rep_votes": 3630,
+        "other_votes": 224,
+        "total_votes": 44054,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -36570,
+        "margin_pct": -83.0118,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "19": {
+        "dem_votes": 26715,
+        "rep_votes": 35126,
+        "other_votes": 582,
+        "total_votes": 62423,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 8411,
+        "margin_pct": 13.4742,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "20": {
+        "dem_votes": 30212,
+        "rep_votes": 29727,
+        "other_votes": 512,
+        "total_votes": 60451,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -485,
+        "margin_pct": -0.8023,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#e1f5fe"
+        }
+      },
+      "21": {
+        "dem_votes": 36091,
+        "rep_votes": 29738,
+        "other_votes": 624,
+        "total_votes": 66453,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -6353,
+        "margin_pct": -9.5601,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "22": {
+        "dem_votes": 32390,
+        "rep_votes": 19977,
+        "other_votes": 489,
+        "total_votes": 52856,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -12413,
+        "margin_pct": -23.4846,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "23": {
+        "dem_votes": 22975,
+        "rep_votes": 18669,
+        "other_votes": 348,
+        "total_votes": 41992,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -4306,
+        "margin_pct": -10.2543,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "24": {
+        "dem_votes": 27024,
+        "rep_votes": 8382,
+        "other_votes": 275,
+        "total_votes": 35681,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -18642,
+        "margin_pct": -52.2463,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "25": {
+        "dem_votes": 22165,
+        "rep_votes": 11845,
+        "other_votes": 287,
+        "total_votes": 34297,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -10320,
+        "margin_pct": -30.0901,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "26": {
+        "dem_votes": 28773,
+        "rep_votes": 17898,
+        "other_votes": 460,
+        "total_votes": 47131,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -10875,
+        "margin_pct": -23.074,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "27": {
+        "dem_votes": 22421,
+        "rep_votes": 14038,
+        "other_votes": 321,
+        "total_votes": 36780,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -8383,
+        "margin_pct": -22.7923,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "28": {
+        "dem_votes": 26907,
+        "rep_votes": 16662,
+        "other_votes": 493,
+        "total_votes": 44062,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -10245,
+        "margin_pct": -23.2513,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "29": {
+        "dem_votes": 41657,
+        "rep_votes": 2101,
+        "other_votes": 193,
+        "total_votes": 43951,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -39556,
+        "margin_pct": -90.0002,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "30": {
+        "dem_votes": 16753,
+        "rep_votes": 7508,
+        "other_votes": 222,
+        "total_votes": 24483,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -9245,
+        "margin_pct": -37.7609,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "31": {
+        "dem_votes": 31700,
+        "rep_votes": 2455,
+        "other_votes": 151,
+        "total_votes": 34306,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -29245,
+        "margin_pct": -85.2475,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "32": {
+        "dem_votes": 38047,
+        "rep_votes": 929,
+        "other_votes": 139,
+        "total_votes": 39115,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -37118,
+        "margin_pct": -94.8945,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "33": {
+        "dem_votes": 43417,
+        "rep_votes": 5244,
+        "other_votes": 247,
+        "total_votes": 48908,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -38173,
+        "margin_pct": -78.0506,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "34": {
+        "dem_votes": 26982,
+        "rep_votes": 7550,
+        "other_votes": 317,
+        "total_votes": 34849,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -19432,
+        "margin_pct": -55.7606,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "35": {
+        "dem_votes": 21462,
+        "rep_votes": 4442,
+        "other_votes": 158,
+        "total_votes": 26062,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -17020,
+        "margin_pct": -65.3058,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "36": {
+        "dem_votes": 31333,
+        "rep_votes": 6047,
+        "other_votes": 405,
+        "total_votes": 37785,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -25286,
+        "margin_pct": -66.9207,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "37": {
+        "dem_votes": 23281,
+        "rep_votes": 8660,
+        "other_votes": 356,
+        "total_votes": 32297,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -14621,
+        "margin_pct": -45.2705,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "38": {
+        "dem_votes": 20643,
+        "rep_votes": 7545,
+        "other_votes": 216,
+        "total_votes": 28404,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -13098,
+        "margin_pct": -46.1132,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "39": {
+        "dem_votes": 18769,
+        "rep_votes": 6531,
+        "other_votes": 187,
+        "total_votes": 25487,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -12238,
+        "margin_pct": -48.0166,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "40": {
+        "dem_votes": 16309,
+        "rep_votes": 8710,
+        "other_votes": 206,
+        "total_votes": 25225,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -7599,
+        "margin_pct": -30.1249,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "41": {
+        "dem_votes": 24713,
+        "rep_votes": 15763,
+        "other_votes": 291,
+        "total_votes": 40767,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -8950,
+        "margin_pct": -21.954,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "42": {
+        "dem_votes": 35736,
+        "rep_votes": 4869,
+        "other_votes": 182,
+        "total_votes": 40787,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -30867,
+        "margin_pct": -75.6785,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "43": {
+        "dem_votes": 42245,
+        "rep_votes": 3391,
+        "other_votes": 130,
+        "total_votes": 45766,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -38854,
+        "margin_pct": -84.8971,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "44": {
+        "dem_votes": 41888,
+        "rep_votes": 8276,
+        "other_votes": 481,
+        "total_votes": 50645,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -33612,
+        "margin_pct": -66.3679,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "45": {
+        "dem_votes": 10973,
+        "rep_votes": 17518,
+        "other_votes": 238,
+        "total_votes": 28729,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 6545,
+        "margin_pct": 22.7819,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "46": {
+        "dem_votes": 23521,
+        "rep_votes": 17850,
+        "other_votes": 395,
+        "total_votes": 41766,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -5671,
+        "margin_pct": -13.578,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "47": {
+        "dem_votes": 12297,
+        "rep_votes": 12092,
+        "other_votes": 241,
+        "total_votes": 24630,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -205,
+        "margin_pct": -0.8323,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#e1f5fe"
+        }
+      },
+      "48": {
+        "dem_votes": 6626,
+        "rep_votes": 21339,
+        "other_votes": 161,
+        "total_votes": 28126,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 14713,
+        "margin_pct": 52.311,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "49": {
+        "dem_votes": 11419,
+        "rep_votes": 9506,
+        "other_votes": 216,
+        "total_votes": 21141,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -1913,
+        "margin_pct": -9.0488,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "50": {
+        "dem_votes": 23024,
+        "rep_votes": 8180,
+        "other_votes": 385,
+        "total_votes": 31589,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -14844,
+        "margin_pct": -46.991,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "51": {
+        "dem_votes": 23343,
+        "rep_votes": 4408,
+        "other_votes": 244,
+        "total_votes": 27995,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -18935,
+        "margin_pct": -67.6371,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "52": {
+        "dem_votes": 52576,
+        "rep_votes": 4728,
+        "other_votes": 560,
+        "total_votes": 57864,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -47848,
+        "margin_pct": -82.6904,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "53": {
+        "dem_votes": 31212,
+        "rep_votes": 2548,
+        "other_votes": 280,
+        "total_votes": 34040,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -28664,
+        "margin_pct": -84.2068,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "54": {
+        "dem_votes": 25823,
+        "rep_votes": 1612,
+        "other_votes": 101,
+        "total_votes": 27536,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -24211,
+        "margin_pct": -87.9249,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "55": {
+        "dem_votes": 36043,
+        "rep_votes": 538,
+        "other_votes": 80,
+        "total_votes": 36661,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -35505,
+        "margin_pct": -96.8468,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "56": {
+        "dem_votes": 42817,
+        "rep_votes": 598,
+        "other_votes": 140,
+        "total_votes": 43555,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -42219,
+        "margin_pct": -96.9326,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "57": {
+        "dem_votes": 44542,
+        "rep_votes": 1123,
+        "other_votes": 269,
+        "total_votes": 45934,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -43419,
+        "margin_pct": -94.5248,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "58": {
+        "dem_votes": 41245,
+        "rep_votes": 1038,
+        "other_votes": 95,
+        "total_votes": 42378,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -40207,
+        "margin_pct": -94.8771,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "59": {
+        "dem_votes": 31184,
+        "rep_votes": 10942,
+        "other_votes": 230,
+        "total_votes": 42356,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -20242,
+        "margin_pct": -47.7902,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "60": {
+        "dem_votes": 36898,
+        "rep_votes": 1794,
+        "other_votes": 81,
+        "total_votes": 38773,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -35104,
+        "margin_pct": -90.5372,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "61": {
+        "dem_votes": 28996,
+        "rep_votes": 10754,
+        "other_votes": 382,
+        "total_votes": 40132,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -18242,
+        "margin_pct": -45.455,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "62": {
+        "dem_votes": 16920,
+        "rep_votes": 32801,
+        "other_votes": 419,
+        "total_votes": 50140,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 15881,
+        "margin_pct": 31.6733,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "63": {
+        "dem_votes": 23972,
+        "rep_votes": 21263,
+        "other_votes": 379,
+        "total_votes": 45614,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -2709,
+        "margin_pct": -5.939,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "64": {
+        "dem_votes": 20147,
+        "rep_votes": 26538,
+        "other_votes": 463,
+        "total_votes": 47148,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 6391,
+        "margin_pct": 13.5552,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "65": {
+        "dem_votes": 33616,
+        "rep_votes": 7593,
+        "other_votes": 379,
+        "total_votes": 41588,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -26023,
+        "margin_pct": -62.5733,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "66": {
+        "dem_votes": 57791,
+        "rep_votes": 6915,
+        "other_votes": 742,
+        "total_votes": 65448,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -50876,
+        "margin_pct": -77.735,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "67": {
+        "dem_votes": 48161,
+        "rep_votes": 8845,
+        "other_votes": 489,
+        "total_votes": 57495,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -39316,
+        "margin_pct": -68.3816,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "68": {
+        "dem_votes": 43899,
+        "rep_votes": 3884,
+        "other_votes": 254,
+        "total_votes": 48037,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -40015,
+        "margin_pct": -83.3004,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "69": {
+        "dem_votes": 61388,
+        "rep_votes": 6139,
+        "other_votes": 602,
+        "total_votes": 68129,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -55249,
+        "margin_pct": -81.0947,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "70": {
+        "dem_votes": 49984,
+        "rep_votes": 1178,
+        "other_votes": 238,
+        "total_votes": 51400,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -48806,
+        "margin_pct": -94.9533,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "71": {
+        "dem_votes": 46650,
+        "rep_votes": 3164,
+        "other_votes": 345,
+        "total_votes": 50159,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -43486,
+        "margin_pct": -86.6963,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "72": {
+        "dem_votes": 39525,
+        "rep_votes": 3397,
+        "other_votes": 325,
+        "total_votes": 43247,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -36128,
+        "margin_pct": -83.5387,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "73": {
+        "dem_votes": 46641,
+        "rep_votes": 16310,
+        "other_votes": 485,
+        "total_votes": 63436,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -30331,
+        "margin_pct": -47.8135,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "74": {
+        "dem_votes": 49982,
+        "rep_votes": 9620,
+        "other_votes": 652,
+        "total_votes": 60254,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -40362,
+        "margin_pct": -66.9864,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "75": {
+        "dem_votes": 43167,
+        "rep_votes": 7117,
+        "other_votes": 575,
+        "total_votes": 50859,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -36050,
+        "margin_pct": -70.8822,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "76": {
+        "dem_votes": 46242,
+        "rep_votes": 14252,
+        "other_votes": 476,
+        "total_votes": 60970,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -31990,
+        "margin_pct": -52.4684,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "77": {
+        "dem_votes": 30451,
+        "rep_votes": 1147,
+        "other_votes": 89,
+        "total_votes": 31687,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -29304,
+        "margin_pct": -92.4796,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "78": {
+        "dem_votes": 26427,
+        "rep_votes": 2621,
+        "other_votes": 115,
+        "total_votes": 29163,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -23806,
+        "margin_pct": -81.6308,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "79": {
+        "dem_votes": 30427,
+        "rep_votes": 1140,
+        "other_votes": 77,
+        "total_votes": 31644,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -29287,
+        "margin_pct": -92.5515,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "80": {
+        "dem_votes": 26913,
+        "rep_votes": 6678,
+        "other_votes": 184,
+        "total_votes": 33775,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -20235,
+        "margin_pct": -59.9112,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "81": {
+        "dem_votes": 33084,
+        "rep_votes": 9150,
+        "other_votes": 340,
+        "total_votes": 42574,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -23934,
+        "margin_pct": -56.2174,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "82": {
+        "dem_votes": 31341,
+        "rep_votes": 11705,
+        "other_votes": 282,
+        "total_votes": 43328,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -19636,
+        "margin_pct": -45.3194,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "83": {
+        "dem_votes": 37535,
+        "rep_votes": 1337,
+        "other_votes": 115,
+        "total_votes": 38987,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -36198,
+        "margin_pct": -92.8463,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "84": {
+        "dem_votes": 30614,
+        "rep_votes": 1692,
+        "other_votes": 110,
+        "total_votes": 32416,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -28922,
+        "margin_pct": -89.2214,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "85": {
+        "dem_votes": 31486,
+        "rep_votes": 1925,
+        "other_votes": 103,
+        "total_votes": 33514,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -29561,
+        "margin_pct": -88.2049,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "86": {
+        "dem_votes": 27227,
+        "rep_votes": 1427,
+        "other_votes": 70,
+        "total_votes": 28724,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -25800,
+        "margin_pct": -89.8204,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "87": {
+        "dem_votes": 32758,
+        "rep_votes": 2862,
+        "other_votes": 164,
+        "total_votes": 35784,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -29896,
+        "margin_pct": -83.5457,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "88": {
+        "dem_votes": 40894,
+        "rep_votes": 24818,
+        "other_votes": 626,
+        "total_votes": 66338,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -16076,
+        "margin_pct": -24.2335,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "89": {
+        "dem_votes": 37621,
+        "rep_votes": 7530,
+        "other_votes": 296,
+        "total_votes": 45447,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -30091,
+        "margin_pct": -66.2112,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "90": {
+        "dem_votes": 27554,
+        "rep_votes": 20264,
+        "other_votes": 439,
+        "total_votes": 48257,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -7290,
+        "margin_pct": -15.1066,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "91": {
+        "dem_votes": 32015,
+        "rep_votes": 17921,
+        "other_votes": 464,
+        "total_votes": 50400,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -14094,
+        "margin_pct": -27.9643,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "92": {
+        "dem_votes": 41134,
+        "rep_votes": 21889,
+        "other_votes": 639,
+        "total_votes": 63662,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -19245,
+        "margin_pct": -30.23,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "93": {
+        "dem_votes": 39811,
+        "rep_votes": 24929,
+        "other_votes": 728,
+        "total_votes": 65468,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -14882,
+        "margin_pct": -22.7317,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "94": {
+        "dem_votes": 30135,
+        "rep_votes": 35247,
+        "other_votes": 715,
+        "total_votes": 66097,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 5112,
+        "margin_pct": 7.7341,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "95": {
+        "dem_votes": 34261,
+        "rep_votes": 20374,
+        "other_votes": 620,
+        "total_votes": 55255,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -13887,
+        "margin_pct": -25.1326,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "96": {
+        "dem_votes": 35333,
+        "rep_votes": 25656,
+        "other_votes": 537,
+        "total_votes": 61526,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -9677,
+        "margin_pct": -15.7283,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "97": {
+        "dem_votes": 21794,
+        "rep_votes": 20055,
+        "other_votes": 335,
+        "total_votes": 42184,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -1739,
+        "margin_pct": -4.1224,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "98": {
+        "dem_votes": 27285,
+        "rep_votes": 31122,
+        "other_votes": 685,
+        "total_votes": 59092,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 3837,
+        "margin_pct": 6.4933,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "99": {
+        "dem_votes": 19751,
+        "rep_votes": 22596,
+        "other_votes": 503,
+        "total_votes": 42850,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 2845,
+        "margin_pct": 6.6394,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "100": {
+        "dem_votes": 27364,
+        "rep_votes": 18754,
+        "other_votes": 862,
+        "total_votes": 46980,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -8610,
+        "margin_pct": -18.3269,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "101": {
+        "dem_votes": 30757,
+        "rep_votes": 30548,
+        "other_votes": 1097,
+        "total_votes": 62402,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -209,
+        "margin_pct": -0.3349,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "102": {
+        "dem_votes": 30652,
+        "rep_votes": 35460,
+        "other_votes": 1864,
+        "total_votes": 67976,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 4808,
+        "margin_pct": 7.0731,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "103": {
+        "dem_votes": 45394,
+        "rep_votes": 23645,
+        "other_votes": 1297,
+        "total_votes": 70336,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -21749,
+        "margin_pct": -30.9216,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "104": {
+        "dem_votes": 32088,
+        "rep_votes": 19160,
+        "other_votes": 656,
+        "total_votes": 51904,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -12928,
+        "margin_pct": -24.9075,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "105": {
+        "dem_votes": 28325,
+        "rep_votes": 32115,
+        "other_votes": 816,
+        "total_votes": 61256,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 3790,
+        "margin_pct": 6.1871,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "106": {
+        "dem_votes": 36454,
+        "rep_votes": 28232,
+        "other_votes": 1134,
+        "total_votes": 65820,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -8222,
+        "margin_pct": -12.4916,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "107": {
+        "dem_votes": 37054,
+        "rep_votes": 31018,
+        "other_votes": 1422,
+        "total_votes": 69494,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -6036,
+        "margin_pct": -8.6856,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "108": {
+        "dem_votes": 30439,
+        "rep_votes": 20643,
+        "other_votes": 1077,
+        "total_votes": 52159,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -9796,
+        "margin_pct": -18.781,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "109": {
+        "dem_votes": 42550,
+        "rep_votes": 13480,
+        "other_votes": 1131,
+        "total_votes": 57161,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -29070,
+        "margin_pct": -50.8564,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "110": {
+        "dem_votes": 37534,
+        "rep_votes": 27582,
+        "other_votes": 1238,
+        "total_votes": 66354,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -9952,
+        "margin_pct": -14.9983,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "111": {
+        "dem_votes": 27878,
+        "rep_votes": 22808,
+        "other_votes": 1149,
+        "total_votes": 51835,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -5070,
+        "margin_pct": -9.781,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "112": {
+        "dem_votes": 32294,
+        "rep_votes": 32948,
+        "other_votes": 1315,
+        "total_votes": 66557,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 654,
+        "margin_pct": 0.9826,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fee8c8"
+        }
+      },
+      "113": {
+        "dem_votes": 32680,
+        "rep_votes": 26856,
+        "other_votes": 1139,
+        "total_votes": 60675,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -5824,
+        "margin_pct": -9.5987,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "114": {
+        "dem_votes": 30657,
+        "rep_votes": 31431,
+        "other_votes": 1390,
+        "total_votes": 63478,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 774,
+        "margin_pct": 1.2193,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "115": {
+        "dem_votes": 35016,
+        "rep_votes": 21883,
+        "other_votes": 1196,
+        "total_votes": 58095,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -13133,
+        "margin_pct": -22.6061,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "116": {
+        "dem_votes": 28198,
+        "rep_votes": 24354,
+        "other_votes": 1133,
+        "total_votes": 53685,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -3844,
+        "margin_pct": -7.1603,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "117": {
+        "dem_votes": 21391,
+        "rep_votes": 23527,
+        "other_votes": 1201,
+        "total_votes": 46119,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 2136,
+        "margin_pct": 4.6315,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "118": {
+        "dem_votes": 26137,
+        "rep_votes": 33093,
+        "other_votes": 1541,
+        "total_votes": 60771,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 6956,
+        "margin_pct": 11.4462,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "119": {
+        "dem_votes": 23521,
+        "rep_votes": 23110,
+        "other_votes": 879,
+        "total_votes": 47510,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -411,
+        "margin_pct": -0.8651,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#e1f5fe"
+        }
+      },
+      "120": {
+        "dem_votes": 27938,
+        "rep_votes": 27316,
+        "other_votes": 1396,
+        "total_votes": 56650,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -622,
+        "margin_pct": -1.098,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "121": {
+        "dem_votes": 29224,
+        "rep_votes": 29634,
+        "other_votes": 1500,
+        "total_votes": 60358,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 410,
+        "margin_pct": 0.6793,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fee8c8"
+        }
+      },
+      "122": {
+        "dem_votes": 29577,
+        "rep_votes": 31103,
+        "other_votes": 1408,
+        "total_votes": 62088,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 1526,
+        "margin_pct": 2.4578,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "123": {
+        "dem_votes": 32263,
+        "rep_votes": 23600,
+        "other_votes": 1058,
+        "total_votes": 56921,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -8663,
+        "margin_pct": -15.2193,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "124": {
+        "dem_votes": 29676,
+        "rep_votes": 32188,
+        "other_votes": 1167,
+        "total_votes": 63031,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 2512,
+        "margin_pct": 3.9853,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "125": {
+        "dem_votes": 37696,
+        "rep_votes": 17341,
+        "other_votes": 1128,
+        "total_votes": 56165,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -20355,
+        "margin_pct": -36.2414,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "126": {
+        "dem_votes": 35241,
+        "rep_votes": 31005,
+        "other_votes": 1452,
+        "total_votes": 67698,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -4236,
+        "margin_pct": -6.2572,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "127": {
+        "dem_votes": 35855,
+        "rep_votes": 28979,
+        "other_votes": 1207,
+        "total_votes": 66041,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -6876,
+        "margin_pct": -10.4117,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "128": {
+        "dem_votes": 39399,
+        "rep_votes": 19074,
+        "other_votes": 1038,
+        "total_votes": 59511,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -20325,
+        "margin_pct": -34.1533,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "129": {
+        "dem_votes": 32092,
+        "rep_votes": 16186,
+        "other_votes": 1011,
+        "total_votes": 49289,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -15906,
+        "margin_pct": -32.2709,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "130": {
+        "dem_votes": 29801,
+        "rep_votes": 33934,
+        "other_votes": 1085,
+        "total_votes": 64820,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 4133,
+        "margin_pct": 6.3761,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "131": {
+        "dem_votes": 32002,
+        "rep_votes": 30298,
+        "other_votes": 1465,
+        "total_votes": 63765,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -1704,
+        "margin_pct": -2.6723,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "132": {
+        "dem_votes": 26674,
+        "rep_votes": 33162,
+        "other_votes": 1316,
+        "total_votes": 61152,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 6488,
+        "margin_pct": 10.6096,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "133": {
+        "dem_votes": 28506,
+        "rep_votes": 35016,
+        "other_votes": 1251,
+        "total_votes": 64773,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 6510,
+        "margin_pct": 10.0505,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "134": {
+        "dem_votes": 31155,
+        "rep_votes": 34742,
+        "other_votes": 902,
+        "total_votes": 66799,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 3587,
+        "margin_pct": 5.3698,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "135": {
+        "dem_votes": 38328,
+        "rep_votes": 34654,
+        "other_votes": 1017,
+        "total_votes": 73999,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -3674,
+        "margin_pct": -4.9649,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "136": {
+        "dem_votes": 42546,
+        "rep_votes": 22674,
+        "other_votes": 977,
+        "total_votes": 66197,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -19872,
+        "margin_pct": -30.0195,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "137": {
+        "dem_votes": 37906,
+        "rep_votes": 9680,
+        "other_votes": 524,
+        "total_votes": 48110,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -28226,
+        "margin_pct": -58.6697,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "138": {
+        "dem_votes": 37839,
+        "rep_votes": 21357,
+        "other_votes": 1033,
+        "total_votes": 60229,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -16482,
+        "margin_pct": -27.3656,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "139": {
+        "dem_votes": 24401,
+        "rep_votes": 33743,
+        "other_votes": 1142,
+        "total_votes": 59286,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 9342,
+        "margin_pct": 15.7575,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "140": {
+        "dem_votes": 36211,
+        "rep_votes": 26764,
+        "other_votes": 1233,
+        "total_votes": 64208,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -9447,
+        "margin_pct": -14.7131,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "141": {
+        "dem_votes": 49193,
+        "rep_votes": 4948,
+        "other_votes": 508,
+        "total_votes": 54649,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -44245,
+        "margin_pct": -80.9621,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "142": {
+        "dem_votes": 32822,
+        "rep_votes": 26067,
+        "other_votes": 1075,
+        "total_votes": 59964,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -6755,
+        "margin_pct": -11.2651,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "143": {
+        "dem_votes": 32349,
+        "rep_votes": 25329,
+        "other_votes": 1100,
+        "total_votes": 58778,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -7020,
+        "margin_pct": -11.9432,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "144": {
+        "dem_votes": 28054,
+        "rep_votes": 36035,
+        "other_votes": 1129,
+        "total_votes": 65218,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 7981,
+        "margin_pct": 12.2374,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "145": {
+        "dem_votes": 31343,
+        "rep_votes": 28350,
+        "other_votes": 986,
+        "total_votes": 60679,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -2993,
+        "margin_pct": -4.9325,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "146": {
+        "dem_votes": 34058,
+        "rep_votes": 27166,
+        "other_votes": 856,
+        "total_votes": 62080,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -6892,
+        "margin_pct": -11.1018,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "147": {
+        "dem_votes": 30478,
+        "rep_votes": 40605,
+        "other_votes": 1442,
+        "total_votes": 72525,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 10127,
+        "margin_pct": 13.9635,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "148": {
+        "dem_votes": 22394,
+        "rep_votes": 30954,
+        "other_votes": 1341,
+        "total_votes": 54689,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": 8560,
+        "margin_pct": 15.6521,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "149": {
+        "dem_votes": 33780,
+        "rep_votes": 18461,
+        "other_votes": 1003,
+        "total_votes": 53244,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -15319,
+        "margin_pct": -28.7713,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "150": {
+        "dem_votes": 29278,
+        "rep_votes": 28773,
+        "other_votes": 1378,
+        "total_votes": 59429,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "John McCain",
+        "margin": -505,
+        "margin_pct": -0.8498,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#e1f5fe"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,391 @@
+{
+  "year": 2022,
+  "scope": "congressional",
+  "contest_type": "us_senate",
+  "meta": {
+    "source": "Redistricting Data Hub NY 2022 general precinct returns",
+    "input_archive": "data/ny_2022_gen_prec.zip",
+    "method": "direct precinct return aggregation; precinct-to-VTD20 area split with 1% overlap rule and largest-remainder vote allocation",
+    "source_precincts": 13963,
+    "mapped_precincts": 13962,
+    "source_counties": 62,
+    "dem_total": 3320554,
+    "rep_total": 2501151,
+    "other_total": 30995,
+    "total_votes": 5852700,
+    "major_party_contested": true,
+    "vote_coverage_pct": 100,
+    "coverage_basis": "all votes in the supplied precinct file; not certified statewide totals",
+    "spatial_status": "2022 precinct returns directly reported; VTD20 assignments estimated by area",
+    "district_lines_year": 2022,
+    "district_assignment": "direct source precinct field"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 145513,
+        "rep_votes": 175591,
+        "other_votes": 1220,
+        "total_votes": 322324,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Joe Pinion",
+        "margin": 30078,
+        "margin_pct": 9.3316,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "2": {
+        "dem_votes": 105548,
+        "rep_votes": 144980,
+        "other_votes": 1024,
+        "total_votes": 251552,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Joe Pinion",
+        "margin": 39432,
+        "margin_pct": 15.6755,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "3": {
+        "dem_votes": 131738,
+        "rep_votes": 143114,
+        "other_votes": 940,
+        "total_votes": 275792,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Joe Pinion",
+        "margin": 11376,
+        "margin_pct": 4.1248,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "4": {
+        "dem_votes": 138487,
+        "rep_votes": 135158,
+        "other_votes": 804,
+        "total_votes": 274449,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Joe Pinion",
+        "margin": -3329,
+        "margin_pct": -1.213,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "5": {
+        "dem_votes": 107862,
+        "rep_votes": 33278,
+        "other_votes": 638,
+        "total_votes": 141778,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Joe Pinion",
+        "margin": -74584,
+        "margin_pct": -52.6062,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "6": {
+        "dem_votes": 80772,
+        "rep_votes": 52143,
+        "other_votes": 996,
+        "total_votes": 133911,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Joe Pinion",
+        "margin": -28629,
+        "margin_pct": -21.3791,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "7": {
+        "dem_votes": 120942,
+        "rep_votes": 27406,
+        "other_votes": 1132,
+        "total_votes": 149480,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Joe Pinion",
+        "margin": -93536,
+        "margin_pct": -62.5743,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "8": {
+        "dem_votes": 102264,
+        "rep_votes": 37413,
+        "other_votes": 761,
+        "total_votes": 140438,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Joe Pinion",
+        "margin": -64851,
+        "margin_pct": -46.1777,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "9": {
+        "dem_votes": 120735,
+        "rep_votes": 40982,
+        "other_votes": 894,
+        "total_votes": 162611,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Joe Pinion",
+        "margin": -79753,
+        "margin_pct": -49.0453,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "10": {
+        "dem_votes": 167874,
+        "rep_votes": 29026,
+        "other_votes": 1344,
+        "total_votes": 198244,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Joe Pinion",
+        "margin": -138848,
+        "margin_pct": -70.0389,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "11": {
+        "dem_votes": 74702,
+        "rep_votes": 111404,
+        "other_votes": 1053,
+        "total_votes": 187159,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Joe Pinion",
+        "margin": 36702,
+        "margin_pct": 19.6101,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "12": {
+        "dem_votes": 206207,
+        "rep_votes": 40794,
+        "other_votes": 1269,
+        "total_votes": 248270,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Joe Pinion",
+        "margin": -165413,
+        "margin_pct": -66.6263,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "13": {
+        "dem_votes": 122181,
+        "rep_votes": 15057,
+        "other_votes": 986,
+        "total_votes": 138224,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Joe Pinion",
+        "margin": -107124,
+        "margin_pct": -77.5003,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "14": {
+        "dem_votes": 87857,
+        "rep_votes": 30484,
+        "other_votes": 766,
+        "total_votes": 119107,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Joe Pinion",
+        "margin": -57373,
+        "margin_pct": -48.1693,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "15": {
+        "dem_votes": 81075,
+        "rep_votes": 16600,
+        "other_votes": 520,
+        "total_votes": 98195,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Joe Pinion",
+        "margin": -64475,
+        "margin_pct": -65.6602,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "16": {
+        "dem_votes": 144320,
+        "rep_votes": 72727,
+        "other_votes": 778,
+        "total_votes": 217825,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Joe Pinion",
+        "margin": -71593,
+        "margin_pct": -32.8672,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "17": {
+        "dem_votes": 147167,
+        "rep_votes": 134281,
+        "other_votes": 1066,
+        "total_votes": 282514,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Joe Pinion",
+        "margin": -12886,
+        "margin_pct": -4.5612,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "18": {
+        "dem_votes": 137705,
+        "rep_votes": 128533,
+        "other_votes": 1479,
+        "total_votes": 267717,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Joe Pinion",
+        "margin": -9172,
+        "margin_pct": -3.426,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "19": {
+        "dem_votes": 144020,
+        "rep_votes": 141819,
+        "other_votes": 1865,
+        "total_votes": 287704,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Joe Pinion",
+        "margin": -2201,
+        "margin_pct": -0.765,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#e1f5fe"
+        }
+      },
+      "20": {
+        "dem_votes": 163371,
+        "rep_votes": 125885,
+        "other_votes": 1658,
+        "total_votes": 290914,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Joe Pinion",
+        "margin": -37486,
+        "margin_pct": -12.8856,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "21": {
+        "dem_votes": 117428,
+        "rep_votes": 164342,
+        "other_votes": 1757,
+        "total_votes": 283527,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Joe Pinion",
+        "margin": 46914,
+        "margin_pct": 16.5466,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "22": {
+        "dem_votes": 140172,
+        "rep_votes": 128947,
+        "other_votes": 1593,
+        "total_votes": 270712,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Joe Pinion",
+        "margin": -11225,
+        "margin_pct": -4.1465,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "23": {
+        "dem_votes": 118644,
+        "rep_votes": 180558,
+        "other_votes": 1661,
+        "total_votes": 300863,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Joe Pinion",
+        "margin": 61914,
+        "margin_pct": 20.5788,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "24": {
+        "dem_votes": 108172,
+        "rep_votes": 171533,
+        "other_votes": 1609,
+        "total_votes": 281314,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Joe Pinion",
+        "margin": 63361,
+        "margin_pct": 22.5232,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "25": {
+        "dem_votes": 158260,
+        "rep_votes": 121889,
+        "other_votes": 1601,
+        "total_votes": 281750,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Joe Pinion",
+        "margin": -36371,
+        "margin_pct": -12.909,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "26": {
+        "dem_votes": 147538,
+        "rep_votes": 97207,
+        "other_votes": 1581,
+        "total_votes": 246326,
+        "dem_candidate": "Charles E. Schumer",
+        "rep_candidate": "Joe Pinion",
+        "margin": -50331,
+        "margin_pct": -20.4327,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      }
+    }
+  }
+}

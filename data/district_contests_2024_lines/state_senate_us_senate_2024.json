@@ -1,0 +1,909 @@
+{
+  "year": 2024,
+  "scope": "state_senate",
+  "contest_type": "us_senate",
+  "meta": {
+    "source": "Redistricting Data Hub NY 2024 general, allocated to 2020 blocks",
+    "input_archive": "data/ny_2024_gen_2020_blocks_csv.zip",
+    "method": "VAP_MOD block allocation and Hamilton rounding in source; direct whole-block aggregation",
+    "source_counties": 62,
+    "source_blocks": 288819,
+    "dem_total": 4711689,
+    "rep_total": 3246695,
+    "other_total": 52911,
+    "total_votes": 8011295,
+    "major_party_contested": true,
+    "vote_coverage_pct": 100,
+    "coverage_basis": "all votes in the supplied block file; not certified statewide totals",
+    "spatial_status": "estimated allocation to 2020 blocks from 2024 precinct returns",
+    "official_reconciliation": "data/reports/ny_2024_block_vs_certified.csv",
+    "district_lines_year": 2022,
+    "crosswalk": "data/crosswalks/block20_to_2022_state_senate.csv"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 86098,
+        "rep_votes": 82020,
+        "other_votes": 560,
+        "total_votes": 168678,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -4078,
+        "margin_pct": -2.4176,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "2": {
+        "dem_votes": 84583,
+        "rep_votes": 97919,
+        "other_votes": 702,
+        "total_votes": 183204,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": 13336,
+        "margin_pct": 7.2793,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "3": {
+        "dem_votes": 65549,
+        "rep_votes": 84573,
+        "other_votes": 530,
+        "total_votes": 150652,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": 19024,
+        "margin_pct": 12.6278,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "4": {
+        "dem_votes": 63179,
+        "rep_votes": 49400,
+        "other_votes": 604,
+        "total_votes": 113183,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -13779,
+        "margin_pct": -12.1741,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "5": {
+        "dem_votes": 78321,
+        "rep_votes": 98459,
+        "other_votes": 880,
+        "total_votes": 177660,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": 20138,
+        "margin_pct": 11.3351,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "6": {
+        "dem_votes": 85361,
+        "rep_votes": 49133,
+        "other_votes": 511,
+        "total_votes": 135005,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -36228,
+        "margin_pct": -26.8346,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "7": {
+        "dem_votes": 81255,
+        "rep_votes": 82277,
+        "other_votes": 815,
+        "total_votes": 164347,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": 1022,
+        "margin_pct": 0.6219,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fee8c8"
+        }
+      },
+      "8": {
+        "dem_votes": 69139,
+        "rep_votes": 112504,
+        "other_votes": 495,
+        "total_votes": 182138,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": 43365,
+        "margin_pct": 23.8089,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "9": {
+        "dem_votes": 80284,
+        "rep_votes": 78485,
+        "other_votes": 961,
+        "total_votes": 159730,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -1799,
+        "margin_pct": -1.1263,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "10": {
+        "dem_votes": 69534,
+        "rep_votes": 26633,
+        "other_votes": 484,
+        "total_votes": 96651,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -42901,
+        "margin_pct": -44.3875,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "11": {
+        "dem_votes": 61071,
+        "rep_votes": 43743,
+        "other_votes": 1224,
+        "total_votes": 106038,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -17328,
+        "margin_pct": -16.3413,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "12": {
+        "dem_votes": 58725,
+        "rep_votes": 30603,
+        "other_votes": 1171,
+        "total_votes": 90499,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -28122,
+        "margin_pct": -31.0744,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "13": {
+        "dem_votes": 41570,
+        "rep_votes": 22725,
+        "other_votes": 759,
+        "total_votes": 65054,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -18845,
+        "margin_pct": -28.9682,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "14": {
+        "dem_votes": 85538,
+        "rep_votes": 22428,
+        "other_votes": 862,
+        "total_votes": 108828,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -63110,
+        "margin_pct": -57.9906,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "15": {
+        "dem_votes": 49363,
+        "rep_votes": 38819,
+        "other_votes": 787,
+        "total_votes": 88969,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -10544,
+        "margin_pct": -11.8513,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "16": {
+        "dem_votes": 41132,
+        "rep_votes": 33386,
+        "other_votes": 679,
+        "total_votes": 75197,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -7746,
+        "margin_pct": -10.3009,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "17": {
+        "dem_votes": 26793,
+        "rep_votes": 27775,
+        "other_votes": 801,
+        "total_votes": 55369,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": 982,
+        "margin_pct": 1.7736,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "18": {
+        "dem_votes": 65090,
+        "rep_votes": 16401,
+        "other_votes": 1154,
+        "total_votes": 82645,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -48689,
+        "margin_pct": -58.9134,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "19": {
+        "dem_votes": 75538,
+        "rep_votes": 11173,
+        "other_votes": 520,
+        "total_votes": 87231,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -64365,
+        "margin_pct": -73.7868,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "20": {
+        "dem_votes": 111982,
+        "rep_votes": 10700,
+        "other_votes": 1454,
+        "total_votes": 124136,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -101282,
+        "margin_pct": -81.5895,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "21": {
+        "dem_votes": 83145,
+        "rep_votes": 22203,
+        "other_votes": 1154,
+        "total_votes": 106502,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -60942,
+        "margin_pct": -57.2215,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "22": {
+        "dem_votes": 22311,
+        "rep_votes": 53210,
+        "other_votes": 701,
+        "total_votes": 76222,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": 30899,
+        "margin_pct": 40.5382,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "23": {
+        "dem_votes": 45994,
+        "rep_votes": 42284,
+        "other_votes": 1007,
+        "total_votes": 89285,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -3710,
+        "margin_pct": -4.1552,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "24": {
+        "dem_votes": 42698,
+        "rep_votes": 99267,
+        "other_votes": 936,
+        "total_votes": 142901,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": 56569,
+        "margin_pct": 39.5861,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "25": {
+        "dem_votes": 94471,
+        "rep_votes": 7354,
+        "other_votes": 1269,
+        "total_votes": 103094,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -87117,
+        "margin_pct": -84.5025,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "26": {
+        "dem_votes": 94433,
+        "rep_votes": 24267,
+        "other_votes": 1500,
+        "total_votes": 120200,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -70166,
+        "margin_pct": -58.3744,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "27": {
+        "dem_votes": 89707,
+        "rep_votes": 20356,
+        "other_votes": 1048,
+        "total_votes": 111111,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -69351,
+        "margin_pct": -62.416,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "28": {
+        "dem_votes": 104823,
+        "rep_votes": 30051,
+        "other_votes": 825,
+        "total_votes": 135699,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -74772,
+        "margin_pct": -55.1014,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "29": {
+        "dem_votes": 67601,
+        "rep_votes": 15617,
+        "other_votes": 845,
+        "total_votes": 84063,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -51984,
+        "margin_pct": -61.8393,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "30": {
+        "dem_votes": 94309,
+        "rep_votes": 10360,
+        "other_votes": 1250,
+        "total_votes": 105919,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -83949,
+        "margin_pct": -79.2577,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "31": {
+        "dem_votes": 68795,
+        "rep_votes": 19792,
+        "other_votes": 944,
+        "total_votes": 89531,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -49003,
+        "margin_pct": -54.733,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "32": {
+        "dem_votes": 47270,
+        "rep_votes": 13166,
+        "other_votes": 519,
+        "total_votes": 60955,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -34104,
+        "margin_pct": -55.9495,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "33": {
+        "dem_votes": 53223,
+        "rep_votes": 18828,
+        "other_votes": 834,
+        "total_votes": 72885,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -34395,
+        "margin_pct": -47.1908,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "34": {
+        "dem_votes": 61958,
+        "rep_votes": 28104,
+        "other_votes": 807,
+        "total_votes": 90869,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -33854,
+        "margin_pct": -37.2558,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "35": {
+        "dem_votes": 82065,
+        "rep_votes": 43601,
+        "other_votes": 731,
+        "total_votes": 126397,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -38464,
+        "margin_pct": -30.4311,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "36": {
+        "dem_votes": 79878,
+        "rep_votes": 14138,
+        "other_votes": 653,
+        "total_votes": 94669,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -65740,
+        "margin_pct": -69.442,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "37": {
+        "dem_votes": 95417,
+        "rep_votes": 56107,
+        "other_votes": 699,
+        "total_votes": 152223,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -39310,
+        "margin_pct": -25.824,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "38": {
+        "dem_votes": 68643,
+        "rep_votes": 59477,
+        "other_votes": 578,
+        "total_votes": 128698,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -9166,
+        "margin_pct": -7.1221,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "39": {
+        "dem_votes": 82991,
+        "rep_votes": 68172,
+        "other_votes": 775,
+        "total_votes": 151938,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -14819,
+        "margin_pct": -9.7533,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "40": {
+        "dem_votes": 94808,
+        "rep_votes": 72443,
+        "other_votes": 749,
+        "total_votes": 168000,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -22365,
+        "margin_pct": -13.3125,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "41": {
+        "dem_votes": 103475,
+        "rep_votes": 70659,
+        "other_votes": 1045,
+        "total_votes": 175179,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -32816,
+        "margin_pct": -18.7328,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "42": {
+        "dem_votes": 70863,
+        "rep_votes": 63442,
+        "other_votes": 711,
+        "total_votes": 135016,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -7421,
+        "margin_pct": -5.4964,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "43": {
+        "dem_votes": 83913,
+        "rep_votes": 66842,
+        "other_votes": 1029,
+        "total_votes": 151784,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -17071,
+        "margin_pct": -11.2469,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "44": {
+        "dem_votes": 89866,
+        "rep_votes": 69586,
+        "other_votes": 910,
+        "total_votes": 160362,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -20280,
+        "margin_pct": -12.6464,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "45": {
+        "dem_votes": 73910,
+        "rep_votes": 70073,
+        "other_votes": 631,
+        "total_votes": 144614,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -3837,
+        "margin_pct": -2.6533,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "46": {
+        "dem_votes": 89389,
+        "rep_votes": 57649,
+        "other_votes": 919,
+        "total_votes": 147957,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -31740,
+        "margin_pct": -21.4522,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "47": {
+        "dem_votes": 121557,
+        "rep_votes": 20304,
+        "other_votes": 1113,
+        "total_votes": 142974,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -101253,
+        "margin_pct": -70.8192,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "48": {
+        "dem_votes": 80351,
+        "rep_votes": 56217,
+        "other_votes": 807,
+        "total_votes": 137375,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -24134,
+        "margin_pct": -17.568,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "49": {
+        "dem_votes": 49918,
+        "rep_votes": 81221,
+        "other_votes": 566,
+        "total_votes": 131705,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": 31303,
+        "margin_pct": 23.7675,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "50": {
+        "dem_votes": 87541,
+        "rep_votes": 73967,
+        "other_votes": 860,
+        "total_votes": 162368,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -13574,
+        "margin_pct": -8.36,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "51": {
+        "dem_votes": 71988,
+        "rep_votes": 81386,
+        "other_votes": 929,
+        "total_votes": 154303,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": 9398,
+        "margin_pct": 6.0906,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "52": {
+        "dem_votes": 85644,
+        "rep_votes": 52368,
+        "other_votes": 981,
+        "total_votes": 138993,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -33276,
+        "margin_pct": -23.9408,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "53": {
+        "dem_votes": 60616,
+        "rep_votes": 78865,
+        "other_votes": 712,
+        "total_votes": 140193,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": 18249,
+        "margin_pct": 13.0171,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "54": {
+        "dem_votes": 75545,
+        "rep_votes": 87175,
+        "other_votes": 699,
+        "total_votes": 163419,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": 11630,
+        "margin_pct": 7.1167,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "55": {
+        "dem_votes": 103118,
+        "rep_votes": 57021,
+        "other_votes": 872,
+        "total_votes": 161011,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -46097,
+        "margin_pct": -28.6297,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "56": {
+        "dem_votes": 81200,
+        "rep_votes": 48442,
+        "other_votes": 718,
+        "total_votes": 130360,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -32758,
+        "margin_pct": -25.1289,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "57": {
+        "dem_votes": 53481,
+        "rep_votes": 90822,
+        "other_votes": 628,
+        "total_votes": 144931,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": 37341,
+        "margin_pct": 25.7647,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "58": {
+        "dem_votes": 59931,
+        "rep_votes": 88219,
+        "other_votes": 570,
+        "total_votes": 148720,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": 28288,
+        "margin_pct": 19.021,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "59": {
+        "dem_votes": 97837,
+        "rep_votes": 21399,
+        "other_votes": 1297,
+        "total_votes": 120533,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -76438,
+        "margin_pct": -63.4167,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "60": {
+        "dem_votes": 85045,
+        "rep_votes": 100598,
+        "other_votes": 811,
+        "total_votes": 186454,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": 15553,
+        "margin_pct": 8.3415,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "61": {
+        "dem_votes": 92509,
+        "rep_votes": 54276,
+        "other_votes": 800,
+        "total_votes": 147585,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -38233,
+        "margin_pct": -25.9057,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "62": {
+        "dem_votes": 64119,
+        "rep_votes": 85538,
+        "other_votes": 642,
+        "total_votes": 150299,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": 21419,
+        "margin_pct": 14.2509,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "63": {
+        "dem_votes": 75228,
+        "rep_votes": 32673,
+        "other_votes": 884,
+        "total_votes": 108785,
+        "dem_candidate": "Kirsten E. Gillibrand",
+        "rep_candidate": "Michael D. Sapraicone",
+        "margin": -42555,
+        "margin_pct": -39.1184,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,392 @@
+{
+  "year": 2012,
+  "scope": "congressional",
+  "contest_type": "president",
+  "meta": {
+    "source": "Dave's Redistricting New York 2020 VTD election data v08",
+    "source_url": "https://github.com/dra2020/vtd_data/blob/master/2020_VTD/NY/Election_Data_NY.v08.zip",
+    "input_archive": "data/dra_election_data_ny_v08.zip",
+    "method": "direct VTD20 vote aggregation; district votes split by VTD area weights using largest remainders",
+    "source_vtds": 14191,
+    "source_counties": 62,
+    "dem_total": 4479088,
+    "rep_total": 2488334,
+    "other_total": 0,
+    "total_votes": 6967422,
+    "major_party_contested": true,
+    "coverage_basis": "DRA source totals; 2012 supplies major-party votes only",
+    "spatial_status": "2008/2012 results assigned by DRA to 2020 Census VTDs",
+    "source_license": "CC BY-SA 4.0; DRA archive prohibits sale",
+    "vote_coverage": "two_party_only",
+    "district_lines_year": 2024,
+    "crosswalk": "data/crosswalks/precinct_to_cd119.csv"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 157139,
+        "rep_votes": 166517,
+        "other_votes": 0,
+        "total_votes": 323656,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "margin": 9378,
+        "margin_pct": 2.8975,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "2": {
+        "dem_votes": 152201,
+        "rep_votes": 129346,
+        "other_votes": 0,
+        "total_votes": 281547,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "margin": -22855,
+        "margin_pct": -8.1176,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "3": {
+        "dem_votes": 157893,
+        "rep_votes": 136090,
+        "other_votes": 0,
+        "total_votes": 293983,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "margin": -21803,
+        "margin_pct": -7.4164,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "4": {
+        "dem_votes": 176623,
+        "rep_votes": 129526,
+        "other_votes": 0,
+        "total_votes": 306149,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "margin": -47097,
+        "margin_pct": -15.3837,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "5": {
+        "dem_votes": 187221,
+        "rep_votes": 22530,
+        "other_votes": 0,
+        "total_votes": 209751,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "margin": -164691,
+        "margin_pct": -78.5174,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "6": {
+        "dem_votes": 127065,
+        "rep_votes": 50240,
+        "other_votes": 0,
+        "total_votes": 177305,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "margin": -76825,
+        "margin_pct": -43.3293,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "7": {
+        "dem_votes": 156241,
+        "rep_votes": 21448,
+        "other_votes": 0,
+        "total_votes": 177689,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "margin": -134793,
+        "margin_pct": -75.8589,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "8": {
+        "dem_votes": 184877,
+        "rep_votes": 30219,
+        "other_votes": 0,
+        "total_votes": 215096,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "margin": -154658,
+        "margin_pct": -71.9018,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "9": {
+        "dem_votes": 180321,
+        "rep_votes": 44851,
+        "other_votes": 0,
+        "total_votes": 225172,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "margin": -135470,
+        "margin_pct": -60.1629,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "10": {
+        "dem_votes": 194440,
+        "rep_votes": 34229,
+        "other_votes": 0,
+        "total_votes": 228669,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "margin": -160211,
+        "margin_pct": -70.0624,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "11": {
+        "dem_votes": 111066,
+        "rep_votes": 96868,
+        "other_votes": 0,
+        "total_votes": 207934,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "margin": -14198,
+        "margin_pct": -6.8281,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "12": {
+        "dem_votes": 222123,
+        "rep_votes": 64181,
+        "other_votes": 0,
+        "total_votes": 286304,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "margin": -157942,
+        "margin_pct": -55.1658,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "13": {
+        "dem_votes": 229298,
+        "rep_votes": 10992,
+        "other_votes": 0,
+        "total_votes": 240290,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "margin": -218306,
+        "margin_pct": -90.8511,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "14": {
+        "dem_votes": 154552,
+        "rep_votes": 24798,
+        "other_votes": 0,
+        "total_votes": 179350,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "margin": -129754,
+        "margin_pct": -72.3468,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "15": {
+        "dem_votes": 178951,
+        "rep_votes": 13932,
+        "other_votes": 0,
+        "total_votes": 192883,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "margin": -165019,
+        "margin_pct": -85.5539,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "16": {
+        "dem_votes": 195280,
+        "rep_votes": 87840,
+        "other_votes": 0,
+        "total_votes": 283120,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "margin": -107440,
+        "margin_pct": -37.9486,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "17": {
+        "dem_votes": 164847,
+        "rep_votes": 148584,
+        "other_votes": 0,
+        "total_votes": 313431,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "margin": -16263,
+        "margin_pct": -5.1887,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "18": {
+        "dem_votes": 163347,
+        "rep_votes": 129611,
+        "other_votes": 0,
+        "total_votes": 292958,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "margin": -33736,
+        "margin_pct": -11.5156,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "19": {
+        "dem_votes": 173765,
+        "rep_votes": 144437,
+        "other_votes": 0,
+        "total_votes": 318202,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "margin": -29328,
+        "margin_pct": -9.2168,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "20": {
+        "dem_votes": 191508,
+        "rep_votes": 128857,
+        "other_votes": 0,
+        "total_votes": 320365,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "margin": -62651,
+        "margin_pct": -19.5561,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "21": {
+        "dem_votes": 148191,
+        "rep_votes": 140949,
+        "other_votes": 0,
+        "total_votes": 289140,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "margin": -7242,
+        "margin_pct": -2.5047,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "22": {
+        "dem_votes": 183298,
+        "rep_votes": 132810,
+        "other_votes": 0,
+        "total_votes": 316108,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "margin": -50488,
+        "margin_pct": -15.9718,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "23": {
+        "dem_votes": 147329,
+        "rep_votes": 185273,
+        "other_votes": 0,
+        "total_votes": 332602,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "margin": 37944,
+        "margin_pct": 11.4082,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "24": {
+        "dem_votes": 143576,
+        "rep_votes": 164766,
+        "other_votes": 0,
+        "total_votes": 308342,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "margin": 21190,
+        "margin_pct": 6.8722,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "25": {
+        "dem_votes": 197184,
+        "rep_votes": 137937,
+        "other_votes": 0,
+        "total_votes": 335121,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "margin": -59247,
+        "margin_pct": -17.6793,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "26": {
+        "dem_votes": 200752,
+        "rep_votes": 111503,
+        "other_votes": 0,
+        "total_votes": 312255,
+        "dem_candidate": "Barack Obama",
+        "rep_candidate": "Mitt Romney",
+        "margin": -89249,
+        "margin_pct": -28.5821,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      }
+    }
+  }
+}

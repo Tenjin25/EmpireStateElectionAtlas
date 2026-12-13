@@ -1,0 +1,391 @@
+{
+  "year": 2022,
+  "scope": "congressional",
+  "contest_type": "attorney_general",
+  "meta": {
+    "source": "Redistricting Data Hub NY 2022 general precinct returns",
+    "input_archive": "data/ny_2022_gen_prec.zip",
+    "method": "direct precinct return aggregation; precinct-to-VTD20 area split with 1% overlap rule and largest-remainder vote allocation",
+    "source_precincts": 13963,
+    "mapped_precincts": 13962,
+    "source_counties": 62,
+    "dem_total": 3168889,
+    "rep_total": 2631625,
+    "other_total": 3074,
+    "total_votes": 5803588,
+    "major_party_contested": true,
+    "vote_coverage_pct": 100,
+    "coverage_basis": "all votes in the supplied precinct file; not certified statewide totals",
+    "spatial_status": "2022 precinct returns directly reported; VTD20 assignments estimated by area",
+    "district_lines_year": 2022,
+    "district_assignment": "direct source precinct field"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 139709,
+        "rep_votes": 180017,
+        "other_votes": 50,
+        "total_votes": 319776,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Michael Henry",
+        "margin": 40308,
+        "margin_pct": 12.6051,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "2": {
+        "dem_votes": 101050,
+        "rep_votes": 148336,
+        "other_votes": 52,
+        "total_votes": 249438,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Michael Henry",
+        "margin": 47286,
+        "margin_pct": 18.957,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "3": {
+        "dem_votes": 122768,
+        "rep_votes": 150884,
+        "other_votes": 100,
+        "total_votes": 273752,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Michael Henry",
+        "margin": 28116,
+        "margin_pct": 10.2706,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "4": {
+        "dem_votes": 131156,
+        "rep_votes": 141525,
+        "other_votes": 70,
+        "total_votes": 272751,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Michael Henry",
+        "margin": 10369,
+        "margin_pct": 3.8016,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "5": {
+        "dem_votes": 104472,
+        "rep_votes": 35661,
+        "other_votes": 98,
+        "total_votes": 140231,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Michael Henry",
+        "margin": -68811,
+        "margin_pct": -49.0697,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "6": {
+        "dem_votes": 74986,
+        "rep_votes": 57275,
+        "other_votes": 124,
+        "total_votes": 132385,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Michael Henry",
+        "margin": -17711,
+        "margin_pct": -13.3784,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "7": {
+        "dem_votes": 117497,
+        "rep_votes": 30916,
+        "other_votes": 161,
+        "total_votes": 148574,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Michael Henry",
+        "margin": -86581,
+        "margin_pct": -58.2747,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "8": {
+        "dem_votes": 100356,
+        "rep_votes": 39660,
+        "other_votes": 104,
+        "total_votes": 140120,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Michael Henry",
+        "margin": -60696,
+        "margin_pct": -43.3172,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "9": {
+        "dem_votes": 117216,
+        "rep_votes": 45084,
+        "other_votes": 152,
+        "total_votes": 162452,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Michael Henry",
+        "margin": -72132,
+        "margin_pct": -44.402,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "10": {
+        "dem_votes": 161667,
+        "rep_votes": 34185,
+        "other_votes": 228,
+        "total_votes": 196080,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Michael Henry",
+        "margin": -127482,
+        "margin_pct": -65.0153,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "11": {
+        "dem_votes": 69862,
+        "rep_votes": 116452,
+        "other_votes": 121,
+        "total_votes": 186435,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Michael Henry",
+        "margin": 46590,
+        "margin_pct": 24.9899,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "12": {
+        "dem_votes": 195342,
+        "rep_votes": 48934,
+        "other_votes": 269,
+        "total_votes": 244545,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Michael Henry",
+        "margin": -146408,
+        "margin_pct": -59.8696,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "13": {
+        "dem_votes": 119844,
+        "rep_votes": 16862,
+        "other_votes": 148,
+        "total_votes": 136854,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Michael Henry",
+        "margin": -102982,
+        "margin_pct": -75.2495,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "14": {
+        "dem_votes": 84828,
+        "rep_votes": 33095,
+        "other_votes": 82,
+        "total_votes": 118005,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Michael Henry",
+        "margin": -51733,
+        "margin_pct": -43.8397,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "15": {
+        "dem_votes": 79182,
+        "rep_votes": 18045,
+        "other_votes": 46,
+        "total_votes": 97273,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Michael Henry",
+        "margin": -61137,
+        "margin_pct": -62.8509,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "16": {
+        "dem_votes": 138664,
+        "rep_votes": 76656,
+        "other_votes": 48,
+        "total_votes": 215368,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Michael Henry",
+        "margin": -62008,
+        "margin_pct": -28.7916,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "17": {
+        "dem_votes": 141348,
+        "rep_votes": 138999,
+        "other_votes": 157,
+        "total_votes": 280504,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Michael Henry",
+        "margin": -2349,
+        "margin_pct": -0.8374,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#e1f5fe"
+        }
+      },
+      "18": {
+        "dem_votes": 134591,
+        "rep_votes": 131809,
+        "other_votes": 126,
+        "total_votes": 266526,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Michael Henry",
+        "margin": -2782,
+        "margin_pct": -1.0438,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "19": {
+        "dem_votes": 138336,
+        "rep_votes": 147187,
+        "other_votes": 118,
+        "total_votes": 285641,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Michael Henry",
+        "margin": 8851,
+        "margin_pct": 3.0986,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "20": {
+        "dem_votes": 158063,
+        "rep_votes": 130884,
+        "other_votes": 167,
+        "total_votes": 289114,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Michael Henry",
+        "margin": -27179,
+        "margin_pct": -9.4008,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "21": {
+        "dem_votes": 110444,
+        "rep_votes": 170389,
+        "other_votes": 81,
+        "total_votes": 280914,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Michael Henry",
+        "margin": 59945,
+        "margin_pct": 21.3393,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "22": {
+        "dem_votes": 129056,
+        "rep_votes": 138877,
+        "other_votes": 109,
+        "total_votes": 268042,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Michael Henry",
+        "margin": 9821,
+        "margin_pct": 3.664,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "23": {
+        "dem_votes": 110496,
+        "rep_votes": 187380,
+        "other_votes": 113,
+        "total_votes": 297989,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Michael Henry",
+        "margin": 76884,
+        "margin_pct": 25.801,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "24": {
+        "dem_votes": 98603,
+        "rep_votes": 179932,
+        "other_votes": 87,
+        "total_votes": 278622,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Michael Henry",
+        "margin": 81329,
+        "margin_pct": 29.1897,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "25": {
+        "dem_votes": 149334,
+        "rep_votes": 129566,
+        "other_votes": 139,
+        "total_votes": 279039,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Michael Henry",
+        "margin": -19768,
+        "margin_pct": -7.0843,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "26": {
+        "dem_votes": 140019,
+        "rep_votes": 103015,
+        "other_votes": 124,
+        "total_votes": 243158,
+        "dem_candidate": "Letitia A. James",
+        "rep_candidate": "Michael Henry",
+        "margin": -37004,
+        "margin_pct": -15.2181,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,2127 @@
+{
+  "year": 2024,
+  "scope": "state_house",
+  "contest_type": "state_house",
+  "meta": {
+    "source": "Redistricting Data Hub NY 2024 general, allocated to 2020 blocks",
+    "input_archive": "data/ny_2024_gen_2020_blocks_csv.zip",
+    "method": "VAP_MOD block allocation and Hamilton rounding in source; direct whole-block aggregation",
+    "source_counties": 62,
+    "source_blocks": 288819,
+    "dem_total": 4203214,
+    "rep_total": 3002563,
+    "other_total": 24658,
+    "total_votes": 7230435,
+    "major_party_contested": true,
+    "vote_coverage_pct": 100,
+    "coverage_basis": "all votes in the supplied block file; not certified statewide totals",
+    "spatial_status": "estimated allocation to 2020 blocks from 2024 precinct returns",
+    "official_reconciliation": "data/reports/ny_2024_block_vs_certified.csv",
+    "district_lines_year": 2022,
+    "crosswalk": "data/crosswalks/block20_to_2022_state_house.csv"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 36180,
+        "rep_votes": 29854,
+        "other_votes": 0,
+        "total_votes": 66034,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -6326,
+        "margin_pct": -9.5799,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "2": {
+        "dem_votes": 24496,
+        "rep_votes": 43786,
+        "other_votes": 0,
+        "total_votes": 68282,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 19290,
+        "margin_pct": 28.2505,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "3": {
+        "dem_votes": 21451,
+        "rep_votes": 32634,
+        "other_votes": 0,
+        "total_votes": 54085,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 11183,
+        "margin_pct": 20.6767,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "4": {
+        "dem_votes": 31296,
+        "rep_votes": 30974,
+        "other_votes": 0,
+        "total_votes": 62270,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -322,
+        "margin_pct": -0.5171,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#e1f5fe"
+        }
+      },
+      "5": {
+        "dem_votes": 23196,
+        "rep_votes": 41436,
+        "other_votes": 0,
+        "total_votes": 64632,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 18240,
+        "margin_pct": 28.2213,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "6": {
+        "dem_votes": 21984,
+        "rep_votes": 11464,
+        "other_votes": 0,
+        "total_votes": 33448,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -10520,
+        "margin_pct": -31.4518,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "7": {
+        "dem_votes": 24900,
+        "rep_votes": 42695,
+        "other_votes": 0,
+        "total_votes": 67595,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 17795,
+        "margin_pct": 26.3259,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "8": {
+        "dem_votes": 25458,
+        "rep_votes": 50117,
+        "other_votes": 0,
+        "total_votes": 75575,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 24659,
+        "margin_pct": 32.6285,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "9": {
+        "dem_votes": 22262,
+        "rep_votes": 46121,
+        "other_votes": 0,
+        "total_votes": 68383,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 23859,
+        "margin_pct": 34.8903,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "10": {
+        "dem_votes": 35946,
+        "rep_votes": 28293,
+        "other_votes": 0,
+        "total_votes": 64239,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -7653,
+        "margin_pct": -11.9133,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "11": {
+        "dem_votes": 26872,
+        "rep_votes": 25962,
+        "other_votes": 0,
+        "total_votes": 52834,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -910,
+        "margin_pct": -1.7224,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "12": {
+        "dem_votes": 29078,
+        "rep_votes": 38724,
+        "other_votes": 0,
+        "total_votes": 67802,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 9646,
+        "margin_pct": 14.2267,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "13": {
+        "dem_votes": 30748,
+        "rep_votes": 25108,
+        "other_votes": 0,
+        "total_votes": 55856,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -5640,
+        "margin_pct": -10.0974,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "14": {
+        "dem_votes": 27907,
+        "rep_votes": 49645,
+        "other_votes": 0,
+        "total_votes": 77552,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 21738,
+        "margin_pct": 28.0302,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "15": {
+        "dem_votes": 28505,
+        "rep_votes": 39341,
+        "other_votes": 0,
+        "total_votes": 67846,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 10836,
+        "margin_pct": 15.9715,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "16": {
+        "dem_votes": 33838,
+        "rep_votes": 34596,
+        "other_votes": 0,
+        "total_votes": 68434,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 758,
+        "margin_pct": 1.1076,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "17": {
+        "dem_votes": 23557,
+        "rep_votes": 44619,
+        "other_votes": 0,
+        "total_votes": 68176,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 21062,
+        "margin_pct": 30.8936,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "18": {
+        "dem_votes": 33425,
+        "rep_votes": 7300,
+        "other_votes": 0,
+        "total_votes": 40725,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -26125,
+        "margin_pct": -64.1498,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "19": {
+        "dem_votes": 23865,
+        "rep_votes": 42819,
+        "other_votes": 0,
+        "total_votes": 66684,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 18954,
+        "margin_pct": 28.4236,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "20": {
+        "dem_votes": 23627,
+        "rep_votes": 39609,
+        "other_votes": 0,
+        "total_votes": 63236,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 15982,
+        "margin_pct": 25.2736,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "21": {
+        "dem_votes": 36009,
+        "rep_votes": 33394,
+        "other_votes": 0,
+        "total_votes": 69403,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -2615,
+        "margin_pct": -3.7678,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "22": {
+        "dem_votes": 36689,
+        "rep_votes": 22484,
+        "other_votes": 0,
+        "total_votes": 59173,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -14205,
+        "margin_pct": -24.0059,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "23": {
+        "dem_votes": 23852,
+        "rep_votes": 22425,
+        "other_votes": 0,
+        "total_votes": 46277,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -1427,
+        "margin_pct": -3.0836,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "24": {
+        "dem_votes": 22756,
+        "rep_votes": 12742,
+        "other_votes": 1281,
+        "total_votes": 36779,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -10014,
+        "margin_pct": -27.2275,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "25": {
+        "dem_votes": 16662,
+        "rep_votes": 14704,
+        "other_votes": 23,
+        "total_votes": 31389,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -1958,
+        "margin_pct": -6.2379,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "26": {
+        "dem_votes": 26891,
+        "rep_votes": 0,
+        "other_votes": 12689,
+        "total_votes": 39580,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -26891,
+        "margin_pct": -67.9409,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "27": {
+        "dem_votes": 19887,
+        "rep_votes": 15106,
+        "other_votes": 0,
+        "total_votes": 34993,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -4781,
+        "margin_pct": -13.6627,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "28": {
+        "dem_votes": 29062,
+        "rep_votes": 19365,
+        "other_votes": 0,
+        "total_votes": 48427,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -9697,
+        "margin_pct": -20.024,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "29": {
+        "dem_votes": 37196,
+        "rep_votes": 6052,
+        "other_votes": 10,
+        "total_votes": 43258,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -31144,
+        "margin_pct": -71.9959,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "30": {
+        "dem_votes": 20467,
+        "rep_votes": 12003,
+        "other_votes": 0,
+        "total_votes": 32470,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -8464,
+        "margin_pct": -26.0671,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "31": {
+        "dem_votes": 28665,
+        "rep_votes": 355,
+        "other_votes": 21,
+        "total_votes": 29041,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -28310,
+        "margin_pct": -97.4829,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "32": {
+        "dem_votes": 33206,
+        "rep_votes": 184,
+        "other_votes": 26,
+        "total_votes": 33416,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -33022,
+        "margin_pct": -98.8209,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "33": {
+        "dem_votes": 39355,
+        "rep_votes": 7,
+        "other_votes": 0,
+        "total_votes": 39362,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -39348,
+        "margin_pct": -99.9644,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "34": {
+        "dem_votes": 26207,
+        "rep_votes": 18,
+        "other_votes": 0,
+        "total_votes": 26225,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -26189,
+        "margin_pct": -99.8627,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "35": {
+        "dem_votes": 18635,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 18635,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -18635,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "36": {
+        "dem_votes": 37923,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 37923,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -37923,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "37": {
+        "dem_votes": 34094,
+        "rep_votes": 693,
+        "other_votes": 0,
+        "total_votes": 34787,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -33401,
+        "margin_pct": -96.0158,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "38": {
+        "dem_votes": 21914,
+        "rep_votes": 382,
+        "other_votes": 10,
+        "total_votes": 22306,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -21532,
+        "margin_pct": -96.5301,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "39": {
+        "dem_votes": 19424,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 19424,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -19424,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "40": {
+        "dem_votes": 13404,
+        "rep_votes": 10659,
+        "other_votes": 3,
+        "total_votes": 24066,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -2745,
+        "margin_pct": -11.4061,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "41": {
+        "dem_votes": 37259,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 37259,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -37259,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "42": {
+        "dem_votes": 34441,
+        "rep_votes": 13,
+        "other_votes": 0,
+        "total_votes": 34454,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -34428,
+        "margin_pct": -99.9245,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "43": {
+        "dem_votes": 43470,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 43470,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -43470,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "44": {
+        "dem_votes": 47014,
+        "rep_votes": 8065,
+        "other_votes": 0,
+        "total_votes": 55079,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -38949,
+        "margin_pct": -70.7148,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "45": {
+        "dem_votes": 15151,
+        "rep_votes": 15383,
+        "other_votes": 0,
+        "total_votes": 30534,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 232,
+        "margin_pct": 0.7598,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fee8c8"
+        }
+      },
+      "46": {
+        "dem_votes": 19540,
+        "rep_votes": 21031,
+        "other_votes": 0,
+        "total_votes": 40571,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 1491,
+        "margin_pct": 3.675,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "47": {
+        "dem_votes": 16365,
+        "rep_votes": 10566,
+        "other_votes": 0,
+        "total_votes": 26931,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -5799,
+        "margin_pct": -21.5328,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "48": {
+        "dem_votes": 24643,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 24643,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -24643,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "49": {
+        "dem_votes": 0,
+        "rep_votes": 15094,
+        "other_votes": 0,
+        "total_votes": 15094,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 15094,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "50": {
+        "dem_votes": 36652,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 36652,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -36652,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "51": {
+        "dem_votes": 21650,
+        "rep_votes": 6511,
+        "other_votes": 5,
+        "total_votes": 28166,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -15139,
+        "margin_pct": -53.7492,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "52": {
+        "dem_votes": 61115,
+        "rep_votes": 43,
+        "other_votes": 3780,
+        "total_votes": 64938,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -61072,
+        "margin_pct": -94.0466,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "53": {
+        "dem_votes": 33046,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 33046,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -33046,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "54": {
+        "dem_votes": 21839,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 21839,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -21839,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "55": {
+        "dem_votes": 28825,
+        "rep_votes": 2612,
+        "other_votes": 0,
+        "total_votes": 31437,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -26213,
+        "margin_pct": -83.3826,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "56": {
+        "dem_votes": 37956,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 37956,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -37956,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "57": {
+        "dem_votes": 47559,
+        "rep_votes": 9,
+        "other_votes": 0,
+        "total_votes": 47568,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -47550,
+        "margin_pct": -99.9622,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "58": {
+        "dem_votes": 35873,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 35873,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -35873,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "59": {
+        "dem_votes": 41119,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 41119,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -41119,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "60": {
+        "dem_votes": 29149,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 29149,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -29149,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "61": {
+        "dem_votes": 32063,
+        "rep_votes": 159,
+        "other_votes": 0,
+        "total_votes": 32222,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -31904,
+        "margin_pct": -99.0131,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "62": {
+        "dem_votes": 0,
+        "rep_votes": 58409,
+        "other_votes": 0,
+        "total_votes": 58409,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 58409,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "63": {
+        "dem_votes": 21387,
+        "rep_votes": 28740,
+        "other_votes": 0,
+        "total_votes": 50127,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 7353,
+        "margin_pct": 14.6687,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "64": {
+        "dem_votes": 170,
+        "rep_votes": 41608,
+        "other_votes": 0,
+        "total_votes": 41778,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 41438,
+        "margin_pct": 99.1862,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "65": {
+        "dem_votes": 33485,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 33485,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -33485,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "66": {
+        "dem_votes": 47022,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 47022,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -47022,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "67": {
+        "dem_votes": 52074,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 52074,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -52074,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "68": {
+        "dem_votes": 34648,
+        "rep_votes": 2,
+        "other_votes": 0,
+        "total_votes": 34650,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -34646,
+        "margin_pct": -99.9885,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "69": {
+        "dem_votes": 48248,
+        "rep_votes": 31,
+        "other_votes": 0,
+        "total_votes": 48279,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -48217,
+        "margin_pct": -99.8716,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "70": {
+        "dem_votes": 41491,
+        "rep_votes": 3956,
+        "other_votes": 0,
+        "total_votes": 45447,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -37535,
+        "margin_pct": -82.5907,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "71": {
+        "dem_votes": 37267,
+        "rep_votes": 5621,
+        "other_votes": 0,
+        "total_votes": 42888,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -31646,
+        "margin_pct": -73.7875,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "72": {
+        "dem_votes": 30439,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 30439,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -30439,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "73": {
+        "dem_votes": 42552,
+        "rep_votes": 15414,
+        "other_votes": 0,
+        "total_votes": 57966,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -27138,
+        "margin_pct": -46.8171,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "74": {
+        "dem_votes": 42716,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 42716,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -42716,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "75": {
+        "dem_votes": 43696,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 43696,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -43696,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "76": {
+        "dem_votes": 50508,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 50508,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -50508,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "77": {
+        "dem_votes": 18220,
+        "rep_votes": 5052,
+        "other_votes": 1205,
+        "total_votes": 24477,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -13168,
+        "margin_pct": -53.7974,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "78": {
+        "dem_votes": 17258,
+        "rep_votes": 6231,
+        "other_votes": 0,
+        "total_votes": 23489,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -11027,
+        "margin_pct": -46.9454,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "79": {
+        "dem_votes": 20706,
+        "rep_votes": 4266,
+        "other_votes": 844,
+        "total_votes": 25816,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -16440,
+        "margin_pct": -63.6814,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "80": {
+        "dem_votes": 21034,
+        "rep_votes": 8379,
+        "other_votes": 1604,
+        "total_votes": 31017,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -12655,
+        "margin_pct": -40.8002,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "81": {
+        "dem_votes": 29767,
+        "rep_votes": 8905,
+        "other_votes": 0,
+        "total_votes": 38672,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -20862,
+        "margin_pct": -53.946,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "82": {
+        "dem_votes": 29520,
+        "rep_votes": 13246,
+        "other_votes": 0,
+        "total_votes": 42766,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -16274,
+        "margin_pct": -38.0536,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "83": {
+        "dem_votes": 30291,
+        "rep_votes": 3931,
+        "other_votes": 0,
+        "total_votes": 34222,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -26360,
+        "margin_pct": -77.0265,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "84": {
+        "dem_votes": 20069,
+        "rep_votes": 5257,
+        "other_votes": 753,
+        "total_votes": 26079,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -14812,
+        "margin_pct": -56.7967,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "85": {
+        "dem_votes": 20910,
+        "rep_votes": 4881,
+        "other_votes": 686,
+        "total_votes": 26477,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -16029,
+        "margin_pct": -60.5393,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "86": {
+        "dem_votes": 17383,
+        "rep_votes": 5936,
+        "other_votes": 0,
+        "total_votes": 23319,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -11447,
+        "margin_pct": -49.0887,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "87": {
+        "dem_votes": 25758,
+        "rep_votes": 30,
+        "other_votes": 3,
+        "total_votes": 25791,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -25728,
+        "margin_pct": -99.7557,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "88": {
+        "dem_votes": 44970,
+        "rep_votes": 24086,
+        "other_votes": 0,
+        "total_votes": 69056,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -20884,
+        "margin_pct": -30.2421,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "89": {
+        "dem_votes": 31521,
+        "rep_votes": 14,
+        "other_votes": 0,
+        "total_votes": 31535,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -31507,
+        "margin_pct": -99.9112,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "90": {
+        "dem_votes": 26827,
+        "rep_votes": 20572,
+        "other_votes": 0,
+        "total_votes": 47399,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -6255,
+        "margin_pct": -13.1965,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "91": {
+        "dem_votes": 35073,
+        "rep_votes": 17312,
+        "other_votes": 0,
+        "total_votes": 52385,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -17761,
+        "margin_pct": -33.9047,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "92": {
+        "dem_votes": 44850,
+        "rep_votes": 23556,
+        "other_votes": 0,
+        "total_votes": 68406,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -21294,
+        "margin_pct": -31.1288,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "93": {
+        "dem_votes": 48995,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 48995,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -48995,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "94": {
+        "dem_votes": 27798,
+        "rep_votes": 46450,
+        "other_votes": 0,
+        "total_votes": 74248,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 18652,
+        "margin_pct": 25.1212,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "95": {
+        "dem_votes": 38477,
+        "rep_votes": 21810,
+        "other_votes": 0,
+        "total_votes": 60287,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -16667,
+        "margin_pct": -27.6461,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "96": {
+        "dem_votes": 36435,
+        "rep_votes": 25466,
+        "other_votes": 1,
+        "total_votes": 61902,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -10969,
+        "margin_pct": -17.7199,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "97": {
+        "dem_votes": 24753,
+        "rep_votes": 21093,
+        "other_votes": 1714,
+        "total_votes": 47560,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -3660,
+        "margin_pct": -7.6955,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "98": {
+        "dem_votes": 2,
+        "rep_votes": 43594,
+        "other_votes": 0,
+        "total_votes": 43596,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 43592,
+        "margin_pct": 99.9908,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "99": {
+        "dem_votes": 28344,
+        "rep_votes": 21681,
+        "other_votes": 0,
+        "total_votes": 50025,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -6663,
+        "margin_pct": -13.3193,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "100": {
+        "dem_votes": 27073,
+        "rep_votes": 25478,
+        "other_votes": 0,
+        "total_votes": 52551,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -1595,
+        "margin_pct": -3.0351,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "101": {
+        "dem_votes": 2623,
+        "rep_votes": 43313,
+        "other_votes": 0,
+        "total_votes": 45936,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 40690,
+        "margin_pct": 88.5798,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "102": {
+        "dem_votes": 24828,
+        "rep_votes": 44906,
+        "other_votes": 0,
+        "total_votes": 69734,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 20078,
+        "margin_pct": 28.7923,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "103": {
+        "dem_votes": 46949,
+        "rep_votes": 26163,
+        "other_votes": 0,
+        "total_votes": 73112,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -20786,
+        "margin_pct": -28.4304,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "104": {
+        "dem_votes": 37275,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 37275,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -37275,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "105": {
+        "dem_votes": 0,
+        "rep_votes": 48958,
+        "other_votes": 0,
+        "total_votes": 48958,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 48958,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "106": {
+        "dem_votes": 40541,
+        "rep_votes": 30219,
+        "other_votes": 0,
+        "total_votes": 70760,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -10322,
+        "margin_pct": -14.5873,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "107": {
+        "dem_votes": 35433,
+        "rep_votes": 39770,
+        "other_votes": 0,
+        "total_votes": 75203,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 4337,
+        "margin_pct": 5.7671,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "108": {
+        "dem_votes": 35851,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 35851,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -35851,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "109": {
+        "dem_votes": 35870,
+        "rep_votes": 13671,
+        "other_votes": 0,
+        "total_votes": 49541,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -22199,
+        "margin_pct": -44.8093,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "110": {
+        "dem_votes": 39738,
+        "rep_votes": 28372,
+        "other_votes": 0,
+        "total_votes": 68110,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -11366,
+        "margin_pct": -16.6877,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "111": {
+        "dem_votes": 30819,
+        "rep_votes": 18698,
+        "other_votes": 0,
+        "total_votes": 49517,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -12121,
+        "margin_pct": -24.4785,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "112": {
+        "dem_votes": 30475,
+        "rep_votes": 43072,
+        "other_votes": 0,
+        "total_votes": 73547,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 12597,
+        "margin_pct": 17.1278,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "113": {
+        "dem_votes": 38348,
+        "rep_votes": 31540,
+        "other_votes": 0,
+        "total_votes": 69888,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -6808,
+        "margin_pct": -9.7413,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "114": {
+        "dem_votes": 0,
+        "rep_votes": 50550,
+        "other_votes": 0,
+        "total_votes": 50550,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 50550,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "115": {
+        "dem_votes": 44871,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 44871,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -44871,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "116": {
+        "dem_votes": 0,
+        "rep_votes": 43054,
+        "other_votes": 0,
+        "total_votes": 43054,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 43054,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "117": {
+        "dem_votes": 0,
+        "rep_votes": 42064,
+        "other_votes": 0,
+        "total_votes": 42064,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 42064,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "118": {
+        "dem_votes": 481,
+        "rep_votes": 50605,
+        "other_votes": 0,
+        "total_votes": 51086,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 50124,
+        "margin_pct": 98.1169,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "119": {
+        "dem_votes": 23337,
+        "rep_votes": 22629,
+        "other_votes": 0,
+        "total_votes": 45966,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -708,
+        "margin_pct": -1.5403,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "120": {
+        "dem_votes": 0,
+        "rep_votes": 48550,
+        "other_votes": 0,
+        "total_votes": 48550,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 48550,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "121": {
+        "dem_votes": 19733,
+        "rep_votes": 45415,
+        "other_votes": 0,
+        "total_votes": 65148,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 25682,
+        "margin_pct": 39.421,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "122": {
+        "dem_votes": 24194,
+        "rep_votes": 41843,
+        "other_votes": 0,
+        "total_votes": 66037,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 17649,
+        "margin_pct": 26.7259,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "123": {
+        "dem_votes": 32441,
+        "rep_votes": 22149,
+        "other_votes": 0,
+        "total_votes": 54590,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -10292,
+        "margin_pct": -18.8533,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "124": {
+        "dem_votes": 0,
+        "rep_votes": 46573,
+        "other_votes": 0,
+        "total_votes": 46573,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 46573,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "125": {
+        "dem_votes": 44304,
+        "rep_votes": 0,
+        "other_votes": 0,
+        "total_votes": 44304,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -44304,
+        "margin_pct": -100.0,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "126": {
+        "dem_votes": 32842,
+        "rep_votes": 40164,
+        "other_votes": 0,
+        "total_votes": 73006,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 7322,
+        "margin_pct": 10.0293,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#ef3b2c"
+        }
+      },
+      "127": {
+        "dem_votes": 41280,
+        "rep_votes": 31710,
+        "other_votes": 0,
+        "total_votes": 72990,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -9570,
+        "margin_pct": -13.1114,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "128": {
+        "dem_votes": 34677,
+        "rep_votes": 20286,
+        "other_votes": 0,
+        "total_votes": 54963,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -14391,
+        "margin_pct": -26.1831,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "129": {
+        "dem_votes": 35236,
+        "rep_votes": 96,
+        "other_votes": 0,
+        "total_votes": 35332,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -35140,
+        "margin_pct": -99.4566,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "130": {
+        "dem_votes": 25095,
+        "rep_votes": 44016,
+        "other_votes": 0,
+        "total_votes": 69111,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 18921,
+        "margin_pct": 27.3777,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "131": {
+        "dem_votes": 0,
+        "rep_votes": 46835,
+        "other_votes": 0,
+        "total_votes": 46835,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 46835,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "132": {
+        "dem_votes": 279,
+        "rep_votes": 50794,
+        "other_votes": 0,
+        "total_votes": 51073,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 50515,
+        "margin_pct": 98.9074,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "133": {
+        "dem_votes": 23470,
+        "rep_votes": 44310,
+        "other_votes": 0,
+        "total_votes": 67780,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 20840,
+        "margin_pct": 30.7465,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "134": {
+        "dem_votes": 0,
+        "rep_votes": 48903,
+        "other_votes": 0,
+        "total_votes": 48903,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 48903,
+        "margin_pct": 100.0,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "135": {
+        "dem_votes": 45484,
+        "rep_votes": 32908,
+        "other_votes": 0,
+        "total_votes": 78392,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -12576,
+        "margin_pct": -16.0425,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "136": {
+        "dem_votes": 41554,
+        "rep_votes": 19945,
+        "other_votes": 0,
+        "total_votes": 61499,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -21609,
+        "margin_pct": -35.1372,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08519c"
+        }
+      },
+      "137": {
+        "dem_votes": 26834,
+        "rep_votes": 10604,
+        "other_votes": 0,
+        "total_votes": 37438,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -16230,
+        "margin_pct": -43.3517,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "138": {
+        "dem_votes": 36232,
+        "rep_votes": 23147,
+        "other_votes": 0,
+        "total_votes": 59379,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -13085,
+        "margin_pct": -22.0364,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "139": {
+        "dem_votes": 1430,
+        "rep_votes": 51701,
+        "other_votes": 0,
+        "total_votes": 53131,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 50271,
+        "margin_pct": 94.6171,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "140": {
+        "dem_votes": 43690,
+        "rep_votes": 12,
+        "other_votes": 0,
+        "total_votes": 43702,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -43678,
+        "margin_pct": -99.9451,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "141": {
+        "dem_votes": 35560,
+        "rep_votes": 8,
+        "other_votes": 0,
+        "total_votes": 35568,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -35552,
+        "margin_pct": -99.955,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "142": {
+        "dem_votes": 29348,
+        "rep_votes": 28484,
+        "other_votes": 0,
+        "total_votes": 57832,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -864,
+        "margin_pct": -1.494,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "143": {
+        "dem_votes": 28013,
+        "rep_votes": 30257,
+        "other_votes": 0,
+        "total_votes": 58270,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 2244,
+        "margin_pct": 3.851,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "144": {
+        "dem_votes": 27228,
+        "rep_votes": 44613,
+        "other_votes": 0,
+        "total_votes": 71841,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 17385,
+        "margin_pct": 24.1993,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "145": {
+        "dem_votes": 24081,
+        "rep_votes": 37655,
+        "other_votes": 0,
+        "total_votes": 61736,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 13574,
+        "margin_pct": 21.9872,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "146": {
+        "dem_votes": 37370,
+        "rep_votes": 24881,
+        "other_votes": 0,
+        "total_votes": 62251,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -12489,
+        "margin_pct": -20.0623,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "147": {
+        "dem_votes": 23745,
+        "rep_votes": 50089,
+        "other_votes": 0,
+        "total_votes": 73834,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 26344,
+        "margin_pct": 35.68,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "148": {
+        "dem_votes": 15893,
+        "rep_votes": 38536,
+        "other_votes": 0,
+        "total_votes": 54429,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 22643,
+        "margin_pct": 41.601,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#67000d"
+        }
+      },
+      "149": {
+        "dem_votes": 38143,
+        "rep_votes": 35,
+        "other_votes": 0,
+        "total_votes": 38178,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": -38108,
+        "margin_pct": -99.8166,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "150": {
+        "dem_votes": 20264,
+        "rep_votes": 34297,
+        "other_votes": 0,
+        "total_votes": 54561,
+        "dem_candidate": "Democratic candidates",
+        "rep_candidate": "Republican candidates",
+        "margin": 14033,
+        "margin_pct": 25.7198,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      }
+    }
+  }
+}

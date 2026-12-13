@@ -1,0 +1,390 @@
+{
+  "year": 2018,
+  "scope": "congressional",
+  "contest_type": "governor",
+  "meta": {
+    "source": "Redistricting Data Hub NY 2018 general, allocated to 2020 blocks",
+    "input_archive": "data/ny_2018_gen_2020_blocks.zip",
+    "method": "VAP_MOD block allocation in source; county-preserving largest-remainder rounding to VTDs and districts",
+    "source_counties": 62,
+    "source_blocks": 288819,
+    "dem_total": 3635572,
+    "rep_total": 2207979,
+    "other_total": 261563,
+    "total_votes": 6105114,
+    "major_party_contested": true,
+    "vote_coverage_pct": 100,
+    "coverage_basis": "all votes in the supplied block file; not certified statewide totals",
+    "spatial_status": "estimated allocation to 2020 blocks from 2018 precinct returns",
+    "district_lines_year": 2024,
+    "crosswalk": "data/crosswalks/block20_to_cd119.csv"
+  },
+  "general": {
+    "results": {
+      "1": {
+        "dem_votes": 148815,
+        "rep_votes": 143695,
+        "other_votes": 6599,
+        "total_votes": 299109,
+        "dem_candidate": "Andrew M. Cuomo",
+        "rep_candidate": "Marc Molinaro",
+        "margin": -5120,
+        "margin_pct": -1.7118,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "2": {
+        "dem_votes": 128108,
+        "rep_votes": 115302,
+        "other_votes": 5643,
+        "total_votes": 249053,
+        "dem_candidate": "Andrew M. Cuomo",
+        "rep_candidate": "Marc Molinaro",
+        "margin": -12806,
+        "margin_pct": -5.1419,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#c6dbef"
+        }
+      },
+      "3": {
+        "dem_votes": 150193,
+        "rep_votes": 104866,
+        "other_votes": 5324,
+        "total_votes": 260383,
+        "dem_candidate": "Andrew M. Cuomo",
+        "rep_candidate": "Marc Molinaro",
+        "margin": -45327,
+        "margin_pct": -17.4078,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "4": {
+        "dem_votes": 160972,
+        "rep_votes": 103991,
+        "other_votes": 4901,
+        "total_votes": 269864,
+        "dem_candidate": "Andrew M. Cuomo",
+        "rep_candidate": "Marc Molinaro",
+        "margin": -56981,
+        "margin_pct": -21.1147,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#3182bd"
+        }
+      },
+      "5": {
+        "dem_votes": 152062,
+        "rep_votes": 20360,
+        "other_votes": 2427,
+        "total_votes": 174849,
+        "dem_candidate": "Andrew M. Cuomo",
+        "rep_candidate": "Marc Molinaro",
+        "margin": -131702,
+        "margin_pct": -75.3233,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "6": {
+        "dem_votes": 99782,
+        "rep_votes": 33816,
+        "other_votes": 4374,
+        "total_votes": 137972,
+        "dem_candidate": "Andrew M. Cuomo",
+        "rep_candidate": "Marc Molinaro",
+        "margin": -65966,
+        "margin_pct": -47.8112,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "7": {
+        "dem_votes": 140827,
+        "rep_votes": 15558,
+        "other_votes": 9119,
+        "total_votes": 165504,
+        "dem_candidate": "Andrew M. Cuomo",
+        "rep_candidate": "Marc Molinaro",
+        "margin": -125269,
+        "margin_pct": -75.6894,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "8": {
+        "dem_votes": 151919,
+        "rep_votes": 24738,
+        "other_votes": 4999,
+        "total_votes": 181656,
+        "dem_candidate": "Andrew M. Cuomo",
+        "rep_candidate": "Marc Molinaro",
+        "margin": -127181,
+        "margin_pct": -70.012,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "9": {
+        "dem_votes": 154094,
+        "rep_votes": 25204,
+        "other_votes": 6245,
+        "total_votes": 185543,
+        "dem_candidate": "Andrew M. Cuomo",
+        "rep_candidate": "Marc Molinaro",
+        "margin": -128890,
+        "margin_pct": -69.4664,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "10": {
+        "dem_votes": 183995,
+        "rep_votes": 21604,
+        "other_votes": 12162,
+        "total_votes": 217761,
+        "dem_candidate": "Andrew M. Cuomo",
+        "rep_candidate": "Marc Molinaro",
+        "margin": -162391,
+        "margin_pct": -74.573,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "11": {
+        "dem_votes": 99933,
+        "rep_votes": 85090,
+        "other_votes": 4426,
+        "total_votes": 189449,
+        "dem_candidate": "Andrew M. Cuomo",
+        "rep_candidate": "Marc Molinaro",
+        "margin": -14843,
+        "margin_pct": -7.8348,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "12": {
+        "dem_votes": 219194,
+        "rep_votes": 35174,
+        "other_votes": 9694,
+        "total_votes": 264062,
+        "dem_candidate": "Andrew M. Cuomo",
+        "rep_candidate": "Marc Molinaro",
+        "margin": -184020,
+        "margin_pct": -69.6882,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "13": {
+        "dem_votes": 186646,
+        "rep_votes": 9137,
+        "other_votes": 7017,
+        "total_votes": 202800,
+        "dem_candidate": "Andrew M. Cuomo",
+        "rep_candidate": "Marc Molinaro",
+        "margin": -177509,
+        "margin_pct": -87.5291,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "14": {
+        "dem_votes": 125948,
+        "rep_votes": 19891,
+        "other_votes": 4529,
+        "total_votes": 150368,
+        "dem_candidate": "Andrew M. Cuomo",
+        "rep_candidate": "Marc Molinaro",
+        "margin": -106057,
+        "margin_pct": -70.5316,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "15": {
+        "dem_votes": 137713,
+        "rep_votes": 10284,
+        "other_votes": 2523,
+        "total_votes": 150520,
+        "dem_candidate": "Andrew M. Cuomo",
+        "rep_candidate": "Marc Molinaro",
+        "margin": -127429,
+        "margin_pct": -84.6592,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "16": {
+        "dem_votes": 173259,
+        "rep_votes": 60280,
+        "other_votes": 5595,
+        "total_votes": 239134,
+        "dem_candidate": "Andrew M. Cuomo",
+        "rep_candidate": "Marc Molinaro",
+        "margin": -112979,
+        "margin_pct": -47.2451,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#08306b"
+        }
+      },
+      "17": {
+        "dem_votes": 147784,
+        "rep_votes": 118216,
+        "other_votes": 7350,
+        "total_votes": 273350,
+        "dem_candidate": "Andrew M. Cuomo",
+        "rep_candidate": "Marc Molinaro",
+        "margin": -29568,
+        "margin_pct": -10.8169,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      },
+      "18": {
+        "dem_votes": 130328,
+        "rep_votes": 131343,
+        "other_votes": 9900,
+        "total_votes": 271571,
+        "dem_candidate": "Andrew M. Cuomo",
+        "rep_candidate": "Marc Molinaro",
+        "margin": 1015,
+        "margin_pct": 0.3738,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#f7f7f7"
+        }
+      },
+      "19": {
+        "dem_votes": 130170,
+        "rep_votes": 147831,
+        "other_votes": 19644,
+        "total_votes": 297645,
+        "dem_candidate": "Andrew M. Cuomo",
+        "rep_candidate": "Marc Molinaro",
+        "margin": 17661,
+        "margin_pct": 5.9336,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fb6a4a"
+        }
+      },
+      "20": {
+        "dem_votes": 129657,
+        "rep_votes": 132807,
+        "other_votes": 19368,
+        "total_votes": 281832,
+        "dem_candidate": "Andrew M. Cuomo",
+        "rep_candidate": "Marc Molinaro",
+        "margin": 3150,
+        "margin_pct": 1.1177,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fcae91"
+        }
+      },
+      "21": {
+        "dem_votes": 84830,
+        "rep_votes": 157307,
+        "other_votes": 17418,
+        "total_votes": 259555,
+        "dem_candidate": "Andrew M. Cuomo",
+        "rep_candidate": "Marc Molinaro",
+        "margin": 72477,
+        "margin_pct": 27.9236,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "22": {
+        "dem_votes": 126260,
+        "rep_votes": 128670,
+        "other_votes": 24648,
+        "total_votes": 279578,
+        "dem_candidate": "Andrew M. Cuomo",
+        "rep_candidate": "Marc Molinaro",
+        "margin": 2410,
+        "margin_pct": 0.862,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#fee8c8"
+        }
+      },
+      "23": {
+        "dem_votes": 100036,
+        "rep_votes": 174699,
+        "other_votes": 16907,
+        "total_votes": 291642,
+        "dem_candidate": "Andrew M. Cuomo",
+        "rep_candidate": "Marc Molinaro",
+        "margin": 74663,
+        "margin_pct": 25.6009,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#cb181d"
+        }
+      },
+      "24": {
+        "dem_votes": 83547,
+        "rep_votes": 168902,
+        "other_votes": 21140,
+        "total_votes": 273589,
+        "dem_candidate": "Andrew M. Cuomo",
+        "rep_candidate": "Marc Molinaro",
+        "margin": 85355,
+        "margin_pct": 31.1983,
+        "winner": "REP",
+        "competitiveness": {
+          "color": "#a50f15"
+        }
+      },
+      "25": {
+        "dem_votes": 146298,
+        "rep_votes": 123146,
+        "other_votes": 18710,
+        "total_votes": 288154,
+        "dem_candidate": "Andrew M. Cuomo",
+        "rep_candidate": "Marc Molinaro",
+        "margin": -23152,
+        "margin_pct": -8.0346,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#9ecae1"
+        }
+      },
+      "26": {
+        "dem_votes": 143202,
+        "rep_votes": 96068,
+        "other_votes": 10901,
+        "total_votes": 250171,
+        "dem_candidate": "Andrew M. Cuomo",
+        "rep_candidate": "Marc Molinaro",
+        "margin": -47134,
+        "margin_pct": -18.8407,
+        "winner": "DEM",
+        "competitiveness": {
+          "color": "#6baed6"
+        }
+      }
+    }
+  }
+}

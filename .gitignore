@@ -1,0 +1,25 @@
+# Keep the published repository focused on the running site and its generated data.
+/data/*
+!/data/census/
+!/data/contests/
+!/data/crosswalks/
+!/data/district_contests/
+!/data/district_contests_2024_lines/
+!/data/nyboe_certified/
+!/data/precinct_friendly_names.json
+!/data/tileset/
+
+/data/census/*
+!/data/census/tl_2020_36_county20.geojson
+!/data/census/tl_2020_36_vtd20/
+
+/data/crosswalks/*
+!/data/crosswalks/precinct_to_2022_state_house.csv
+!/data/crosswalks/precinct_to_2022_state_senate.csv
+!/data/crosswalks/precinct_to_2024_state_house.csv
+!/data/crosswalks/precinct_to_cd118.csv
+!/data/crosswalks/precinct_to_cd119.csv
+
+/css/js/
+__pycache__/
+*.pyc
