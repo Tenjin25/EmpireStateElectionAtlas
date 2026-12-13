@@ -1936,8 +1936,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Cache destroyer token for static data requests.
     // Bump this value when you want browsers/CDNs to fetch fresh files immediately.
-    const DATA_CACHE_BUSTER = '2026-12-13-county-contests-v1';
-    const APP_BUILD_ID = '2026-12-13-county-contests-v1';
+    const DATA_CACHE_BUSTER = '2026-12-13-contest-labels-v2';
+    const APP_BUILD_ID = '2026-12-13-contest-labels-v2';
 
     function withCacheBuster(path) {
       return window.AtlasData.withCacheBuster(path, DATA_CACHE_BUSTER);
@@ -12202,7 +12202,7 @@ document.addEventListener('DOMContentLoaded', function() {
     }
 
     function formatContestDropdownLabel(label) {
-      return String(label || '').replace(/^NC\s+/i, '');
+      return String(label || '').replace(/^(?:NC|NY)\s+/i, '');
     }
 
     function populateContestSelectFromElectionJSON(electionData) {
@@ -12440,7 +12440,7 @@ document.addEventListener('DOMContentLoaded', function() {
           if (modeledDef?.groupLabel) return modeledDef.groupLabel;
 	        if (contestType === 'president') return 'US President';
 	        if (contestType === 'us_senate') return 'US Senate';
-	        if (contestType === 'us_senate_special') return 'US Senate (special election)';
+	        if (contestType === 'us_senate_special') return 'US Senate';
 	        if (contestType === 'us_house') return 'US House';
 	        if (contestType === 'state_house') return 'State Assembly';
 	        if (contestType === 'state_senate') return 'State Senate';
@@ -12465,7 +12465,6 @@ document.addEventListener('DOMContentLoaded', function() {
 	      const groupOrder = [
 	        'US President',
 	        'US Senate',
-	        'US Senate (special election)',
 	        'NY Governor',
 	        'NY Attorney General',
 		'NY State Comptroller',
@@ -12523,7 +12522,9 @@ document.addEventListener('DOMContentLoaded', function() {
             if (modeledOptionLabel) {
               opt.textContent = formatContestDropdownLabel(modeledOptionLabel);
             } else
-	          if (isJudicial || modeledDef) {
+	          if (item.contestType === 'us_senate_special') {
+                opt.textContent = `US Senate special election (${item.year})`;
+	          } else if (isJudicial || modeledDef) {
                 opt.textContent = `${formatContestDropdownLabel(formatContestName(item.contestType, item.year))} (${item.year})${modeledSuffix}`;
 	          } else {
 		      opt.textContent = `${formatContestDropdownLabel(label)} (${item.year})${modeledSuffix}`;
