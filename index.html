@@ -1936,8 +1936,8 @@ document.addEventListener('DOMContentLoaded', function() {
 
     // Cache destroyer token for static data requests.
     // Bump this value when you want browsers/CDNs to fetch fresh files immediately.
-    const DATA_CACHE_BUSTER = '2026-12-11-ny-ed-names-v1';
-    const APP_BUILD_ID = '2026-12-11-ny-ed-names-v1';
+    const DATA_CACHE_BUSTER = '2026-12-13-district-offices-v1';
+    const APP_BUILD_ID = '2026-12-13-district-offices-v1';
 
     function withCacheBuster(path) {
       return window.AtlasData.withCacheBuster(path, DATA_CACHE_BUSTER);
@@ -6179,7 +6179,9 @@ document.addEventListener('DOMContentLoaded', function() {
       let repCandidate = (candidates?.repCandidate || '').toString().trim();
       const contestType = (meta?.contestType || '').toString().trim();
       const year = meta?.year !== undefined && meta?.year !== null ? String(meta.year) : '';
+      const isDistrictOffice = meta?.kind === 'district' && ['us_house', 'state_house', 'state_senate'].includes(contestType);
       const shouldLookupContestCandidates = !!(contestType && year)
+        && !isDistrictOffice
         && !(meta?.kind === 'statewide' && contestType === 'us_house' && !demCandidate && !repCandidate);
       if (shouldLookupContestCandidates) {
         const officeName = formatContestName(contestType, year);
@@ -6308,7 +6310,7 @@ document.addEventListener('DOMContentLoaded', function() {
       const r = Number(repVotes || 0);
       const o = Number(otherVotes || 0);
       const total = d + r + o;
-      const isLincolnCountyEquivalentHouse = String(meta?.kind || '').toLowerCase() === 'district' && String(meta?.scope || '').toLowerCase() === 'state_house' && Number(meta?.districtNum) === 97;
+      const isLincolnCountyEquivalentHouse = false;
       const isCountyContext = String(meta?.kind || '').toLowerCase() === 'county' || isLincolnCountyEquivalentHouse;
 
       const winnerEl = document.getElementById('focus-winner');
@@ -6324,6 +6326,9 @@ document.addEventListener('DOMContentLoaded', function() {
       if (!winnerEl || !marginEl || !totalEl || !barDem || !barOther || !barRep || !barDemLabelEl || !barMidLabelEl || !barRepLabelEl) return;
 
       const resolvedCandidates = setVoteCounterLabels(candidates, meta);
+      const isDistrictOffice = meta?.kind === 'district' && ['us_house', 'state_house', 'state_senate'].includes(meta?.contestType);
+      if (isDistrictOffice && d === 0 && document.getElementById('dem-label')) document.getElementById('dem-label').textContent = 'No Democratic candidate';
+      if (isDistrictOffice && r === 0 && document.getElementById('rep-label')) document.getElementById('rep-label').textContent = 'No Republican candidate';
 
       if (total <= 0) {
         winnerEl.textContent = 'No data';
@@ -6376,10 +6381,12 @@ document.addEventListener('DOMContentLoaded', function() {
       barDemLabelEl.textContent = isCountyContext
         ? `${shortCandidateLabel(resolvedCandidates.demCandidate, 'Dem')} ${formatPctForCountyCloseRace(demPct, marginPct)}%`
         : formatFocusBarLabel(resolvedCandidates.demCandidate, demPct, 'Dem', marginPct);
+      if (isDistrictOffice && d === 0) barDemLabelEl.textContent = 'No Democratic candidate 0.00%';
       barMidLabelEl.textContent = '50%';
       barRepLabelEl.textContent = isCountyContext
         ? `${shortCandidateLabel(resolvedCandidates.repCandidate, 'Rep')} ${formatPctForCountyCloseRace(repPct, marginPct)}%`
         : formatFocusBarLabel(resolvedCandidates.repCandidate, repPct, 'Rep', marginPct);
+      if (isDistrictOffice && r === 0) barRepLabelEl.textContent = 'No Republican candidate 0.00%';
     }
 
     function updateVoteCounter(demVotes, repVotes, otherVotes = 0, candidates = null, meta = null) {
@@ -6414,7 +6421,7 @@ document.addEventListener('DOMContentLoaded', function() {
       const repPct = (repVotes / totalVotes) * 100;
       const otherPct = (otherVotes / totalVotes) * 100;
       const marginPct = competitivenessMarginValue(marginPctDisplayValue(repVotes, demVotes, totalVotes));
-      const isLincolnCountyEquivalentHouse = String(meta?.kind || '').toLowerCase() === 'district' && String(meta?.scope || '').toLowerCase() === 'state_house' && Number(meta?.districtNum) === 97;
+      const isLincolnCountyEquivalentHouse = false;
       const isCountyContext = String(meta?.kind || '').toLowerCase() === 'county' || isLincolnCountyEquivalentHouse;
       const pctFormatter = isCountyContext ? formatPctForCountyCloseRace : formatPctForCloseRace;
       
@@ -12201,7 +12208,7 @@ document.addEventListener('DOMContentLoaded', function() {
     function populateContestSelectFromElectionJSON(electionData) {
       if (!Array.isArray(electionData) || electionData.length === 0) return;
       if (contestManifest && contestManifest.length > 0) {
-        return populateContestSelectFromManifest(contestManifest);
+        return updateContestSelectForCurrentView();
       }
       const sel = document.getElementById('contestSelect');
       sel.innerHTML = '<option value="">Select a contest...</option>';
@@ -12462,12 +12469,12 @@ document.addEventListener('DOMContentLoaded', function() {
 	        'US President',
 	        'US Senate',
 	        'US Senate (special election)',
+	        'NY Governor',
+	        'NY Attorney General',
+		'NY State Comptroller',
 	        'US House',
 	        'State Assembly',
 	        'State Senate',
-	        'NY Governor',
-		'NY State Comptroller',
-	        'NY Attorney General',
 	        'Auditor',
 	        'Labor Commissioner',
 	        'Insurance Commissioner',
@@ -12554,10 +12561,11 @@ document.addEventListener('DOMContentLoaded', function() {
         (Array.isArray(activeDistrictManifest) && activeDistrictManifest.length > 0);
       let entries = null;
 
+      const districtOfficeTypes = new Set(['us_house', 'state_house', 'state_senate']);
       if (currentView === 'counties' || !currentView) {
-        entries = contestManifest || [];
+        entries = (contestManifest || []).filter(e => !districtOfficeTypes.has(e?.contest_type));
       } else if (currentView === 'vtds_2000') {
-        entries = (contestManifest || []).filter(e => e?.geography !== 'county');
+        entries = (contestManifest || []).filter(e => e?.geography !== 'county' && !districtOfficeTypes.has(e?.contest_type));
       } else {
         const scope = currentView === 'districts'
           ? 'congressional'
@@ -12648,8 +12656,8 @@ document.addEventListener('DOMContentLoaded', function() {
 	        'US President',
 	        'US Senate',
 	        'NY Governor',
-		'NY State Comptroller',
 	        'NY Attorney General',
+		'NY State Comptroller',
 	        'Auditor',
 	        'Labor Commissioner',
 	        'Insurance Commissioner',
@@ -14055,7 +14063,7 @@ document.addEventListener('DOMContentLoaded', function() {
 
 
     function isLincolnCountyEquivalentHouseDistrict(scope, districtNum) {
-      return String(scope || '').toLowerCase() === 'state_house' && Number(districtNum) === 97;
+      return false;
     }
 
     function signedDistrictMarginPctForDisplay(scope, districtNum, demVotes, repVotes, totalVotes, fallbackMarginPct = NaN) {
@@ -14526,7 +14534,7 @@ document.addEventListener('DOMContentLoaded', function() {
       const r = Number(repVotes || 0);
       const o = Number(otherVotes || 0);
       const total = d + r + o;
-      const isLincolnCountyEquivalentHouse = String(meta?.kind || '').toLowerCase() === 'district' && String(meta?.scope || '').toLowerCase() === 'state_house' && Number(meta?.districtNum) === 97;
+      const isLincolnCountyEquivalentHouse = false;
       const isCountyContext = String(meta?.kind || '').toLowerCase() === 'county' || isLincolnCountyEquivalentHouse;
 
       const winnerEl = document.getElementById('focus-winner');
@@ -19547,15 +19555,15 @@ document.addEventListener('DOMContentLoaded', function() {
 
       let demCandidate = (row.dem_candidate || '').toString().trim();
       let repCandidate = (row.rep_candidate || '').toString().trim();
-      if ((!(demCandidate && repCandidate)) && contestType !== 'us_house') {
+      if ((!(demCandidate && repCandidate)) && !['us_house', 'state_house', 'state_senate'].includes(contestType)) {
         try {
           const cand = await getContestCandidates(contestType, year);
           if (!demCandidate) demCandidate = cand.dem || '';
           if (!repCandidate) repCandidate = cand.rep || '';
         } catch (_) {}
       }
-      if (!demCandidate) demCandidate = getCandidateName(year, formatContestName(contestType, year), 'Democrat');
-      if (!repCandidate) repCandidate = getCandidateName(year, formatContestName(contestType, year), 'Republican');
+      if (!demCandidate && demVotes > 0) demCandidate = getCandidateName(year, formatContestName(contestType, year), 'Democrat');
+      if (!repCandidate && repVotes > 0) repCandidate = getCandidateName(year, formatContestName(contestType, year), 'Republican');
       setVoteCounterHoverState(
         `Hover: ${panelDistrictLabel} ${panelDistrictNum}`,
         `${formatContestLabel(contestType, year)}`,
@@ -21606,7 +21614,7 @@ document.addEventListener('DOMContentLoaded', function() {
       const candidateRows = [
         { partyClass: 'rep', label: repLabel, votes: rVotes, pct: repPct },
         { partyClass: 'dem', label: demLabel, votes: dVotes, pct: demPct }
-      ];
+      ].filter(row => row.votes > 0);
       if (oVotes > 0) candidateRows.push({ partyClass: 'other', label: otherDisplayLabel, votes: oVotes, pct: otherPct });
       candidateRows.sort((a, b) => (Number(b.votes || 0) - Number(a.votes || 0)));
       candidateRows.forEach(row => {
@@ -24697,10 +24705,10 @@ document.addEventListener('DOMContentLoaded', function() {
 
       let demCandidate = stripRunningMateName((row.dem_candidate || '').toString().trim());
       let repCandidate = stripRunningMateName((row.rep_candidate || '').toString().trim());
-      if (!demCandidate) demCandidate = stripRunningMateName((fallbackCandidates?.dem || '').toString().trim());
-      if (!repCandidate) repCandidate = stripRunningMateName((fallbackCandidates?.rep || '').toString().trim());
-      if (!demCandidate) demCandidate = 'D';
-      if (!repCandidate) repCandidate = 'R';
+      if (!demCandidate && demVotes > 0) demCandidate = stripRunningMateName((fallbackCandidates?.dem || '').toString().trim());
+      if (!repCandidate && repVotes > 0) repCandidate = stripRunningMateName((fallbackCandidates?.rep || '').toString().trim());
+      if (!demCandidate && demVotes > 0) demCandidate = 'D';
+      if (!repCandidate && repVotes > 0) repCandidate = 'R';
 
       const demPct = (demVotes / totalVotes) * 100.0;
       const repPct = (repVotes / totalVotes) * 100.0;
@@ -24764,8 +24772,8 @@ document.addEventListener('DOMContentLoaded', function() {
             ${marginLineText}
           </div>
           <div style="margin-top:8px;font-size:14px;">
-            <div class="tooltip-vote-line"><span style="color:#2563eb;font-weight:800;">${fullCandidateLabel(demCandidate, 'Democratic')} (D)</span>: <span class="tooltip-vote-pct">${demPctLabel}%</span> (${demVotes.toLocaleString()})</div>
-            <div class="tooltip-vote-line"><span style="color:#dc2626;font-weight:800;">${fullCandidateLabel(repCandidate, 'Republican')} (R)</span>: <span class="tooltip-vote-pct">${repPctLabel}%</span> (${repVotes.toLocaleString()})</div>
+            ${demVotes > 0 ? `<div class="tooltip-vote-line"><span style="color:#2563eb;font-weight:800;">${fullCandidateLabel(demCandidate, 'Democratic')} (D)</span>: <span class="tooltip-vote-pct">${demPctLabel}%</span> (${demVotes.toLocaleString()})</div>` : ''}
+            ${repVotes > 0 ? `<div class="tooltip-vote-line"><span style="color:#dc2626;font-weight:800;">${fullCandidateLabel(repCandidate, 'Republican')} (R)</span>: <span class="tooltip-vote-pct">${repPctLabel}%</span> (${repVotes.toLocaleString()})</div>` : ''}
             ${otherVotes > 0 ? `<div class="tooltip-vote-line"><span style="color:#6b7280;font-weight:800;">Other</span>: <span class="tooltip-vote-pct">${othPctLabel}%</span> (${otherVotes.toLocaleString()})</div>` : ''}
             <div style="margin-top:6px;color:#374151;font-weight:700;">Total Votes: ${totalVotes.toLocaleString()}</div>
           </div>

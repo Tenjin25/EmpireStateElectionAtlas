@@ -326,25 +326,11 @@
     },
     {
       "year": 2024,
-      "scope": "state_house",
-      "contest_type": "state_house",
-      "file": "state_house_state_house_2024.json",
-      "districts": 150
-    },
-    {
-      "year": 2024,
       "scope": "state_senate",
       "contest_type": "state_senate",
       "file": "state_senate_state_senate_2024.json",
       "districts": 63,
       "source_type": "nyboe_certified_district"
-    },
-    {
-      "year": 2024,
-      "scope": "congressional",
-      "contest_type": "us_house",
-      "file": "congressional_us_house_2024.json",
-      "districts": 26
     },
     {
       "year": 2024,

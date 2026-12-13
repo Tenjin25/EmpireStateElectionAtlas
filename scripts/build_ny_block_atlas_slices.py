@@ -287,6 +287,8 @@ def build_year(year, vtd, district_maps):
                              "state_senate": "state_senate"}.get(contest)
                 if own_scope and scope != own_scope:
                     continue
+                if year == 2024 and lines == "2022" and contest in ("us_house", "state_house"):
+                    continue
                 counts_by_district = by_district[contest, lines, scope]
                 results = {district: result(counts["dem"], counts["rep"], counts["other"],
                                             dem_name, rep_name, district=True)
